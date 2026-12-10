@@ -1,0 +1,2178 @@
+{
+  "PRE_APPROACH": {
+    "target_m": [
+      0.37145614395565774,
+      -0.20033215282221073,
+      0.7203268987624304
+    ],
+    "feasible_count": 25,
+    "best": {
+      "q_rad": [
+        1.4995092547864348,
+        -1.2847821383379803,
+        1.847305294934913,
+        -0.5625141387281548,
+        0.07128674477923716,
+        0.0025074602480725794
+      ],
+      "position_error_mm": 7.614682518386254e-08,
+      "direction_error_deg": 1.2074182697257333e-06,
+      "fruit_gap_mm": 101.99900003864664,
+      "actual_geometry_valid": true,
+      "reason": "PASS",
+      "violations": []
+    },
+    "rejected": [
+      {
+        "q_rad": [
+          1.4997172060403745,
+          -0.8410368479966744,
+          1.1377688926041605,
+          2.7744319642490214,
+          -0.07072785261857333,
+          0.43931748778189106
+        ],
+        "position_error_mm": 0.061760729479385976,
+        "direction_error_deg": 0.2864833531362495,
+        "fruit_gap_mm": 101.95043031898379,
+        "actual_geometry_valid": false,
+        "reason": "Self: link_3/link_5, -11.352 mm",
+        "violations": []
+      },
+      {
+        "q_rad": [
+          -0.5082636857743383,
+          -0.2817088877245224,
+          1.1399139410504127,
+          2.2833874086905053,
+          -2.07905968672589,
+          -0.9251278235136637
+        ],
+        "position_error_mm": 1.0085850053037754e-07,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 101.99900004853768,
+        "actual_geometry_valid": false,
+        "reason": "Self: link_3/link_5, 2.114 mm",
+        "violations": []
+      },
+      {
+        "q_rad": [
+          1.4995092527713902,
+          -0.8315196077112784,
+          1.13991270252797,
+          2.8331892090887494,
+          -0.07128674332067493,
+          0.3885996353445482
+        ],
+        "position_error_mm": 8.51515876020998e-07,
+        "direction_error_deg": 4.9783130603797145e-06,
+        "fruit_gap_mm": 101.99900032378484,
+        "actual_geometry_valid": false,
+        "reason": "Self: link_3/link_5, -11.667 mm",
+        "violations": []
+      },
+      {
+        "q_rad": [
+          1.499509254630744,
+          -0.8315194828138553,
+          1.1399127448564925,
+          2.8331900154828746,
+          -0.0712867446450665,
+          -0.5466202515716183
+        ],
+        "position_error_mm": 1.3130506049140537e-07,
+        "direction_error_deg": 1.4787793334710982e-06,
+        "fruit_gap_mm": 101.99900006071827,
+        "actual_geometry_valid": false,
+        "reason": "Self: link_3/link_5, -11.667 mm",
+        "violations": []
+      },
+      {
+        "q_rad": [
+          1.499509253229515,
+          -0.8315195759654597,
+          1.1399127124803214,
+          2.833189411790241,
+          -0.07128674353120247,
+          0.9984284283302591
+        ],
+        "position_error_mm": 5.639732453418693e-07,
+        "direction_error_deg": 4.00455336570039e-06,
+        "fruit_gap_mm": 101.99900025916209,
+        "actual_geometry_valid": false,
+        "reason": "Self: link_3/link_5, -11.667 mm",
+        "violations": []
+      }
+    ]
+  },
+  "NEAR_SURFACE": {
+    "target_m": [
+      0.4314561439556578,
+      -0.20033215282221073,
+      0.7203268987624304
+    ],
+    "feasible_count": 0,
+    "best": null,
+    "rejected": [
+      {
+        "q_rad": [
+          1.7831640057404903,
+          -1.3312587215754697,
+          1.7987586393778823,
+          -0.4675029758014867,
+          -0.21236800556751304,
+          0.0025074602480725794
+        ],
+        "position_error_mm": 3.319723871864888e-08,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 41.99899998442173,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.3856861874382634,
+          -0.4151033355748752,
+          1.7987582335910262,
+          -1.3836546779964716,
+          1.9564821875752836,
+          0.0
+        ],
+        "position_error_mm": 1.2434108737286015e-08,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 41.999000009124025,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.38568618479774464,
+          -0.4151033369138155,
+          1.7987582336443435,
+          -1.3836546757508517,
+          1.9564821831076595,
+          -5.798784954124971e-07
+        ],
+        "position_error_mm": 1.632958045927857e-07,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 41.99899996406729,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          1.7831640057372085,
+          0.41510338850916145,
+          -1.79875863952292,
+          1.3836521969607805,
+          -0.21236800556622662,
+          1.1414936439282142
+        ],
+        "position_error_mm": 4.747990781386064e-08,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 41.998999985457395,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.38568618313652836,
+          -0.41510333756879586,
+          1.7987582346349789,
+          -1.3836546768863196,
+          1.9564821802964154,
+          1.0242359732366444
+        ],
+        "position_error_mm": 2.572922512442211e-07,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 41.99899992425008,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.38568618675195626,
+          -0.4151033358906434,
+          1.7987582337716574,
+          -1.383654677856073,
+          1.9564821864141015,
+          -1.046838585349979
+        ],
+        "position_error_mm": 3.0640593402163854e-08,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 41.99899999555799,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          1.7831640056655864,
+          -1.3312587152783015,
+          1.79875863952109,
+          -0.46750300827676583,
+          -0.21236800604859765,
+          0.9434906911732746
+        ],
+        "position_error_mm": 7.414367907338656e-08,
+        "direction_error_deg": 1.2074182697257333e-06,
+        "fruit_gap_mm": 41.99900005150557,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.3856861871395725,
+          -0.20380094652640074,
+          1.0875231140205892,
+          2.2578702659532732,
+          -1.956482187071639,
+          0.43931748778189106
+        ],
+        "position_error_mm": 1.5181807795623673e-08,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 41.99900000686638,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          1.7831640056862086,
+          -1.3312587171136103,
+          1.7987586394622523,
+          -0.4675029986919136,
+          -0.2123680059178878,
+          -0.7452687381977143
+        ],
+        "position_error_mm": 4.4536087853210266e-08,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 41.99900003316968,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.3856861880058212,
+          -0.41510333530756255,
+          1.7987582334721879,
+          -1.383654678194905,
+          1.9564821885356454,
+          0.7984276705388098
+        ],
+        "position_error_mm": 4.8046533569022315e-08,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 41.99900001996902,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          1.7831640056978237,
+          -1.331258717969465,
+          1.7987586394594528,
+          -0.4675029943969438,
+          -0.21236800584318696,
+          -0.5080125505674141
+        ],
+        "position_error_mm": 2.8189990394825138e-08,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 41.99900002277355,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.3856861865629636,
+          -0.20380094754683883,
+          1.0875231157648393,
+          2.257870264312433,
+          -1.9564821861048243,
+          -0.9251278235136637
+        ],
+        "position_error_mm": 1.2309291769809173e-07,
+        "direction_error_deg": 1.4787793334710982e-06,
+        "fruit_gap_mm": 41.99900002346344,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.38568618751494327,
+          -0.20380094602687313,
+          1.0875231132132464,
+          2.2578702666663406,
+          -1.9564821877000182,
+          0.12859056157919002
+        ],
+        "position_error_mm": 3.6622537458167345e-08,
+        "direction_error_deg": 1.2074182697257333e-06,
+        "fruit_gap_mm": 41.99900000185995,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          1.783164005759106,
+          -1.3312587230009723,
+          1.7987586393683415,
+          -0.4675029686107893,
+          -0.21236800544587936,
+          -0.21953125506087323
+        ],
+        "position_error_mm": 5.976051891201808e-08,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 41.998999967593186,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          1.7831640057226732,
+          -0.8585491901093887,
+          1.087523557386898,
+          2.912621345599931,
+          0.21236800578805157,
+          0.3885996353445482
+        ],
+        "position_error_mm": 3.327444719613042e-08,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 41.999000009434056,
+        "actual_geometry_valid": false,
+        "reason": "Self: link_3/link_5, -17.039 mm",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.38568618654980286,
+          -0.41510333598122395,
+          1.7987582338358812,
+          -1.383654677844909,
+          1.9564821860720703,
+          -0.7992649922215106
+        ],
+        "position_error_mm": 4.334934277925267e-08,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 41.99899999136867,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          1.7831640057868,
+          -1.3312587252375836,
+          1.7987586393326593,
+          -0.46750295718293355,
+          -0.21236800526656321,
+          0.0025074602480725794
+        ],
+        "position_error_mm": 9.938275677485612e-08,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 41.99899994268067,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.38568618639717217,
+          -0.20380094764287457,
+          1.0875231159348753,
+          2.2578702640226345,
+          -1.9564821858137997,
+          0.31267822348533225
+        ],
+        "position_error_mm": 1.0212915988302706e-07,
+        "direction_error_deg": 1.2074182697257333e-06,
+        "fruit_gap_mm": 41.99899998854293,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.3856861811627403,
+          -0.4151033384755195,
+          1.798758235144831,
+          -1.3836546764647732,
+          1.9564821769565517,
+          0.47929712114579903
+        ],
+        "position_error_mm": 3.8097101401598905e-07,
+        "direction_error_deg": 1.2074182697257333e-06,
+        "fruit_gap_mm": 41.998999884367926,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.3856861878786279,
+          -0.20380094562330484,
+          1.0875231125897753,
+          2.257870267188427,
+          -1.956482188308405,
+          -0.5466202515716183
+        ],
+        "position_error_mm": 7.786053597031247e-08,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 41.99900000048282,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.3856861811303629,
+          -0.41510333849728265,
+          1.7987582351272688,
+          -1.3836546763839648,
+          1.9564821769018177,
+          0.1901269654605504
+        ],
+        "position_error_mm": 3.830634710063497e-07,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 41.99899988451303,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.3856861866896018,
+          1.3312583912254667,
+          -1.7987582337723649,
+          0.4675000625993887,
+          1.9564821863086295,
+          0.3055412176858636
+        ],
+        "position_error_mm": 3.460905963559919e-08,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 41.9989999950424,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.38568618246598996,
+          -0.4151033378933778,
+          1.7987582347406608,
+          -1.3836546765540334,
+          1.9564821791618667,
+          -0.014422033813154655
+        ],
+        "position_error_mm": 2.9949300293795635e-07,
+        "direction_error_deg": 1.2074182697257333e-06,
+        "fruit_gap_mm": 41.99899991237153,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.3856861891859076,
+          0.8585487173863589,
+          -1.0875231126991487,
+          -2.9126184780446,
+          -1.9564821904884615,
+          1.020288284104313
+        ],
+        "position_error_mm": 1.4194317456319153e-07,
+        "direction_error_deg": 1.2074182697257333e-06,
+        "fruit_gap_mm": 41.999000031931445,
+        "actual_geometry_valid": false,
+        "reason": "Self: link_3/link_5, -12.490 mm",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          1.7831640057708804,
+          -1.3312587241274703,
+          1.7987586393197834,
+          -0.4675029626403648,
+          -0.21236800537256686,
+          -0.0424717513370394
+        ],
+        "position_error_mm": 7.671044149629306e-08,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 41.9989999572252,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          1.783164005796382,
+          -1.3312587244078324,
+          1.7987586393450548,
+          -0.4675029613912429,
+          -0.21236800537303052,
+          0.17214732570258096
+        ],
+        "position_error_mm": 8.604251039294378e-08,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 41.998999948559636,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.385686186242351,
+          -0.4151033361609147,
+          1.798758234001385,
+          -1.3836546778628858,
+          1.9564821855730412,
+          -1.148131008287207
+        ],
+        "position_error_mm": 7.350826505536556e-08,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 41.998999999300324,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          1.783164005722061,
+          -1.3312587200296802,
+          1.7987586394131387,
+          -0.46750298377363025,
+          -0.21236800568555086,
+          0.413376223295548
+        ],
+        "position_error_mm": 6.82788783685756e-09,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 41.99900000090066,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.3856861884035032,
+          -0.4151033350851215,
+          1.7987582332118983,
+          -1.3836546780454844,
+          1.9564821891838058,
+          0.9984284283302591
+        ],
+        "position_error_mm": 8.690881629768714e-08,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 41.99900001045618,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.38568618687086964,
+          -0.41510333584898734,
+          1.7987582338054993,
+          -1.3836546779854029,
+          1.9564821866229714,
+          0.7398035329543242
+        ],
+        "position_error_mm": 2.876025349625085e-08,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 41.99900000416005,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          1.7831640056682516,
+          -1.331258715456194,
+          1.7987586395160209,
+          -0.4675030073566653,
+          -0.21236800603545905,
+          1.046504568117512
+        ],
+        "position_error_mm": 7.092063237839468e-08,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 41.99900004945832,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -4.500021301436997,
+          -1.3312587217063896,
+          1.798758639389014,
+          -0.4675029752253111,
+          -0.21236800554902222,
+          0.596659246696678
+        ],
+        "position_error_mm": 3.67799257674186e-08,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 41.998999982114405,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          }
+        ]
+      }
+    ]
+  },
+  "FINAL": {
+    "target_m": [
+      0.47145614395565777,
+      -0.20033215282221073,
+      0.7203268987624304
+    ],
+    "feasible_count": 0,
+    "best": null,
+    "rejected": [
+      {
+        "q_rad": [
+          1.9387588655241337,
+          -1.3616199938770308,
+          1.7551644060163278,
+          -0.39354617132237496,
+          -0.36796286570185566,
+          0.0025074602480725794
+        ],
+        "position_error_mm": 3.3540139281142506e-08,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 1.999000031350888,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.3289410098382008,
+          -0.34342977498615673,
+          1.7551641623730003,
+          -1.4117341535844523,
+          1.8997370104529188,
+          0.0
+        ],
+        "position_error_mm": 6.467632682851026e-08,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 1.9990000086798008,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.3289410092633275,
+          -0.3434297752862206,
+          1.7551641626126953,
+          -1.4117341535358754,
+          1.8997370094470145,
+          -5.798784954124971e-07
+        ],
+        "position_error_mm": 1.5680843138260407e-08,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 1.9990000131325583,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          1.9387588655262487,
+          -1.3616199935684075,
+          1.755164405904996,
+          -0.3935461723616688,
+          -0.36796286573553816,
+          1.1414936439282142
+        ],
+        "position_error_mm": 4.358881432959773e-08,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 1.9990000356827562,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.32894100526090564,
+          -0.3434297771020209,
+          1.755164163802763,
+          -1.4117341529066665,
+          1.8997370023017923,
+          1.0242359732366444
+        ],
+        "position_error_mm": 2.5051540308831345e-07,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 1.9989999437316428,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.3289410092690962,
+          -0.34342977527653035,
+          1.755164162640547,
+          -1.411734153618364,
+          1.8997370094571604,
+          -1.046838585349979
+        ],
+        "position_error_mm": 1.594534533708445e-08,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 1.9990000127768568,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          1.9387588655165469,
+          -1.3616199941900728,
+          1.7551644060445262,
+          -0.39354617001819125,
+          -0.3679628656251278,
+          0.9434906911732746
+        ],
+        "position_error_mm": 2.2642366680035468e-08,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 1.9990000227664075,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          1.9387588655065928,
+          -0.8744658956680457,
+          1.0386926487307446,
+          2.977367656262698,
+          0.36796286553823954,
+          0.43931748778189106
+        ],
+        "position_error_mm": 7.900541364634831e-09,
+        "direction_error_deg": 1.2074182697257333e-06,
+        "fruit_gap_mm": 1.9990000137503003,
+        "actual_geometry_valid": false,
+        "reason": "Self: link_3/link_5, -19.997 mm",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.32894100736968673,
+          -0.34342977616411186,
+          1.7551641631163721,
+          -1.411734153062147,
+          1.8997370060672052,
+          -0.7452687381977143
+        ],
+        "position_error_mm": 1.1073724637111646e-07,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 1.9989999824854208,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.3289410076309769,
+          -0.34342977602054425,
+          1.7551641631444292,
+          -1.4117341533950982,
+          1.8997370065333357,
+          0.7984276705388098
+        ],
+        "position_error_mm": 9.331856048533955e-08,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 1.998999985542975,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          1.938758865516691,
+          -1.3616199941759672,
+          1.7551644060412819,
+          -0.39354617007129195,
+          -0.3679628656274185,
+          -0.5080125505674141
+        ],
+        "position_error_mm": 2.3120020252065813e-08,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 1.9990000230637808,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.32894101017571103,
+          -0.14042176696469816,
+          1.038692367719717,
+          2.24332182074396,
+          -1.899737011048655,
+          -0.9251278235136637
+        ],
+        "position_error_mm": 2.0820877615430321e-07,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 1.9989999679748058,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.32894100857881714,
+          -0.1404217735407861,
+          1.0386923805980615,
+          2.2433218070432224,
+          -1.8997370082276253,
+          0.12859056157919002
+        ],
+        "position_error_mm": 4.055619060412366e-07,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 1.9990000205198852,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          1.938758865517324,
+          -0.8744658942905377,
+          1.0386926451655853,
+          2.977367651498256,
+          0.36796286606841655,
+          -0.21953125506087323
+        ],
+        "position_error_mm": 1.3354074913242286e-07,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 1.9990000935636645,
+        "actual_geometry_valid": false,
+        "reason": "Self: link_3/link_5, -19.997 mm",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          1.93875886550785,
+          -0.8744658954083986,
+          1.0386926480577747,
+          2.977367655370746,
+          0.36796286563468367,
+          0.3885996353445482
+        ],
+        "position_error_mm": 3.101327182341064e-08,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 1.9990000286102885,
+        "actual_geometry_valid": false,
+        "reason": "Self: link_3/link_5, -19.997 mm",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.32894100854246705,
+          -0.343429775630783,
+          1.7551641628960901,
+          -1.4117341535228347,
+          1.899737008172249,
+          -0.7992649922215106
+        ],
+        "position_error_mm": 3.886936994905826e-08,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 1.9990000090450641,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.3289410065586593,
+          -0.34342977649724177,
+          1.7551641635258852,
+          -1.4117341533855705,
+          1.899737004619282,
+          0.0025074602480725794
+        ],
+        "position_error_mm": 1.651390073133559e-07,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 1.9989999674337802,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.32894100937606907,
+          -0.14042176811266843,
+          1.0386923696095087,
+          2.2433218192215127,
+          -1.899737009647573,
+          0.31267822348533225
+        ],
+        "position_error_mm": 6.820430055855426e-08,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 1.9990000109886066,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.32894100830345097,
+          -0.3434297757510401,
+          1.7551641629795238,
+          -1.4117341534805528,
+          1.899737007751555,
+          0.47929712114579903
+        ],
+        "position_error_mm": 5.7483532262123435e-08,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 1.9990000088594349,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.3289410104050566,
+          -0.14042176602112436,
+          1.038692365913601,
+          2.2433218225536335,
+          -1.8997370114537537,
+          -0.5466202515716183
+        ],
+        "position_error_mm": 3.120752114621758e-07,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 1.9989999388710864,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.3289410099525605,
+          -0.34342977494560445,
+          1.755164162114088,
+          -1.4117341530975187,
+          1.8997370106541687,
+          0.1901269654605504
+        ],
+        "position_error_mm": 8.64039251175432e-08,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 1.9990000026135282,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          1.9387588655299592,
+          -1.3616199934286293,
+          1.755164405877357,
+          -0.39354617289421434,
+          -0.36796286576588577,
+          0.3055412176858636
+        ],
+        "position_error_mm": 4.834433601033374e-08,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 1.999000038718772,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.32894101022718714,
+          -0.343429774879343,
+          1.7551641622013263,
+          -1.4117341533421526,
+          1.8997370111686427,
+          -0.014422033813154655
+        ],
+        "position_error_mm": 8.077071108421992e-08,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 1.9990000319728904,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.3289410093577814,
+          0.8744653134915593,
+          -1.0386923709324873,
+          -2.9773658298504784,
+          -1.8997370096072268,
+          1.020288284104313
+        ],
+        "position_error_mm": 2.673282138789704e-08,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 1.9990000104683145,
+        "actual_geometry_valid": false,
+        "reason": "Self: link_3/link_5, -10.307 mm",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          1.9387588654764276,
+          -1.3616199963904962,
+          1.755164406470307,
+          -0.3935461615259103,
+          -0.367962865196694,
+          -0.0424717513370394
+        ],
+        "position_error_mm": 5.222434879143463e-08,
+        "direction_error_deg": 1.2074182697257333e-06,
+        "fruit_gap_mm": 1.9989999738270134,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          1.938758865512768,
+          -1.3616199944338943,
+          1.7551644060993197,
+          -0.3935461690991654,
+          -0.36796286558192287,
+          0.17214732570258096
+        ],
+        "position_error_mm": 1.4428231709822215e-08,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 1.9990000177033604,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.3289410088517991,
+          -0.34342977547392084,
+          1.755164162816621,
+          -1.4117341536421855,
+          1.8997370087155858,
+          -1.148131008287207
+        ],
+        "position_error_mm": 1.6561706774292344e-08,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 1.9990000104823589,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.3289410078590826,
+          -0.3434297759078932,
+          1.7551641631144064,
+          -1.4117341535358578,
+          1.899737006940458,
+          0.413376223295548
+        ],
+        "position_error_mm": 7.839516785989173e-08,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 1.9989999889089491,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          1.9387588654963395,
+          -1.3616199954214487,
+          1.755164406316764,
+          -0.3935461653691452,
+          -0.36796286540181594,
+          0.9984284283302591
+        ],
+        "position_error_mm": 1.892861168754107e-08,
+        "direction_error_deg": 1.2074182697257333e-06,
+        "fruit_gap_mm": 1.9989999969296444,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -0.3289410102451478,
+          -0.34342977478382,
+          1.755164162054192,
+          -1.411734153278454,
+          1.8997370111691396,
+          0.7398035329543242
+        ],
+        "position_error_mm": 1.0733243721374867e-07,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 1.999000001024466,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          1.9387588655297874,
+          -1.361619993376029,
+          1.7551644058626166,
+          -0.39354617308791723,
+          -0.3679628657713004,
+          1.046504568117512
+        ],
+        "position_error_mm": 5.006740695754507e-08,
+        "direction_error_deg": 0.0,
+        "fruit_gap_mm": 1.9990000396722176,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      },
+      {
+        "q_rad": [
+          -4.344426441703156,
+          -1.3616199964186022,
+          1.7551644064750909,
+          -0.3935461614162181,
+          -0.36796286519138494,
+          0.596659246696678
+        ],
+        "position_error_mm": 5.325355251510786e-08,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 1.9989999730307475,
+        "actual_geometry_valid": true,
+        "reason": "PASS",
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "UC0009",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0012",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0013",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0014",
+            "category": "unclassified"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "UC0015",
+            "category": "unclassified"
+          }
+        ]
+      }
+    ]
+  }
+}

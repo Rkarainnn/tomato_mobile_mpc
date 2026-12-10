@@ -1,8 +1,8 @@
 {
     "robot": "TM5-900",
     "coordinate_frame": "robot_base",
-    "source_urdf": "/home/hikaru/tm5_slam/models/tm5-900_fixed.urdf",
-    "collision_model": "/home/hikaru/tomato_mobile_mpc/results/robot_collision_model_v2/robot_collision_model_v2.json",
+    "source_urdf": "/home/hirosehikaru/tm5_slam/models/tm5-900_fixed.urdf",
+    "collision_model": "/home/hirosehikaru/tomato_mobile_mpc/results/robot_collision_model_v2/robot_collision_model_v2.json",
     "joint_names": [
         "joint_1",
         "joint_2",

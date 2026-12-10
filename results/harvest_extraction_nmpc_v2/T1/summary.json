@@ -1,0 +1,12 @@
+{
+  "target": "T1",
+  "status": "VALIDATION_FAILED",
+  "steps": 0,
+  "simulation_time_s": 0.0,
+  "final_minimum_clearance_mm": -18.399707655015305,
+  "remaining_interface_pairs": 24,
+  "mean_solver_ms": null,
+  "nmpc_executed": false,
+  "physical_contact_validated": false,
+  "history": []
+}

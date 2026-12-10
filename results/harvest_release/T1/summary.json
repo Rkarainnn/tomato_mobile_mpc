@@ -1,0 +1,35 @@
+{
+  "target": "T1",
+  "status": "VIRTUAL_RELEASE_SUCCESS",
+  "inside_basket_opening": true,
+  "initial_above_rim_mm": 34.99933790266952,
+  "vertical_release_distance_mm": 153.9993379026695,
+  "release_samples_checked": 155,
+  "final_fruit_center_m": [
+    0.299568963116494,
+    0.45003802090978534,
+    0.20762783329158618
+  ],
+  "final_payload_lower_m": [
+    0.256730269683914,
+    0.4112308882128861,
+    0.16100000000000003
+  ],
+  "final_payload_upper_m": [
+    0.33837609581339323,
+    0.49621887280154775,
+    0.2464349659884854
+  ],
+  "robot_joint_state_rad": [
+    1.2108991788056336,
+    0.0446459578750983,
+    1.307205651884709,
+    0.2189450520226819,
+    1.5707963279474688,
+    -7.328272018077356e-10
+  ],
+  "robot_moved_during_release": false,
+  "fruit_released": true,
+  "physical_release_validated": false,
+  "failure": null
+}

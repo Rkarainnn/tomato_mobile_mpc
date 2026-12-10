@@ -1,0 +1,32 @@
+[
+  {
+    "step": 1,
+    "minimum_clearance_mm": -11.94460255365996,
+    "remaining_deficit_mm": 370.3503746985999,
+    "active_interface_pairs": 24
+  },
+  {
+    "step": 2,
+    "minimum_clearance_mm": -2.6355760556464443,
+    "remaining_deficit_mm": 183.51613602737956,
+    "active_interface_pairs": 24
+  },
+  {
+    "step": 3,
+    "minimum_clearance_mm": 6.505467334166774,
+    "remaining_deficit_mm": 39.30357717206644,
+    "active_interface_pairs": 10
+  },
+  {
+    "step": 4,
+    "minimum_clearance_mm": 14.406539950640079,
+    "remaining_deficit_mm": 8.962648454333676,
+    "active_interface_pairs": 4
+  },
+  {
+    "step": 5,
+    "minimum_clearance_mm": 21.540293774507493,
+    "remaining_deficit_mm": 0.0,
+    "active_interface_pairs": 0
+  }
+]

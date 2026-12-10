@@ -1,0 +1,43 @@
+{
+  "target": "T4",
+  "old_obstacles": 3359,
+  "new_obstacles": 3443,
+  "refined_obstacles": 5,
+  "voxel_m": 0.005,
+  "padding_m": 0.008,
+  "observed_point_coverage_passed": true,
+  "free_space_validated": false,
+  "unmatched_ids": [],
+  "details": [
+    {
+      "obstacle": "UC0069_F0005",
+      "points": 48,
+      "children": 16,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0069_F0007",
+      "points": 24,
+      "children": 8,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0073_F0007",
+      "points": 24,
+      "children": 4,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0142",
+      "points": 13,
+      "children": 10,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0172",
+      "points": 150,
+      "children": 51,
+      "coverage_passed": true
+    }
+  ]
+}

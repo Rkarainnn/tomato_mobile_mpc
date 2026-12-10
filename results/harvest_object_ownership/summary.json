@@ -1,0 +1,30 @@
+{
+  "original_points": 229275,
+  "unknown_points": 33626,
+  "unresolved_unknown_points": 806,
+  "movable_unknown_points": 802,
+  "scan_views": 13,
+  "simulation_ground_truth_used": true,
+  "targets": {
+    "T1": {
+      "calyx_points": 148,
+      "stem_points": 41,
+      "movable_unknown_points": 189
+    },
+    "T2": {
+      "calyx_points": 136,
+      "stem_points": 29,
+      "movable_unknown_points": 165
+    },
+    "T3": {
+      "calyx_points": 172,
+      "stem_points": 36,
+      "movable_unknown_points": 208
+    },
+    "T4": {
+      "calyx_points": 208,
+      "stem_points": 32,
+      "movable_unknown_points": 240
+    }
+  }
+}

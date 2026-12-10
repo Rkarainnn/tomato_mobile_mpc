@@ -1595,6 +1595,26 @@ def main():
 
         baseline.set_q(robot, joints, HOME)
 
+        # Restore TM5-900 appearance
+        robot_colors = {
+            0: [0.32, 0.34, 0.37, 1],
+            1: [0.78, 0.80, 0.82, 1],
+            2: [0.82, 0.84, 0.86, 1],
+            3: [0.78, 0.80, 0.82, 1],
+            4: [0.32, 0.34, 0.37, 1],
+            5: [0.78, 0.80, 0.82, 1],
+            6: [0.32, 0.34, 0.37, 1],
+            7: [0.20, 0.22, 0.24, 1]
+        }
+
+        for link, color in robot_colors.items():
+            p.changeVisualShape(
+                robot,
+                link,
+                rgbaColor=color
+            )
+
+
         base_validator = baseline.CollisionValidator(
 
             robot,

@@ -1,0 +1,42 @@
+{
+  "T1": {
+    "radius_mm": 36.756203874687195,
+    "nearby_unknown_points": 272,
+    "inside_fruit_sphere": 133,
+    "association_candidates": 163,
+    "inside_association_candidates": 133,
+    "inside_ambiguous_points": 0,
+    "association_validated": false,
+    "points_removed": 0
+  },
+  "T2": {
+    "radius_mm": 37.31835856802258,
+    "nearby_unknown_points": 245,
+    "inside_fruit_sphere": 125,
+    "association_candidates": 142,
+    "inside_association_candidates": 121,
+    "inside_ambiguous_points": 4,
+    "association_validated": false,
+    "points_removed": 0
+  },
+  "T3": {
+    "radius_mm": 38.39073378409983,
+    "nearby_unknown_points": 514,
+    "inside_fruit_sphere": 163,
+    "association_candidates": 195,
+    "inside_association_candidates": 162,
+    "inside_ambiguous_points": 1,
+    "association_validated": false,
+    "points_removed": 0
+  },
+  "T4": {
+    "radius_mm": 38.475854870839925,
+    "nearby_unknown_points": 649,
+    "inside_fruit_sphere": 192,
+    "association_candidates": 241,
+    "inside_association_candidates": 192,
+    "inside_ambiguous_points": 0,
+    "association_validated": false,
+    "points_removed": 0
+  }
+}

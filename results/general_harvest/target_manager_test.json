@@ -1,0 +1,64 @@
+{
+  "total_targets": 4,
+  "targets": [
+    {
+      "target_id": "T1",
+      "center_m": [
+        0.510212347830345,
+        -0.20033215282221073,
+        0.7203268987624304
+      ],
+      "radius_m": 0.03675620387468719,
+      "status": "COMPLETED",
+      "attempts": 1,
+      "failure_reason": ""
+    },
+    {
+      "target_id": "T2",
+      "center_m": [
+        0.5107902835700274,
+        0.20010834501685926,
+        0.7202816597614766
+      ],
+      "radius_m": 0.03731835856802258,
+      "status": "COMPLETED",
+      "attempts": 1,
+      "failure_reason": ""
+    },
+    {
+      "target_id": "T3",
+      "center_m": [
+        0.700751529274252,
+        -0.19999573582169175,
+        0.46025566393078987
+      ],
+      "radius_m": 0.03839073378409983,
+      "status": "COMPLETED",
+      "attempts": 1,
+      "failure_reason": ""
+    },
+    {
+      "target_id": "T4",
+      "center_m": [
+        0.7010222662477754,
+        0.20027131279510105,
+        0.4601592711585049
+      ],
+      "radius_m": 0.038475854870839925,
+      "status": "COMPLETED",
+      "attempts": 1,
+      "failure_reason": ""
+    }
+  ],
+  "counts": {
+    "PENDING": 0,
+    "ACTIVE": 0,
+    "ATTACHED": 0,
+    "COMPLETED": 4,
+    "FAILED": 0
+  },
+  "state_machine_test_passed": true,
+  "robot_motion_executed": false,
+  "nmpc_executed": false,
+  "test_only": true
+}

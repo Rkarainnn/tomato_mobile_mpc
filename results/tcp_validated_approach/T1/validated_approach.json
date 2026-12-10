@@ -1,0 +1,242 @@
+{
+  "target_id": "T1",
+  "selected": {
+    "rank": 5,
+    "candidate": {
+      "yaw_deg": 60,
+      "elevation_deg": 30,
+      "direction": [
+        0.43301270189221946,
+        0.75,
+        0.49999999999999994
+      ],
+      "target_m": [
+        0.493430419275481,
+        -0.22939930572822612,
+        0.7009487968250868
+      ],
+      "feasible_count": 3,
+      "best": {
+        "q_rad": [
+          2.0817935634952893,
+          -1.697377069906658,
+          1.5685159052942779,
+          -0.717548218063332,
+          0.7310345210027989,
+          0.0025074602480725794
+        ],
+        "position_error_mm": 7.6299410015623e-07,
+        "direction_error_deg": 8.537736462515939e-07,
+        "fruit_gap_mm": 1.9990004148032272,
+        "joint_distance_rad": 2.383990835860646
+      }
+    },
+    "path_valid": true,
+    "reason": "PASS",
+    "violations": []
+  },
+  "results": [
+    {
+      "rank": 1,
+      "candidate": {
+        "yaw_deg": -60,
+        "elevation_deg": 30,
+        "direction": [
+          0.43301270189221946,
+          -0.75,
+          0.49999999999999994
+        ],
+        "target_m": [
+          0.493430419275481,
+          -0.17126499991619534,
+          0.7009487968250868
+        ],
+        "feasible_count": 5,
+        "best": {
+          "q_rad": [
+            0.39599813874280226,
+            -0.36283459005261787,
+            1.8218064592274394,
+            0.32876548713676357,
+            -0.5375129242544672,
+            0.5491468597273639
+          ],
+          "position_error_mm": 2.149351896207882e-06,
+          "direction_error_deg": 1.9090959104164224e-06,
+          "fruit_gap_mm": 1.9990020693040553,
+          "joint_distance_rad": 1.5994134396404798
+        }
+      },
+      "path_valid": false,
+      "reason": "Environment clearance violation",
+      "violations": [
+        {
+          "capsule": 6,
+          "obstacle": "UC0014_F0006",
+          "category": "unclassified"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "candidate": {
+        "yaw_deg": -60,
+        "elevation_deg": 45,
+        "direction": [
+          0.35355339059327384,
+          -0.6123724356957946,
+          0.7071067811865475
+        ],
+        "target_m": [
+          0.49650996054392516,
+          -0.17659892185714574,
+          0.6929221241895908
+        ],
+        "feasible_count": 2,
+        "best": {
+          "q_rad": [
+            0.2694486081546262,
+            -0.3052521082580342,
+            1.928744688127061,
+            0.1936201603163228,
+            -0.8170259248617738,
+            0.0
+          ],
+          "position_error_mm": 5.371565113385317e-07,
+          "direction_error_deg": 1.4787793334710982e-06,
+          "fruit_gap_mm": 1.9990004756770472,
+          "joint_distance_rad": 1.7425617754321097
+        }
+      },
+      "path_valid": false,
+      "reason": "Environment clearance violation",
+      "violations": [
+        {
+          "capsule": 6,
+          "obstacle": "UC0009_F0000",
+          "category": "unclassified"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "candidate": {
+        "yaw_deg": -90,
+        "elevation_deg": 30,
+        "direction": [
+          5.3028761936245346e-17,
+          -0.8660254037844387,
+          0.49999999999999994
+        ],
+        "target_m": [
+          0.510212347830345,
+          -0.16676829571248272,
+          0.7009487968250868
+        ],
+        "feasible_count": 4,
+        "best": {
+          "q_rad": [
+            0.3595452966817942,
+            0.003437448097093939,
+            1.713653746447064,
+            -0.69361322609099,
+            -0.6255367320483277,
+            0.0
+          ],
+          "position_error_mm": 1.3010479043699205e-06,
+          "direction_error_deg": 1.7075472925031877e-06,
+          "fruit_gap_mm": 1.998998715405008,
+          "joint_distance_rad": 1.8010494916221977
+        }
+      },
+      "path_valid": false,
+      "reason": "Environment clearance violation",
+      "violations": [
+        {
+          "capsule": 6,
+          "obstacle": "UC0009_F0000",
+          "category": "unclassified"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "candidate": {
+        "yaw_deg": -30,
+        "elevation_deg": 30,
+        "direction": [
+          0.7500000000000001,
+          -0.4330127018922193,
+          0.49999999999999994
+        ],
+        "target_m": [
+          0.48114519492432956,
+          -0.18355022426734674,
+          0.7009487968250868
+        ],
+        "feasible_count": 6,
+        "best": {
+          "q_rad": [
+            0.19133604830100018,
+            -0.46211803909064364,
+            1.7258537548672699,
+            1.2250986829910804,
+            -0.9670397371238263,
+            -0.6350156882092677
+          ],
+          "position_error_mm": 6.168789379113972e-07,
+          "direction_error_deg": 1.2074182697257333e-06,
+          "fruit_gap_mm": 1.9989996642907695,
+          "joint_distance_rad": 2.2672257564418827
+        }
+      },
+      "path_valid": false,
+      "reason": "Environment clearance violation",
+      "violations": [
+        {
+          "capsule": 7,
+          "obstacle": "UC0009_F0000",
+          "category": "unclassified"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "candidate": {
+        "yaw_deg": 60,
+        "elevation_deg": 30,
+        "direction": [
+          0.43301270189221946,
+          0.75,
+          0.49999999999999994
+        ],
+        "target_m": [
+          0.493430419275481,
+          -0.22939930572822612,
+          0.7009487968250868
+        ],
+        "feasible_count": 3,
+        "best": {
+          "q_rad": [
+            2.0817935634952893,
+            -1.697377069906658,
+            1.5685159052942779,
+            -0.717548218063332,
+            0.7310345210027989,
+            0.0025074602480725794
+          ],
+          "position_error_mm": 7.6299410015623e-07,
+          "direction_error_deg": 8.537736462515939e-07,
+          "fruit_gap_mm": 1.9990004148032272,
+          "joint_distance_rad": 2.383990835860646
+        }
+      },
+      "path_valid": true,
+      "reason": "PASS",
+      "violations": []
+    }
+  ],
+  "path_type": "joint_space_linear",
+  "sampled_validation_only": true,
+  "physical_contact_validated": false
+}

@@ -1,0 +1,139 @@
+{
+  "target": "T3",
+  "old_obstacles": 3542,
+  "new_obstacles": 3979,
+  "refined_obstacles": 21,
+  "voxel_m": 0.005,
+  "padding_m": 0.008,
+  "observed_point_coverage_passed": true,
+  "free_space_validated": false,
+  "unmatched_ids": [],
+  "details": [
+    {
+      "obstacle": "UC0061_F0004",
+      "points": 24,
+      "children": 9,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0061_F0006",
+      "points": 24,
+      "children": 9,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0061_F0008",
+      "points": 14,
+      "children": 5,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0061_F0010",
+      "points": 14,
+      "children": 5,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0065_F0003",
+      "points": 27,
+      "children": 12,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0065_F0004",
+      "points": 24,
+      "children": 12,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0065_F0006",
+      "points": 24,
+      "children": 9,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0065_F0007",
+      "points": 24,
+      "children": 9,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0065_F0008",
+      "points": 14,
+      "children": 6,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0065_F0010",
+      "points": 14,
+      "children": 5,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0065_F0012",
+      "points": 3,
+      "children": 1,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0066_F0007",
+      "points": 3,
+      "children": 1,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0081_F0007",
+      "points": 18,
+      "children": 8,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0118",
+      "points": 139,
+      "children": 47,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0119",
+      "points": 270,
+      "children": 86,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0120",
+      "points": 284,
+      "children": 98,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0142",
+      "points": 13,
+      "children": 10,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0153",
+      "points": 16,
+      "children": 10,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0156",
+      "points": 15,
+      "children": 12,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0306",
+      "points": 121,
+      "children": 62,
+      "coverage_passed": true
+    },
+    {
+      "obstacle": "UC0318",
+      "points": 72,
+      "children": 42,
+      "coverage_passed": true
+    }
+  ]
+}

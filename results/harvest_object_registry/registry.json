@@ -1,0 +1,86 @@
+{
+  "A": {
+    "fruit_id": 847,
+    "calyx_id": 848,
+    "stem_id": 849,
+    "movable_ids": [
+      847,
+      848,
+      849
+    ],
+    "center_m": [
+      0.51,
+      -0.2,
+      0.72
+    ],
+    "radius_m": 0.037,
+    "cut_point_m": [
+      0.51,
+      -0.2,
+      0.76945
+    ]
+  },
+  "B": {
+    "fruit_id": 852,
+    "calyx_id": 853,
+    "stem_id": 854,
+    "movable_ids": [
+      852,
+      853,
+      854
+    ],
+    "center_m": [
+      0.51,
+      0.2,
+      0.72
+    ],
+    "radius_m": 0.037,
+    "cut_point_m": [
+      0.51,
+      0.2,
+      0.76945
+    ]
+  },
+  "C": {
+    "fruit_id": 877,
+    "calyx_id": 878,
+    "stem_id": 879,
+    "movable_ids": [
+      877,
+      878,
+      879
+    ],
+    "center_m": [
+      0.7,
+      -0.2,
+      0.46
+    ],
+    "radius_m": 0.038,
+    "cut_point_m": [
+      0.7,
+      -0.2,
+      0.5103
+    ]
+  },
+  "D": {
+    "fruit_id": 902,
+    "calyx_id": 903,
+    "stem_id": 904,
+    "movable_ids": [
+      902,
+      903,
+      904
+    ],
+    "center_m": [
+      0.7,
+      0.2,
+      0.46
+    ],
+    "radius_m": 0.038,
+    "cut_point_m": [
+      0.7,
+      0.2,
+      0.5103
+    ]
+  }
+}

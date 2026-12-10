@@ -1,0 +1,41 @@
+{
+  "status": "EXTRACTION_CANDIDATE",
+  "initial_violations": 0,
+  "accepted_samples": 6,
+  "initial_minimum_clearance_mm": -18.494348036442503,
+  "final_minimum_clearance_mm": 25.453163460610632,
+  "remaining_interface_pairs": 0,
+  "history": [
+    {
+      "step": 1,
+      "minimum_clearance_mm": -12.039242935087307,
+      "active_pairs": 24
+    },
+    {
+      "step": 2,
+      "minimum_clearance_mm": -2.7302164370737905,
+      "active_pairs": 24
+    },
+    {
+      "step": 3,
+      "minimum_clearance_mm": 6.410826952739451,
+      "active_pairs": 10
+    },
+    {
+      "step": 4,
+      "minimum_clearance_mm": 15.722989702525187,
+      "active_pairs": 1
+    },
+    {
+      "step": 5,
+      "minimum_clearance_mm": 25.453163460610632,
+      "active_pairs": 0
+    }
+  ],
+  "nmpc_executed": false,
+  "physical_contact_validated": false,
+  "target": "T1",
+  "environment_obstacles": 1911,
+  "payload_capsules": 8,
+  "planning_time_s": 2.6534487979988626
+}

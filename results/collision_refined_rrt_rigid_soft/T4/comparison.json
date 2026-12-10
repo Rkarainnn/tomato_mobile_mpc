@@ -1,0 +1,118 @@
+{
+  "target_id": "T4",
+  "planner": "RRT-Connect",
+  "sampled_validation_only": true,
+  "physical_force_validated": false,
+  "modes": {
+    "SOFT_CLEARANCE": {
+      "status": "PASS",
+      "planning_time_s": 9.733122139999978,
+      "waypoints": 46,
+      "validation_samples": 816,
+      "tcp_path_length_m": 2.3151931938844372,
+      "joint_path_length_rad": 8.947192693670736,
+      "max_overlap_mm": 0.0,
+      "max_force_proxy_N": 0.0,
+      "contact_samples": 0,
+      "goal": {
+        "yaw_deg": 75,
+        "elevation_deg": 40,
+        "direction": [
+          0.19826689127414615,
+          0.739942111693848,
+          0.6427876096865393
+        ],
+        "target_m": [
+          0.6929972443308705,
+          0.17032152326935804,
+          0.43414189315605844
+        ],
+        "q_rad": [
+          0.15383733619307766,
+          0.4499720627142028,
+          1.6864505910310292,
+          -0.11712637717496419,
+          -2.347344213994705,
+          1.426867054910268
+        ],
+        "position_error_mm": 6.702959621600484e-05,
+        "direction_error_deg": 0.0003250153787841047,
+        "fruit_gap_mm": 1.9989478214205922,
+        "joint_distance_rad": 3.664276792783702,
+        "contact_pairs": 0,
+        "max_overlap_mm": 0.0,
+        "max_force_proxy_N": 0.0,
+        "force_cost": 0,
+        "score": 3.664276792783702,
+        "contacts": [],
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "L0077",
+            "category": "soft"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "L0087",
+            "category": "soft"
+          }
+        ]
+      }
+    },
+    "RIGID_SOFT": {
+      "status": "PASS",
+      "planning_time_s": 9.708444800000507,
+      "waypoints": 46,
+      "validation_samples": 816,
+      "tcp_path_length_m": 2.3151931938844372,
+      "joint_path_length_rad": 8.947192693670736,
+      "max_overlap_mm": 0.0,
+      "max_force_proxy_N": 0.0,
+      "contact_samples": 0,
+      "goal": {
+        "yaw_deg": 75,
+        "elevation_deg": 40,
+        "direction": [
+          0.19826689127414615,
+          0.739942111693848,
+          0.6427876096865393
+        ],
+        "target_m": [
+          0.6929972443308705,
+          0.17032152326935804,
+          0.43414189315605844
+        ],
+        "q_rad": [
+          0.15383733619307766,
+          0.4499720627142028,
+          1.6864505910310292,
+          -0.11712637717496419,
+          -2.347344213994705,
+          1.426867054910268
+        ],
+        "position_error_mm": 6.702959621600484e-05,
+        "direction_error_deg": 0.0003250153787841047,
+        "fruit_gap_mm": 1.9989478214205922,
+        "joint_distance_rad": 3.664276792783702,
+        "contact_pairs": 0,
+        "max_overlap_mm": 0.0,
+        "max_force_proxy_N": 0.0,
+        "force_cost": 0,
+        "score": 3.664276792783702,
+        "contacts": [],
+        "violations": [
+          {
+            "capsule": 7,
+            "obstacle": "L0077",
+            "category": "soft"
+          },
+          {
+            "capsule": 7,
+            "obstacle": "L0087",
+            "category": "soft"
+          }
+        ]
+      }
+    }
+  }
+}

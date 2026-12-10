@@ -1,0 +1,262 @@
+{
+  "total_targets": 4,
+  "passed_targets": 2,
+  "all_targets_passed": false,
+  "targets": {
+    "T1": {
+      "status": "EXTRACTION_CANDIDATE",
+      "initial_violations": 0,
+      "accepted_samples": 6,
+      "initial_minimum_clearance_mm": -18.494348036442503,
+      "final_minimum_clearance_mm": 25.453163460610632,
+      "remaining_interface_pairs": 0,
+      "history": [
+        {
+          "step": 1,
+          "minimum_clearance_mm": -12.039242935087307,
+          "active_pairs": 24
+        },
+        {
+          "step": 2,
+          "minimum_clearance_mm": -2.7302164370737905,
+          "active_pairs": 24
+        },
+        {
+          "step": 3,
+          "minimum_clearance_mm": 6.410826952739451,
+          "active_pairs": 10
+        },
+        {
+          "step": 4,
+          "minimum_clearance_mm": 15.722989702525187,
+          "active_pairs": 1
+        },
+        {
+          "step": 5,
+          "minimum_clearance_mm": 25.453163460610632,
+          "active_pairs": 0
+        }
+      ],
+      "nmpc_executed": false,
+      "physical_contact_validated": false,
+      "target": "T1",
+      "environment_obstacles": 1911,
+      "payload_capsules": 8,
+      "planning_time_s": 2.6534487979988626
+    },
+    "T2": {
+      "status": "EXTRACTION_CANDIDATE",
+      "initial_violations": 0,
+      "accepted_samples": 4,
+      "initial_minimum_clearance_mm": -18.881393544557746,
+      "final_minimum_clearance_mm": 28.67889034747702,
+      "remaining_interface_pairs": 0,
+      "history": [
+        {
+          "step": 1,
+          "minimum_clearance_mm": -5.943649361614407,
+          "active_pairs": 24
+        },
+        {
+          "step": 2,
+          "minimum_clearance_mm": 10.779889002150782,
+          "active_pairs": 3
+        },
+        {
+          "step": 3,
+          "minimum_clearance_mm": 28.67889034747702,
+          "active_pairs": 0
+        }
+      ],
+      "nmpc_executed": false,
+      "physical_contact_validated": false,
+      "target": "T2",
+      "environment_obstacles": 1931,
+      "payload_capsules": 8,
+      "planning_time_s": 1.7226095340010943
+    },
+    "T3": {
+      "status": "START_BLOCKED",
+      "initial_violations": 34,
+      "blockers": [
+        {
+          "pair": "fruit:LOCAL_ROD_430",
+          "distance_mm": -50.99127407181338
+        },
+        {
+          "pair": "calyx_0:LOCAL_ROD_25",
+          "distance_mm": -7.288286251789038
+        },
+        {
+          "pair": "fruit:LOCAL_ROD_24",
+          "distance_mm": -7.224343727823934
+        },
+        {
+          "pair": "fruit:LOCAL_ROD_25",
+          "distance_mm": -6.37439114881605
+        },
+        {
+          "pair": "fruit:LOCAL_ROD_117",
+          "distance_mm": -4.567835839155377
+        },
+        {
+          "pair": "calyx_0:LOCAL_ROD_24",
+          "distance_mm": -0.5638937986178165
+        },
+        {
+          "pair": "calyx_0:LOCAL_ROD_346",
+          "distance_mm": 0.4353751331507739
+        },
+        {
+          "pair": "fruit:LOCAL_ROD_23",
+          "distance_mm": 2.644409103102548
+        },
+        {
+          "pair": "calyx_0:LOCAL_ROD_26",
+          "distance_mm": 5.669391821243861
+        },
+        {
+          "pair": "calyx_3:LOCAL_ROD_430",
+          "distance_mm": 7.132954513570088
+        },
+        {
+          "pair": "calyx_0:LOCAL_ROD_430",
+          "distance_mm": 7.13655507661344
+        },
+        {
+          "pair": "fruit:LOCAL_ROD_346",
+          "distance_mm": 8.016213227739897
+        },
+        {
+          "pair": "calyx_0:UC_FINE_00018",
+          "distance_mm": 8.59232542760703
+        },
+        {
+          "pair": "calyx_0:LOCAL_ROD_117",
+          "distance_mm": 8.633898694352162
+        },
+        {
+          "pair": "calyx_0:UC_FINE_00013",
+          "distance_mm": 8.680857658597606
+        },
+        {
+          "pair": "calyx_0:UC_FINE_00026",
+          "distance_mm": 9.219434167228131
+        },
+        {
+          "pair": "calyx_0:UC_FINE_00008",
+          "distance_mm": 9.591943571728311
+        },
+        {
+          "pair": "calyx_0:UC_FINE_00019",
+          "distance_mm": 11.292620277222213
+        },
+        {
+          "pair": "fruit:LOCAL_ROD_26",
+          "distance_mm": 12.127385716190417
+        },
+        {
+          "pair": "fruit:UC_FINE_00013",
+          "distance_mm": 12.391433700835162
+        }
+      ],
+      "target": "T3",
+      "environment_obstacles": 2118,
+      "payload_capsules": 8,
+      "planning_time_s": 0.1847998719968018,
+      "nmpc_executed": false
+    },
+    "T4": {
+      "status": "START_BLOCKED",
+      "initial_violations": 47,
+      "blockers": [
+        {
+          "pair": "fruit:LOCAL_ROD_845",
+          "distance_mm": -51.215976425260806
+        },
+        {
+          "pair": "fruit:LOCAL_ROD_439",
+          "distance_mm": -9.056649321203807
+        },
+        {
+          "pair": "fruit:LOCAL_ROD_440",
+          "distance_mm": -8.795285381003277
+        },
+        {
+          "pair": "calyx_0:LOCAL_ROD_440",
+          "distance_mm": -8.747007694379512
+        },
+        {
+          "pair": "fruit:LOCAL_ROD_532",
+          "distance_mm": -6.895050699220334
+        },
+        {
+          "pair": "calyx_0:LOCAL_ROD_439",
+          "distance_mm": -1.1173284214828163
+        },
+        {
+          "pair": "fruit:UC_FINE_00028",
+          "distance_mm": -0.3525125431080717
+        },
+        {
+          "pair": "calyx_0:LOCAL_ROD_761",
+          "distance_mm": -0.2740736941514962
+        },
+        {
+          "pair": "fruit:UC_FINE_00036",
+          "distance_mm": -0.0910928636263103
+        },
+        {
+          "pair": "fruit:LOCAL_ROD_438",
+          "distance_mm": -0.06746175217108019
+        },
+        {
+          "pair": "fruit:L0087",
+          "distance_mm": 2.346575191302637
+        },
+        {
+          "pair": "calyx_0:UC_FINE_00051",
+          "distance_mm": 2.9053235193074003
+        },
+        {
+          "pair": "fruit:UC_FINE_00056",
+          "distance_mm": 4.224194105993395
+        },
+        {
+          "pair": "calyx_0:LOCAL_ROD_441",
+          "distance_mm": 5.1399877623493735
+        },
+        {
+          "pair": "calyx_0:UC_FINE_00052",
+          "distance_mm": 5.652287398777708
+        },
+        {
+          "pair": "robot_7:L0087",
+          "distance_mm": 6.623299580570405
+        },
+        {
+          "pair": "fruit:LOCAL_ROD_761",
+          "distance_mm": 6.829549478591108
+        },
+        {
+          "pair": "calyx_3:LOCAL_ROD_845",
+          "distance_mm": 6.970467626804928
+        },
+        {
+          "pair": "calyx_0:LOCAL_ROD_845",
+          "distance_mm": 6.974163938459989
+        },
+        {
+          "pair": "calyx_0:UC_FINE_00029",
+          "distance_mm": 8.26641595428049
+        }
+      ],
+      "target": "T4",
+      "environment_obstacles": 2184,
+      "payload_capsules": 8,
+      "planning_time_s": 0.18969647800258826,
+      "nmpc_executed": false
+    }
+  },
+  "nmpc_executed": false
+}

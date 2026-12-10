@@ -1,0 +1,31 @@
+{
+  "points": {
+    "828": {
+      "xyz_m": [
+        0.5080080055160812,
+        -0.19924913002217995,
+        0.7701663462416386
+      ],
+      "raw_ids": [
+        849,
+        851
+      ],
+      "interface_candidate": true
+    },
+    "885": {
+      "xyz_m": [
+        0.5116536192397432,
+        -0.20292608748348473,
+        0.7703776360095371
+      ],
+      "raw_ids": [
+        849,
+        851
+      ],
+      "interface_candidate": true
+    }
+  },
+  "removed_boxes": 144,
+  "rebuilt_boxes": 0,
+  "physical_contact_validated": false
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "view": "S0",
+    "ik_position_error_mm": 9.56271844148882e-06,
+    "ik_angle_error_deg": 2.831646840510158e-06,
+    "status": "SCANNED",
+    "points": 83850
+  },
+  {
+    "view": "S1",
+    "ik_position_error_mm": 1.2490058688514435e-05,
+    "ik_angle_error_deg": 0.0,
+    "status": "SCANNED",
+    "points": 47106
+  },
+  {
+    "view": "S2",
+    "ik_position_error_mm": 3.608340545556805e-05,
+    "ik_angle_error_deg": 0.0,
+    "status": "SCANNED",
+    "points": 136438
+  },
+  {
+    "view": "S3",
+    "ik_position_error_mm": 1.9427737058278772e-05,
+    "ik_angle_error_deg": 1.7075472925031877e-06,
+    "status": "SCANNED",
+    "points": 39711
+  },
+  {
+    "view": "S4",
+    "ik_position_error_mm": 4.3384717624100406e-05,
+    "ik_angle_error_deg": 0.0,
+    "status": "SCANNED",
+    "points": 118102
+  },
+  {
+    "view": "S5",
+    "ik_position_error_mm": 6.614738550249866e-06,
+    "ik_angle_error_deg": 1.2074182697257333e-06,
+    "status": "SCANNED",
+    "points": 47395
+  },
+  {
+    "view": "S6",
+    "ik_position_error_mm": 1.3097602597756182e-05,
+    "ik_angle_error_deg": 0.0,
+    "status": "SCANNED",
+    "points": 77169
+  },
+  {
+    "view": "S7",
+    "ik_position_error_mm": 1.634478458664782e-05,
+    "ik_angle_error_deg": 1.2074182697257333e-06,
+    "status": "SCANNED",
+    "points": 73520
+  },
+  {
+    "view": "S8",
+    "ik_position_error_mm": 3.723554656141524e-05,
+    "ik_angle_error_deg": 2.091309789151873e-06,
+    "status": "SCANNED",
+    "points": 45670
+  },
+  {
+    "view": "S9",
+    "ik_position_error_mm": 9.57961392412726e-06,
+    "ik_angle_error_deg": 8.537736462515939e-07,
+    "status": "SCANNED",
+    "points": 93443
+  },
+  {
+    "view": "S10",
+    "ik_position_error_mm": 2.5693858300511325e-05,
+    "ik_angle_error_deg": 8.537736462515939e-07,
+    "status": "SCANNED",
+    "points": 42520
+  },
+  {
+    "view": "S11",
+    "ik_position_error_mm": 2.668674253074826e-05,
+    "ik_angle_error_deg": 1.4787793334710982e-06,
+    "status": "SCANNED",
+    "points": 63554
+  },
+  {
+    "view": "S12",
+    "ik_position_error_mm": 3.0330900112605727e-05,
+    "ik_angle_error_deg": 2.091309789151873e-06,
+    "status": "SCANNED",
+    "points": 109009
+  }
+]

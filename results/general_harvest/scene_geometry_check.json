@@ -1,0 +1,76 @@
+{
+  "T1": {
+    "overlap_candidates": 0,
+    "deep_candidates": 0,
+    "conflicts": []
+  },
+  "T2": {
+    "overlap_candidates": 0,
+    "deep_candidates": 0,
+    "conflicts": []
+  },
+  "T3": {
+    "overlap_candidates": 1,
+    "deep_candidates": 1,
+    "conflicts": [
+      {
+        "rod_id": 430,
+        "source": "plant",
+        "rod_length_mm": 148.554801700137,
+        "rod_radius_mm": 1.0,
+        "centerline_distance_mm": 0.45478603067437845,
+        "fruit_radius_mm": 38.39073378409983,
+        "sphere_clearance_mm": -38.93594775342545,
+        "closest_point_m": [
+          0.7007501410823587,
+          -0.20037185330481758,
+          0.46
+        ],
+        "centerline_fraction": 0.3217935323953808,
+        "deep_intersection_candidate": true,
+        "a_m": [
+          0.7485537898778842,
+          -0.20054828923429607,
+          0.46
+        ],
+        "b_m": [
+          0.6,
+          -0.2,
+          0.46
+        ]
+      }
+    ]
+  },
+  "T4": {
+    "overlap_candidates": 1,
+    "deep_candidates": 1,
+    "conflicts": [
+      {
+        "rod_id": 845,
+        "source": "plant",
+        "rod_length_mm": 146.61787804543877,
+        "rod_radius_mm": 1.0,
+        "centerline_distance_mm": 0.6683467287395506,
+        "fruit_radius_mm": 38.475854870839925,
+        "sphere_clearance_mm": -38.807508142100374,
+        "closest_point_m": [
+          0.7010198389176205,
+          0.1996222256237953,
+          0.46
+        ],
+        "centerline_fraction": 0.3109943574038842,
+        "deep_intersection_candidate": true,
+        "a_m": [
+          0.7466168528562208,
+          0.19945171076570395,
+          0.46
+        ],
+        "b_m": [
+          0.6,
+          0.2,
+          0.46
+        ]
+      }
+    ]
+  }
+}

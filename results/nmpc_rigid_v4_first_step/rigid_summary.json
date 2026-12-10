@@ -1,0 +1,32 @@
+{
+    "controller": "Rigid Obstacle NMPC V4",
+    "status": "MAX_STEPS",
+    "target_id": "T1",
+    "target_m": [
+        0.330212347830345,
+        -0.20033215282221073,
+        0.7203268987624304
+    ],
+    "tomato_center_m": [
+        0.510212347830345,
+        -0.20033215282221073,
+        0.7203268987624304
+    ],
+    "environment_objects": 1915,
+    "prediction_steps": 10,
+    "dt_s": 0.1,
+    "initial_error_mm": 214.38585617195278,
+    "final_error_mm": 173.50902651864806,
+    "executed_steps": 1,
+    "simulated_duration_s": 0.1,
+    "mean_active_obstacles": 21.0,
+    "max_active_obstacles": 21,
+    "mean_solver_time_ms": 1057.2611609995874,
+    "mean_control_cycle_ms": 1355.9448400001202,
+    "cycle_deadline_misses": 1,
+    "leaves_treated_as_rigid": true,
+    "sampled_validation_only": true,
+    "occupancy_validation": false,
+    "camera_attachment_validated": false,
+    "real_robot_safety_validated": false
+}

@@ -1,0 +1,4610 @@
+[
+  {
+    "pair": "stem:UC0013_F0001_H0000",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0001_H0001",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0001_H0002",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0001_H0003",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0001_H0004",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0001_H0005",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0001_H0006",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0001_H0007",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0002_H0000",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0002_H0001",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0002_H0002",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0002_H0003",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0002_H0004",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0002_H0005",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0002_H0006",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0002_H0007",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0004_H0000",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0004_H0001",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0004_H0002",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0004_H0003",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0004_H0004",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0004_H0005",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0004_H0006",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0004_H0007",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0005_H0000",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0005_H0001",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0005_H0002",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0005_H0003",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0005_H0004",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0005_H0005",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0005_H0006",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0005_H0007",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0008_H0000",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0008_H0001",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0008_H0002",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0008_H0003",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0008_H0004",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0008_H0005",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0008_H0006",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0008_H0007",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0009_H0000",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0009_H0001",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0009_H0002",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0009_H0003",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0009_H0004",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0009_H0005",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0009_H0006",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0009_H0007",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0011_H0000",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0011_H0001",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0011_H0002",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0011_H0003",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0011_H0004",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0011_H0005",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0011_H0006",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0011_H0007",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0012_H0000",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0012_H0001",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0012_H0002",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0012_H0003",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0012_H0004",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0012_H0005",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0012_H0006",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0013_F0012_H0007",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0001_H0000",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0001_H0001",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0001_H0002",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0001_H0003",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0001_H0004",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0001_H0005",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0001_H0006",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0002_H0000",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0002_H0001",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0002_H0002",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0002_H0003",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0002_H0004",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0002_H0005",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0002_H0006",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0004_H0000",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0004_H0001",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0004_H0002",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0004_H0003",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0004_H0004",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0004_H0005",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0004_H0006",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0004_H0007",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0005_H0000",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0005_H0001",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0005_H0002",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0005_H0003",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0005_H0004",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0005_H0005",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0005_H0006",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0005_H0007",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0007_H0000",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0007_H0001",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0007_H0002",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0007_H0003",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0007_H0004",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0007_H0005",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0007_H0006",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0008_H0000",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0008_H0001",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0008_H0002",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0008_H0003",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0008_H0004",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0008_H0005",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0008_H0006",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0010_H0000",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0010_H0001",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0010_H0002",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0010_H0003",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0010_H0004",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0010_H0005",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0010_H0006",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0010_H0007",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0011_H0000",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0011_H0001",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0011_H0002",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0011_H0003",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0011_H0004",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0011_H0005",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0011_H0006",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0011_H0007",
+    "distance_mm": -6.619360124518082
+  },
+  {
+    "pair": "stem:UC0015_F0001_H0007",
+    "distance_mm": -6.271602415859724
+  },
+  {
+    "pair": "stem:UC0015_F0002_H0007",
+    "distance_mm": -6.271602415859724
+  },
+  {
+    "pair": "stem:UC0015_F0007_H0007",
+    "distance_mm": -6.271602415859724
+  },
+  {
+    "pair": "stem:UC0015_F0008_H0007",
+    "distance_mm": -6.271602415859724
+  },
+  {
+    "pair": "stem:UC0013_F0001_H0009",
+    "distance_mm": -5.5520263547911854
+  },
+  {
+    "pair": "stem:UC0013_F0002_H0009",
+    "distance_mm": -5.5520263547911854
+  },
+  {
+    "pair": "stem:UC0013_F0004_H0009",
+    "distance_mm": -5.5520263547911854
+  },
+  {
+    "pair": "stem:UC0013_F0005_H0009",
+    "distance_mm": -5.5520263547911854
+  },
+  {
+    "pair": "stem:UC0013_F0008_H0011",
+    "distance_mm": -5.5520263547911854
+  },
+  {
+    "pair": "stem:UC0013_F0009_H0011",
+    "distance_mm": -5.5520263547911854
+  },
+  {
+    "pair": "stem:UC0013_F0011_H0011",
+    "distance_mm": -5.5520263547911854
+  },
+  {
+    "pair": "stem:UC0013_F0012_H0011",
+    "distance_mm": -5.5520263547911854
+  },
+  {
+    "pair": "stem:UC0015_F0001_H0009",
+    "distance_mm": -5.5520263547911854
+  },
+  {
+    "pair": "stem:UC0015_F0002_H0009",
+    "distance_mm": -5.5520263547911854
+  },
+  {
+    "pair": "stem:UC0015_F0004_H0009",
+    "distance_mm": -5.5520263547911854
+  },
+  {
+    "pair": "stem:UC0015_F0005_H0009",
+    "distance_mm": -5.5520263547911854
+  },
+  {
+    "pair": "stem:UC0015_F0007_H0011",
+    "distance_mm": -5.5520263547911854
+  },
+  {
+    "pair": "stem:UC0015_F0008_H0011",
+    "distance_mm": -5.5520263547911854
+  },
+  {
+    "pair": "stem:UC0015_F0010_H0011",
+    "distance_mm": -5.5520263547911854
+  },
+  {
+    "pair": "stem:UC0015_F0011_H0011",
+    "distance_mm": -5.5520263547911854
+  },
+  {
+    "pair": "fruit:UC0013_F0001_H0000",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0013_F0001_H0002",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0013_F0001_H0003",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0013_F0001_H0005",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0013_F0001_H0006",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0013_F0004_H0000",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0013_F0004_H0002",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0013_F0004_H0003",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0013_F0004_H0005",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0013_F0004_H0006",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0013_F0008_H0000",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0013_F0008_H0002",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0013_F0008_H0003",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0013_F0008_H0005",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0013_F0008_H0006",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0013_F0011_H0000",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0013_F0011_H0002",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0013_F0011_H0003",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0013_F0011_H0005",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0013_F0011_H0006",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0015_F0001_H0000",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0015_F0001_H0001",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0015_F0001_H0003",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0015_F0001_H0004",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0015_F0001_H0006",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0015_F0004_H0000",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0015_F0004_H0002",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0015_F0004_H0003",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0015_F0004_H0005",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0015_F0004_H0006",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0015_F0007_H0000",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0015_F0007_H0001",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0015_F0007_H0003",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0015_F0007_H0004",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0015_F0007_H0006",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0015_F0010_H0000",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0015_F0010_H0002",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0015_F0010_H0003",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0015_F0010_H0005",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0015_F0010_H0006",
+    "distance_mm": 3.032314782308962
+  },
+  {
+    "pair": "fruit:UC0013_F0001_H0001",
+    "distance_mm": 3.243604550207488
+  },
+  {
+    "pair": "fruit:UC0013_F0004_H0001",
+    "distance_mm": 3.243604550207488
+  },
+  {
+    "pair": "fruit:UC0013_F0008_H0001",
+    "distance_mm": 3.243604550207488
+  },
+  {
+    "pair": "fruit:UC0013_F0011_H0001",
+    "distance_mm": 3.243604550207488
+  },
+  {
+    "pair": "fruit:UC0015_F0004_H0001",
+    "distance_mm": 3.243604550207488
+  },
+  {
+    "pair": "fruit:UC0015_F0010_H0001",
+    "distance_mm": 3.243604550207488
+  },
+  {
+    "pair": "calyx_1:UC0013_F0001_H0000",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0013_F0001_H0002",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0013_F0001_H0003",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0013_F0001_H0005",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0013_F0001_H0006",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0013_F0004_H0000",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0013_F0004_H0002",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0013_F0004_H0003",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0013_F0004_H0005",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0013_F0004_H0006",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0013_F0008_H0000",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0013_F0008_H0002",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0013_F0008_H0003",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0013_F0008_H0005",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0013_F0008_H0006",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0013_F0011_H0000",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0013_F0011_H0002",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0013_F0011_H0003",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0013_F0011_H0005",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0013_F0011_H0006",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0015_F0001_H0000",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0015_F0001_H0001",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0015_F0001_H0003",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0015_F0001_H0004",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0015_F0001_H0006",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0015_F0004_H0000",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0015_F0004_H0002",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0015_F0004_H0003",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0015_F0004_H0005",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0015_F0004_H0006",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0015_F0007_H0000",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0015_F0007_H0001",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0015_F0007_H0003",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0015_F0007_H0004",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0015_F0007_H0006",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0015_F0010_H0000",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0015_F0010_H0002",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0015_F0010_H0003",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0015_F0010_H0005",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_1:UC0015_F0010_H0006",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0013_F0001_H0000",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0013_F0001_H0002",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0013_F0001_H0003",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0013_F0001_H0005",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0013_F0001_H0006",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0013_F0004_H0000",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0013_F0004_H0002",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0013_F0004_H0003",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0013_F0004_H0005",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0013_F0004_H0006",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0013_F0008_H0000",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0013_F0008_H0002",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0013_F0008_H0003",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0013_F0008_H0005",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0013_F0008_H0006",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0013_F0011_H0000",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0013_F0011_H0002",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0013_F0011_H0003",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0013_F0011_H0005",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0013_F0011_H0006",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0015_F0001_H0000",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0015_F0001_H0001",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0015_F0001_H0003",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0015_F0001_H0004",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0015_F0001_H0006",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0015_F0004_H0000",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0015_F0004_H0002",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0015_F0004_H0003",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0015_F0004_H0005",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0015_F0004_H0006",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0015_F0007_H0000",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0015_F0007_H0001",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0015_F0007_H0003",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0015_F0007_H0004",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0015_F0007_H0006",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0015_F0010_H0000",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0015_F0010_H0002",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0015_F0010_H0003",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0015_F0010_H0005",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_5:UC0015_F0010_H0006",
+    "distance_mm": 3.98806131746093
+  },
+  {
+    "pair": "calyx_2:UC0013_F0001_H0000",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0013_F0001_H0002",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0013_F0001_H0003",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0013_F0001_H0005",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0013_F0001_H0006",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0013_F0004_H0000",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0013_F0004_H0002",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0013_F0004_H0003",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0013_F0004_H0005",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0013_F0004_H0006",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0013_F0008_H0000",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0013_F0008_H0002",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0013_F0008_H0003",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0013_F0008_H0005",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0013_F0008_H0006",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0013_F0011_H0000",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0013_F0011_H0002",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0013_F0011_H0003",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0013_F0011_H0005",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0013_F0011_H0006",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0015_F0001_H0000",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0015_F0001_H0001",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0015_F0001_H0003",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0015_F0001_H0004",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0015_F0001_H0006",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0015_F0004_H0000",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0015_F0004_H0002",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0015_F0004_H0003",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0015_F0004_H0005",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0015_F0004_H0006",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0015_F0007_H0000",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0015_F0007_H0001",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0015_F0007_H0003",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0015_F0007_H0004",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0015_F0007_H0006",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0015_F0010_H0000",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0015_F0010_H0002",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0015_F0010_H0003",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0015_F0010_H0005",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_2:UC0015_F0010_H0006",
+    "distance_mm": 3.988061317460931
+  },
+  {
+    "pair": "calyx_4:UC0013_F0001_H0000",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0013_F0001_H0002",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0013_F0001_H0003",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0013_F0001_H0005",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0013_F0001_H0006",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0013_F0004_H0000",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0013_F0004_H0002",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0013_F0004_H0003",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0013_F0004_H0005",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0013_F0004_H0006",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0013_F0008_H0000",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0013_F0008_H0002",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0013_F0008_H0003",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0013_F0008_H0005",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0013_F0008_H0006",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0013_F0011_H0000",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0013_F0011_H0002",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0013_F0011_H0003",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0013_F0011_H0005",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0013_F0011_H0006",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0015_F0001_H0000",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0015_F0001_H0001",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0015_F0001_H0003",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0015_F0001_H0004",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0015_F0001_H0006",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0015_F0004_H0000",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0015_F0004_H0002",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0015_F0004_H0003",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0015_F0004_H0005",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0015_F0004_H0006",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0015_F0007_H0000",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0015_F0007_H0001",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0015_F0007_H0003",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0015_F0007_H0004",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0015_F0007_H0006",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0015_F0010_H0000",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0015_F0010_H0002",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0015_F0010_H0003",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0015_F0010_H0005",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_4:UC0015_F0010_H0006",
+    "distance_mm": 3.988061317460932
+  },
+  {
+    "pair": "calyx_3:UC0013_F0001_H0000",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0013_F0001_H0002",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0013_F0001_H0003",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0013_F0001_H0005",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0013_F0001_H0006",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0013_F0004_H0000",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0013_F0004_H0002",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0013_F0004_H0003",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0013_F0004_H0005",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0013_F0004_H0006",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0013_F0008_H0000",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0013_F0008_H0002",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0013_F0008_H0003",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0013_F0008_H0005",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0013_F0008_H0006",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0013_F0011_H0000",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0013_F0011_H0002",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0013_F0011_H0003",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0013_F0011_H0005",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0013_F0011_H0006",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0015_F0001_H0000",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0015_F0001_H0001",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0015_F0001_H0003",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0015_F0001_H0004",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0015_F0001_H0006",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0015_F0004_H0000",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0015_F0004_H0002",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0015_F0004_H0003",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0015_F0004_H0005",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0015_F0004_H0006",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0015_F0007_H0000",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0015_F0007_H0001",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0015_F0007_H0003",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0015_F0007_H0004",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0015_F0007_H0006",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0015_F0010_H0000",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0015_F0010_H0002",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0015_F0010_H0003",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0015_F0010_H0005",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_3:UC0015_F0010_H0006",
+    "distance_mm": 3.9880613174609754
+  },
+  {
+    "pair": "calyx_0:UC0013_F0001_H0000",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0013_F0001_H0002",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0013_F0001_H0003",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0013_F0001_H0005",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0013_F0001_H0006",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0013_F0004_H0000",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0013_F0004_H0002",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0013_F0004_H0003",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0013_F0004_H0005",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0013_F0004_H0006",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0013_F0008_H0000",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0013_F0008_H0002",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0013_F0008_H0003",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0013_F0008_H0005",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0013_F0008_H0006",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0013_F0011_H0000",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0013_F0011_H0002",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0013_F0011_H0003",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0013_F0011_H0005",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0013_F0011_H0006",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0015_F0001_H0000",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0015_F0001_H0001",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0015_F0001_H0003",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0015_F0001_H0004",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0015_F0001_H0006",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0015_F0004_H0000",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0015_F0004_H0002",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0015_F0004_H0003",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0015_F0004_H0005",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0015_F0004_H0006",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0015_F0007_H0000",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0015_F0007_H0001",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0015_F0007_H0003",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0015_F0007_H0004",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0015_F0007_H0006",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0015_F0010_H0000",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0015_F0010_H0002",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0015_F0010_H0003",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0015_F0010_H0005",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_0:UC0015_F0010_H0006",
+    "distance_mm": 3.988061317460977
+  },
+  {
+    "pair": "calyx_1:UC0013_F0001_H0001",
+    "distance_mm": 4.1993510853594564
+  },
+  {
+    "pair": "calyx_1:UC0013_F0004_H0001",
+    "distance_mm": 4.1993510853594564
+  },
+  {
+    "pair": "calyx_1:UC0013_F0008_H0001",
+    "distance_mm": 4.1993510853594564
+  },
+  {
+    "pair": "calyx_1:UC0013_F0011_H0001",
+    "distance_mm": 4.1993510853594564
+  },
+  {
+    "pair": "calyx_1:UC0015_F0004_H0001",
+    "distance_mm": 4.1993510853594564
+  },
+  {
+    "pair": "calyx_1:UC0015_F0010_H0001",
+    "distance_mm": 4.1993510853594564
+  },
+  {
+    "pair": "calyx_5:UC0013_F0001_H0001",
+    "distance_mm": 4.1993510853594564
+  },
+  {
+    "pair": "calyx_5:UC0013_F0004_H0001",
+    "distance_mm": 4.1993510853594564
+  },
+  {
+    "pair": "calyx_5:UC0013_F0008_H0001",
+    "distance_mm": 4.1993510853594564
+  },
+  {
+    "pair": "calyx_5:UC0013_F0011_H0001",
+    "distance_mm": 4.1993510853594564
+  },
+  {
+    "pair": "calyx_5:UC0015_F0004_H0001",
+    "distance_mm": 4.1993510853594564
+  },
+  {
+    "pair": "calyx_5:UC0015_F0010_H0001",
+    "distance_mm": 4.1993510853594564
+  },
+  {
+    "pair": "calyx_2:UC0013_F0001_H0001",
+    "distance_mm": 4.199351085359457
+  },
+  {
+    "pair": "calyx_2:UC0013_F0004_H0001",
+    "distance_mm": 4.199351085359457
+  },
+  {
+    "pair": "calyx_2:UC0013_F0008_H0001",
+    "distance_mm": 4.199351085359457
+  },
+  {
+    "pair": "calyx_2:UC0013_F0011_H0001",
+    "distance_mm": 4.199351085359457
+  },
+  {
+    "pair": "calyx_2:UC0015_F0004_H0001",
+    "distance_mm": 4.199351085359457
+  },
+  {
+    "pair": "calyx_2:UC0015_F0010_H0001",
+    "distance_mm": 4.199351085359457
+  },
+  {
+    "pair": "calyx_4:UC0013_F0001_H0001",
+    "distance_mm": 4.199351085359458
+  },
+  {
+    "pair": "calyx_4:UC0013_F0004_H0001",
+    "distance_mm": 4.199351085359458
+  },
+  {
+    "pair": "calyx_4:UC0013_F0008_H0001",
+    "distance_mm": 4.199351085359458
+  },
+  {
+    "pair": "calyx_4:UC0013_F0011_H0001",
+    "distance_mm": 4.199351085359458
+  },
+  {
+    "pair": "calyx_4:UC0015_F0004_H0001",
+    "distance_mm": 4.199351085359458
+  },
+  {
+    "pair": "calyx_4:UC0015_F0010_H0001",
+    "distance_mm": 4.199351085359458
+  },
+  {
+    "pair": "calyx_3:UC0013_F0001_H0001",
+    "distance_mm": 4.199351085359501
+  },
+  {
+    "pair": "calyx_3:UC0013_F0004_H0001",
+    "distance_mm": 4.199351085359501
+  },
+  {
+    "pair": "calyx_3:UC0013_F0008_H0001",
+    "distance_mm": 4.199351085359501
+  },
+  {
+    "pair": "calyx_3:UC0013_F0011_H0001",
+    "distance_mm": 4.199351085359501
+  },
+  {
+    "pair": "calyx_3:UC0015_F0004_H0001",
+    "distance_mm": 4.199351085359501
+  },
+  {
+    "pair": "calyx_3:UC0015_F0010_H0001",
+    "distance_mm": 4.199351085359501
+  },
+  {
+    "pair": "calyx_0:UC0013_F0001_H0001",
+    "distance_mm": 4.199351085359503
+  },
+  {
+    "pair": "calyx_0:UC0013_F0004_H0001",
+    "distance_mm": 4.199351085359503
+  },
+  {
+    "pair": "calyx_0:UC0013_F0008_H0001",
+    "distance_mm": 4.199351085359503
+  },
+  {
+    "pair": "calyx_0:UC0013_F0011_H0001",
+    "distance_mm": 4.199351085359503
+  },
+  {
+    "pair": "calyx_0:UC0015_F0004_H0001",
+    "distance_mm": 4.199351085359503
+  },
+  {
+    "pair": "calyx_0:UC0015_F0010_H0001",
+    "distance_mm": 4.199351085359503
+  },
+  {
+    "pair": "fruit:UC0015_F0001_H0002",
+    "distance_mm": 4.644447804045701
+  },
+  {
+    "pair": "fruit:UC0015_F0007_H0002",
+    "distance_mm": 4.644447804045701
+  },
+  {
+    "pair": "fruit:UC0013_F0002_H0000",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0013_F0002_H0001",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0013_F0002_H0002",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0013_F0002_H0003",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0013_F0002_H0005",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0013_F0002_H0006",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0013_F0005_H0000",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0013_F0005_H0001",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0013_F0005_H0002",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0013_F0005_H0003",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0013_F0005_H0005",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0013_F0005_H0006",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0013_F0009_H0000",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0013_F0009_H0001",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0013_F0009_H0002",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0013_F0009_H0003",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0013_F0009_H0005",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0013_F0009_H0006",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0013_F0012_H0000",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0013_F0012_H0001",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0013_F0012_H0002",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0013_F0012_H0003",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0013_F0012_H0005",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0013_F0012_H0006",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0002_H0000",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0002_H0001",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0002_H0002",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0002_H0003",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0002_H0004",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0002_H0006",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0005_H0000",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0005_H0001",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0005_H0002",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0005_H0003",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0005_H0005",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0005_H0006",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0008_H0000",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0008_H0001",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0008_H0002",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0008_H0003",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0008_H0004",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0008_H0006",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0011_H0000",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0011_H0001",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0011_H0002",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0011_H0003",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0011_H0005",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "fruit:UC0015_F0011_H0006",
+    "distance_mm": 4.865968540670382
+  },
+  {
+    "pair": "calyx_1:UC0015_F0001_H0002",
+    "distance_mm": 5.600194339197669
+  },
+  {
+    "pair": "calyx_1:UC0015_F0007_H0002",
+    "distance_mm": 5.600194339197669
+  },
+  {
+    "pair": "calyx_5:UC0015_F0001_H0002",
+    "distance_mm": 5.600194339197669
+  },
+  {
+    "pair": "calyx_5:UC0015_F0007_H0002",
+    "distance_mm": 5.600194339197669
+  },
+  {
+    "pair": "calyx_2:UC0015_F0001_H0002",
+    "distance_mm": 5.60019433919767
+  },
+  {
+    "pair": "calyx_2:UC0015_F0007_H0002",
+    "distance_mm": 5.60019433919767
+  },
+  {
+    "pair": "calyx_4:UC0015_F0001_H0002",
+    "distance_mm": 5.600194339197671
+  },
+  {
+    "pair": "calyx_4:UC0015_F0007_H0002",
+    "distance_mm": 5.600194339197671
+  },
+  {
+    "pair": "calyx_3:UC0015_F0001_H0002",
+    "distance_mm": 5.6001943391977145
+  },
+  {
+    "pair": "calyx_3:UC0015_F0007_H0002",
+    "distance_mm": 5.6001943391977145
+  },
+  {
+    "pair": "calyx_0:UC0015_F0001_H0002",
+    "distance_mm": 5.600194339197716
+  },
+  {
+    "pair": "calyx_0:UC0015_F0007_H0002",
+    "distance_mm": 5.600194339197716
+  },
+  {
+    "pair": "calyx_1:UC0013_F0002_H0000",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0013_F0002_H0001",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0013_F0002_H0002",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0013_F0002_H0003",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0013_F0002_H0005",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0013_F0002_H0006",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0013_F0005_H0000",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0013_F0005_H0001",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0013_F0005_H0002",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0013_F0005_H0003",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0013_F0005_H0005",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0013_F0005_H0006",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0013_F0009_H0000",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0013_F0009_H0001",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0013_F0009_H0002",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0013_F0009_H0003",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0013_F0009_H0005",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0013_F0009_H0006",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0013_F0012_H0000",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0013_F0012_H0001",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0013_F0012_H0002",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0013_F0012_H0003",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0013_F0012_H0005",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0013_F0012_H0006",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0002_H0000",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0002_H0001",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0002_H0002",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0002_H0003",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0002_H0004",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0002_H0006",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0005_H0000",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0005_H0001",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0005_H0002",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0005_H0003",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0005_H0005",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0005_H0006",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0008_H0000",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0008_H0001",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0008_H0002",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0008_H0003",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0008_H0004",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0008_H0006",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0011_H0000",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0011_H0001",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0011_H0002",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0011_H0003",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0011_H0005",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_1:UC0015_F0011_H0006",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0002_H0000",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0002_H0001",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0002_H0002",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0002_H0003",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0002_H0005",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0002_H0006",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0005_H0000",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0005_H0001",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0005_H0002",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0005_H0003",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0005_H0005",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0005_H0006",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0009_H0000",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0009_H0001",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0009_H0002",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0009_H0003",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0009_H0005",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0009_H0006",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0012_H0000",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0012_H0001",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0012_H0002",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0012_H0003",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0012_H0005",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0013_F0012_H0006",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0002_H0000",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0002_H0001",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0002_H0002",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0002_H0003",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0002_H0004",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0002_H0006",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0005_H0000",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0005_H0001",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0005_H0002",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0005_H0003",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0005_H0005",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0005_H0006",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0008_H0000",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0008_H0001",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0008_H0002",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0008_H0003",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0008_H0004",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0008_H0006",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0011_H0000",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0011_H0001",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0011_H0002",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0011_H0003",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0011_H0005",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_5:UC0015_F0011_H0006",
+    "distance_mm": 5.82171507582235
+  },
+  {
+    "pair": "calyx_2:UC0013_F0002_H0000",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0013_F0002_H0001",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0013_F0002_H0002",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0013_F0002_H0003",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0013_F0002_H0005",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0013_F0002_H0006",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0013_F0005_H0000",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0013_F0005_H0001",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0013_F0005_H0002",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0013_F0005_H0003",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0013_F0005_H0005",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0013_F0005_H0006",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0013_F0009_H0000",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0013_F0009_H0001",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0013_F0009_H0002",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0013_F0009_H0003",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0013_F0009_H0005",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0013_F0009_H0006",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0013_F0012_H0000",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0013_F0012_H0001",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0013_F0012_H0002",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0013_F0012_H0003",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0013_F0012_H0005",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0013_F0012_H0006",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0002_H0000",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0002_H0001",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0002_H0002",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0002_H0003",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0002_H0004",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0002_H0006",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0005_H0000",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0005_H0001",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0005_H0002",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0005_H0003",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0005_H0005",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0005_H0006",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0008_H0000",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0008_H0001",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0008_H0002",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0008_H0003",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0008_H0004",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0008_H0006",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0011_H0000",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0011_H0001",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0011_H0002",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0011_H0003",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0011_H0005",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_2:UC0015_F0011_H0006",
+    "distance_mm": 5.821715075822351
+  },
+  {
+    "pair": "calyx_4:UC0013_F0002_H0000",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0013_F0002_H0001",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0013_F0002_H0002",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0013_F0002_H0003",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0013_F0002_H0005",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0013_F0002_H0006",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0013_F0005_H0000",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0013_F0005_H0001",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0013_F0005_H0002",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0013_F0005_H0003",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0013_F0005_H0005",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0013_F0005_H0006",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0013_F0009_H0000",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0013_F0009_H0001",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0013_F0009_H0002",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0013_F0009_H0003",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0013_F0009_H0005",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0013_F0009_H0006",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0013_F0012_H0000",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0013_F0012_H0001",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0013_F0012_H0002",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0013_F0012_H0003",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0013_F0012_H0005",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0013_F0012_H0006",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0002_H0000",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0002_H0001",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0002_H0002",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0002_H0003",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0002_H0004",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0002_H0006",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0005_H0000",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0005_H0001",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0005_H0002",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0005_H0003",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0005_H0005",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0005_H0006",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0008_H0000",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0008_H0001",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0008_H0002",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0008_H0003",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0008_H0004",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0008_H0006",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0011_H0000",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0011_H0001",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0011_H0002",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0011_H0003",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0011_H0005",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_4:UC0015_F0011_H0006",
+    "distance_mm": 5.821715075822352
+  },
+  {
+    "pair": "calyx_3:UC0013_F0002_H0000",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0013_F0002_H0001",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0013_F0002_H0002",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0013_F0002_H0003",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0013_F0002_H0005",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0013_F0002_H0006",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0013_F0005_H0000",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0013_F0005_H0001",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0013_F0005_H0002",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0013_F0005_H0003",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0013_F0005_H0005",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0013_F0005_H0006",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0013_F0009_H0000",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0013_F0009_H0001",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0013_F0009_H0002",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0013_F0009_H0003",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0013_F0009_H0005",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0013_F0009_H0006",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0013_F0012_H0000",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0013_F0012_H0001",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0013_F0012_H0002",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0013_F0012_H0003",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0013_F0012_H0005",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0013_F0012_H0006",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0002_H0000",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0002_H0001",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0002_H0002",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0002_H0003",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0002_H0004",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0002_H0006",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0005_H0000",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0005_H0001",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0005_H0002",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0005_H0003",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0005_H0005",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0005_H0006",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0008_H0000",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0008_H0001",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0008_H0002",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0008_H0003",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0008_H0004",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0008_H0006",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0011_H0000",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0011_H0001",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0011_H0002",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0011_H0003",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0011_H0005",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_3:UC0015_F0011_H0006",
+    "distance_mm": 5.821715075822395
+  },
+  {
+    "pair": "calyx_0:UC0013_F0002_H0000",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0013_F0002_H0001",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0013_F0002_H0002",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0013_F0002_H0003",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0013_F0002_H0005",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0013_F0002_H0006",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0013_F0005_H0000",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0013_F0005_H0001",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0013_F0005_H0002",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0013_F0005_H0003",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0013_F0005_H0005",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0013_F0005_H0006",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0013_F0009_H0000",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0013_F0009_H0001",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0013_F0009_H0002",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0013_F0009_H0003",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0013_F0009_H0005",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0013_F0009_H0006",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0013_F0012_H0000",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0013_F0012_H0001",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0013_F0012_H0002",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0013_F0012_H0003",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0013_F0012_H0005",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0013_F0012_H0006",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0002_H0000",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0002_H0001",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0002_H0002",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0002_H0003",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0002_H0004",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0002_H0006",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0005_H0000",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0005_H0001",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0005_H0002",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0005_H0003",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0005_H0005",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0005_H0006",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0008_H0000",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0008_H0001",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0008_H0002",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0008_H0003",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0008_H0004",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0008_H0006",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0011_H0000",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0011_H0001",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0011_H0002",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0011_H0003",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0011_H0005",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "calyx_0:UC0015_F0011_H0006",
+    "distance_mm": 5.821715075822397
+  },
+  {
+    "pair": "fruit:UC0013_F0001_H0007",
+    "distance_mm": 6.902697730819404
+  },
+  {
+    "pair": "fruit:UC0013_F0002_H0007",
+    "distance_mm": 6.902697730819404
+  },
+  {
+    "pair": "fruit:UC0013_F0004_H0007",
+    "distance_mm": 6.902697730819404
+  },
+  {
+    "pair": "fruit:UC0013_F0005_H0007",
+    "distance_mm": 6.902697730819404
+  },
+  {
+    "pair": "fruit:UC0013_F0008_H0007",
+    "distance_mm": 6.902697730819404
+  },
+  {
+    "pair": "fruit:UC0013_F0009_H0007",
+    "distance_mm": 6.902697730819404
+  },
+  {
+    "pair": "fruit:UC0013_F0011_H0007",
+    "distance_mm": 6.902697730819404
+  },
+  {
+    "pair": "fruit:UC0013_F0012_H0007",
+    "distance_mm": 6.902697730819404
+  },
+  {
+    "pair": "fruit:UC0015_F0004_H0007",
+    "distance_mm": 6.902697730819404
+  },
+  {
+    "pair": "fruit:UC0015_F0005_H0007",
+    "distance_mm": 6.902697730819404
+  },
+  {
+    "pair": "fruit:UC0015_F0010_H0007",
+    "distance_mm": 6.902697730819404
+  },
+  {
+    "pair": "fruit:UC0015_F0011_H0007",
+    "distance_mm": 6.902697730819404
+  },
+  {
+    "pair": "fruit:UC0015_F0001_H0007",
+    "distance_mm": 6.902898298123489
+  },
+  {
+    "pair": "fruit:UC0015_F0002_H0007",
+    "distance_mm": 6.902898298123489
+  },
+  {
+    "pair": "fruit:UC0015_F0007_H0007",
+    "distance_mm": 6.902898298123489
+  },
+  {
+    "pair": "fruit:UC0015_F0008_H0007",
+    "distance_mm": 6.902898298123489
+  },
+  {
+    "pair": "fruit:UC0015_F0001_H0005",
+    "distance_mm": 7.150674206358218
+  },
+  {
+    "pair": "fruit:UC0015_F0002_H0005",
+    "distance_mm": 7.150674206358218
+  },
+  {
+    "pair": "fruit:UC0015_F0007_H0005",
+    "distance_mm": 7.150674206358218
+  },
+  {
+    "pair": "fruit:UC0015_F0008_H0005",
+    "distance_mm": 7.150674206358218
+  },
+  {
+    "pair": "fruit:UC0013_F0001_H0004",
+    "distance_mm": 7.237157833164573
+  },
+  {
+    "pair": "fruit:UC0013_F0002_H0004",
+    "distance_mm": 7.237157833164573
+  },
+  {
+    "pair": "fruit:UC0013_F0004_H0004",
+    "distance_mm": 7.237157833164573
+  },
+  {
+    "pair": "fruit:UC0013_F0005_H0004",
+    "distance_mm": 7.237157833164573
+  },
+  {
+    "pair": "fruit:UC0013_F0008_H0004",
+    "distance_mm": 7.237157833164573
+  },
+  {
+    "pair": "fruit:UC0013_F0009_H0004",
+    "distance_mm": 7.237157833164573
+  },
+  {
+    "pair": "fruit:UC0013_F0011_H0004",
+    "distance_mm": 7.237157833164573
+  },
+  {
+    "pair": "fruit:UC0013_F0012_H0004",
+    "distance_mm": 7.237157833164573
+  },
+  {
+    "pair": "fruit:UC0015_F0004_H0004",
+    "distance_mm": 7.237157833164573
+  },
+  {
+    "pair": "fruit:UC0015_F0005_H0004",
+    "distance_mm": 7.237157833164573
+  },
+  {
+    "pair": "fruit:UC0015_F0010_H0004",
+    "distance_mm": 7.237157833164573
+  },
+  {
+    "pair": "fruit:UC0015_F0011_H0004",
+    "distance_mm": 7.237157833164573
+  },
+  {
+    "pair": "fruit:UC0013_F0001_H0009",
+    "distance_mm": 7.778687575765178
+  },
+  {
+    "pair": "fruit:UC0013_F0002_H0009",
+    "distance_mm": 7.778687575765178
+  },
+  {
+    "pair": "fruit:UC0013_F0004_H0009",
+    "distance_mm": 7.778687575765178
+  },
+  {
+    "pair": "fruit:UC0013_F0005_H0009",
+    "distance_mm": 7.778687575765178
+  },
+  {
+    "pair": "fruit:UC0013_F0008_H0011",
+    "distance_mm": 7.778687575765178
+  },
+  {
+    "pair": "fruit:UC0013_F0009_H0011",
+    "distance_mm": 7.778687575765178
+  },
+  {
+    "pair": "fruit:UC0013_F0011_H0011",
+    "distance_mm": 7.778687575765178
+  },
+  {
+    "pair": "fruit:UC0013_F0012_H0011",
+    "distance_mm": 7.778687575765178
+  },
+  {
+    "pair": "fruit:UC0015_F0001_H0009",
+    "distance_mm": 7.778687575765178
+  },
+  {
+    "pair": "fruit:UC0015_F0002_H0009",
+    "distance_mm": 7.778687575765178
+  },
+  {
+    "pair": "fruit:UC0015_F0004_H0009",
+    "distance_mm": 7.778687575765178
+  },
+  {
+    "pair": "fruit:UC0015_F0005_H0009",
+    "distance_mm": 7.778687575765178
+  },
+  {
+    "pair": "fruit:UC0015_F0007_H0011",
+    "distance_mm": 7.778687575765178
+  },
+  {
+    "pair": "fruit:UC0015_F0008_H0011",
+    "distance_mm": 7.778687575765178
+  },
+  {
+    "pair": "fruit:UC0015_F0010_H0011",
+    "distance_mm": 7.778687575765178
+  },
+  {
+    "pair": "fruit:UC0015_F0011_H0011",
+    "distance_mm": 7.778687575765178
+  },
+  {
+    "pair": "calyx_1:UC0013_F0001_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_1:UC0013_F0002_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_1:UC0013_F0004_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_1:UC0013_F0005_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_1:UC0013_F0008_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_1:UC0013_F0009_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_1:UC0013_F0011_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_1:UC0013_F0012_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_1:UC0015_F0004_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_1:UC0015_F0005_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_1:UC0015_F0010_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_1:UC0015_F0011_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_5:UC0013_F0001_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_5:UC0013_F0002_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_5:UC0013_F0004_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_5:UC0013_F0005_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_5:UC0013_F0008_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_5:UC0013_F0009_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_5:UC0013_F0011_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_5:UC0013_F0012_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_5:UC0015_F0004_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_5:UC0015_F0005_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_5:UC0015_F0010_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_5:UC0015_F0011_H0007",
+    "distance_mm": 7.8584442659713725
+  },
+  {
+    "pair": "calyx_2:UC0013_F0001_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_2:UC0013_F0002_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_2:UC0013_F0004_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_2:UC0013_F0005_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_2:UC0013_F0008_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_2:UC0013_F0009_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_2:UC0013_F0011_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_2:UC0013_F0012_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_2:UC0015_F0004_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_2:UC0015_F0005_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_2:UC0015_F0010_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_2:UC0015_F0011_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_4:UC0013_F0001_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_4:UC0013_F0002_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_4:UC0013_F0004_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_4:UC0013_F0005_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_4:UC0013_F0008_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_4:UC0013_F0009_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_4:UC0013_F0011_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_4:UC0013_F0012_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_4:UC0015_F0004_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_4:UC0015_F0005_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_4:UC0015_F0010_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_4:UC0015_F0011_H0007",
+    "distance_mm": 7.858444265971374
+  },
+  {
+    "pair": "calyx_3:UC0013_F0001_H0007",
+    "distance_mm": 7.858444265971418
+  },
+  {
+    "pair": "calyx_3:UC0013_F0002_H0007",
+    "distance_mm": 7.858444265971418
+  },
+  {
+    "pair": "calyx_3:UC0013_F0004_H0007",
+    "distance_mm": 7.858444265971418
+  },
+  {
+    "pair": "calyx_3:UC0013_F0005_H0007",
+    "distance_mm": 7.858444265971418
+  },
+  {
+    "pair": "calyx_3:UC0013_F0008_H0007",
+    "distance_mm": 7.858444265971418
+  },
+  {
+    "pair": "calyx_3:UC0013_F0009_H0007",
+    "distance_mm": 7.858444265971418
+  },
+  {
+    "pair": "calyx_3:UC0013_F0011_H0007",
+    "distance_mm": 7.858444265971418
+  },
+  {
+    "pair": "calyx_3:UC0013_F0012_H0007",
+    "distance_mm": 7.858444265971418
+  },
+  {
+    "pair": "calyx_3:UC0015_F0004_H0007",
+    "distance_mm": 7.858444265971418
+  },
+  {
+    "pair": "calyx_3:UC0015_F0005_H0007",
+    "distance_mm": 7.858444265971418
+  },
+  {
+    "pair": "calyx_3:UC0015_F0010_H0007",
+    "distance_mm": 7.858444265971418
+  },
+  {
+    "pair": "calyx_3:UC0015_F0011_H0007",
+    "distance_mm": 7.858444265971418
+  },
+  {
+    "pair": "calyx_0:UC0013_F0001_H0007",
+    "distance_mm": 7.8584442659714195
+  },
+  {
+    "pair": "calyx_0:UC0013_F0002_H0007",
+    "distance_mm": 7.8584442659714195
+  },
+  {
+    "pair": "calyx_0:UC0013_F0004_H0007",
+    "distance_mm": 7.8584442659714195
+  },
+  {
+    "pair": "calyx_0:UC0013_F0005_H0007",
+    "distance_mm": 7.8584442659714195
+  },
+  {
+    "pair": "calyx_0:UC0013_F0008_H0007",
+    "distance_mm": 7.8584442659714195
+  },
+  {
+    "pair": "calyx_0:UC0013_F0009_H0007",
+    "distance_mm": 7.8584442659714195
+  },
+  {
+    "pair": "calyx_0:UC0013_F0011_H0007",
+    "distance_mm": 7.8584442659714195
+  },
+  {
+    "pair": "calyx_0:UC0013_F0012_H0007",
+    "distance_mm": 7.8584442659714195
+  },
+  {
+    "pair": "calyx_0:UC0015_F0004_H0007",
+    "distance_mm": 7.8584442659714195
+  },
+  {
+    "pair": "calyx_0:UC0015_F0005_H0007",
+    "distance_mm": 7.8584442659714195
+  },
+  {
+    "pair": "calyx_0:UC0015_F0010_H0007",
+    "distance_mm": 7.8584442659714195
+  },
+  {
+    "pair": "calyx_0:UC0015_F0011_H0007",
+    "distance_mm": 7.8584442659714195
+  },
+  {
+    "pair": "calyx_1:UC0015_F0001_H0007",
+    "distance_mm": 7.862589069201802
+  },
+  {
+    "pair": "calyx_1:UC0015_F0002_H0007",
+    "distance_mm": 7.862589069201802
+  },
+  {
+    "pair": "calyx_1:UC0015_F0007_H0007",
+    "distance_mm": 7.862589069201802
+  },
+  {
+    "pair": "calyx_1:UC0015_F0008_H0007",
+    "distance_mm": 7.862589069201802
+  },
+  {
+    "pair": "calyx_2:UC0015_F0001_H0007",
+    "distance_mm": 7.862589069201802
+  },
+  {
+    "pair": "calyx_2:UC0015_F0002_H0007",
+    "distance_mm": 7.862589069201802
+  },
+  {
+    "pair": "calyx_2:UC0015_F0007_H0007",
+    "distance_mm": 7.862589069201802
+  },
+  {
+    "pair": "calyx_2:UC0015_F0008_H0007",
+    "distance_mm": 7.862589069201802
+  },
+  {
+    "pair": "calyx_4:UC0015_F0001_H0007",
+    "distance_mm": 7.862589069201802
+  },
+  {
+    "pair": "calyx_4:UC0015_F0002_H0007",
+    "distance_mm": 7.862589069201802
+  },
+  {
+    "pair": "calyx_4:UC0015_F0007_H0007",
+    "distance_mm": 7.862589069201802
+  },
+  {
+    "pair": "calyx_4:UC0015_F0008_H0007",
+    "distance_mm": 7.862589069201802
+  },
+  {
+    "pair": "calyx_5:UC0015_F0001_H0007",
+    "distance_mm": 7.862589069201802
+  },
+  {
+    "pair": "calyx_5:UC0015_F0002_H0007",
+    "distance_mm": 7.862589069201802
+  },
+  {
+    "pair": "calyx_5:UC0015_F0007_H0007",
+    "distance_mm": 7.862589069201802
+  },
+  {
+    "pair": "calyx_5:UC0015_F0008_H0007",
+    "distance_mm": 7.862589069201802
+  },
+  {
+    "pair": "calyx_3:UC0015_F0001_H0007",
+    "distance_mm": 7.862589069201847
+  },
+  {
+    "pair": "calyx_3:UC0015_F0002_H0007",
+    "distance_mm": 7.862589069201847
+  },
+  {
+    "pair": "calyx_3:UC0015_F0007_H0007",
+    "distance_mm": 7.862589069201847
+  },
+  {
+    "pair": "calyx_3:UC0015_F0008_H0007",
+    "distance_mm": 7.862589069201847
+  },
+  {
+    "pair": "calyx_0:UC0015_F0001_H0007",
+    "distance_mm": 7.8625890692018485
+  },
+  {
+    "pair": "calyx_0:UC0015_F0002_H0007",
+    "distance_mm": 7.8625890692018485
+  },
+  {
+    "pair": "calyx_0:UC0015_F0007_H0007",
+    "distance_mm": 7.8625890692018485
+  },
+  {
+    "pair": "calyx_0:UC0015_F0008_H0007",
+    "distance_mm": 7.8625890692018485
+  },
+  {
+    "pair": "calyx_1:UC0015_F0001_H0005",
+    "distance_mm": 8.106420741510187
+  },
+  {
+    "pair": "calyx_1:UC0015_F0002_H0005",
+    "distance_mm": 8.106420741510187
+  },
+  {
+    "pair": "calyx_1:UC0015_F0007_H0005",
+    "distance_mm": 8.106420741510187
+  },
+  {
+    "pair": "calyx_1:UC0015_F0008_H0005",
+    "distance_mm": 8.106420741510187
+  },
+  {
+    "pair": "calyx_5:UC0015_F0001_H0005",
+    "distance_mm": 8.106420741510187
+  },
+  {
+    "pair": "calyx_5:UC0015_F0002_H0005",
+    "distance_mm": 8.106420741510187
+  },
+  {
+    "pair": "calyx_5:UC0015_F0007_H0005",
+    "distance_mm": 8.106420741510187
+  },
+  {
+    "pair": "calyx_5:UC0015_F0008_H0005",
+    "distance_mm": 8.106420741510187
+  },
+  {
+    "pair": "calyx_2:UC0015_F0001_H0005",
+    "distance_mm": 8.106420741510188
+  },
+  {
+    "pair": "calyx_2:UC0015_F0002_H0005",
+    "distance_mm": 8.106420741510188
+  },
+  {
+    "pair": "calyx_2:UC0015_F0007_H0005",
+    "distance_mm": 8.106420741510188
+  },
+  {
+    "pair": "calyx_2:UC0015_F0008_H0005",
+    "distance_mm": 8.106420741510188
+  },
+  {
+    "pair": "calyx_4:UC0015_F0001_H0005",
+    "distance_mm": 8.106420741510188
+  },
+  {
+    "pair": "calyx_4:UC0015_F0002_H0005",
+    "distance_mm": 8.106420741510188
+  },
+  {
+    "pair": "calyx_4:UC0015_F0007_H0005",
+    "distance_mm": 8.106420741510188
+  },
+  {
+    "pair": "calyx_4:UC0015_F0008_H0005",
+    "distance_mm": 8.106420741510188
+  },
+  {
+    "pair": "calyx_3:UC0015_F0001_H0005",
+    "distance_mm": 8.106420741510231
+  },
+  {
+    "pair": "calyx_3:UC0015_F0002_H0005",
+    "distance_mm": 8.106420741510231
+  },
+  {
+    "pair": "calyx_3:UC0015_F0007_H0005",
+    "distance_mm": 8.106420741510231
+  },
+  {
+    "pair": "calyx_3:UC0015_F0008_H0005",
+    "distance_mm": 8.106420741510231
+  },
+  {
+    "pair": "calyx_0:UC0015_F0001_H0005",
+    "distance_mm": 8.106420741510233
+  },
+  {
+    "pair": "calyx_0:UC0015_F0002_H0005",
+    "distance_mm": 8.106420741510233
+  },
+  {
+    "pair": "calyx_0:UC0015_F0007_H0005",
+    "distance_mm": 8.106420741510233
+  },
+  {
+    "pair": "calyx_0:UC0015_F0008_H0005",
+    "distance_mm": 8.106420741510233
+  },
+  {
+    "pair": "calyx_1:UC0013_F0001_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_1:UC0013_F0002_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_1:UC0013_F0004_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_1:UC0013_F0005_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_1:UC0013_F0008_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_1:UC0013_F0009_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_1:UC0013_F0011_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_1:UC0013_F0012_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_1:UC0015_F0004_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_1:UC0015_F0005_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_1:UC0015_F0010_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_1:UC0015_F0011_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_5:UC0013_F0001_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_5:UC0013_F0002_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_5:UC0013_F0004_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_5:UC0013_F0005_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_5:UC0013_F0008_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_5:UC0013_F0009_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_5:UC0013_F0011_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_5:UC0013_F0012_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_5:UC0015_F0004_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_5:UC0015_F0005_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_5:UC0015_F0010_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_5:UC0015_F0011_H0004",
+    "distance_mm": 8.192904368316542
+  },
+  {
+    "pair": "calyx_2:UC0013_F0001_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_2:UC0013_F0002_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_2:UC0013_F0004_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_2:UC0013_F0005_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_2:UC0013_F0008_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_2:UC0013_F0009_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_2:UC0013_F0011_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_2:UC0013_F0012_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_2:UC0015_F0004_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_2:UC0015_F0005_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_2:UC0015_F0010_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_2:UC0015_F0011_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_4:UC0013_F0001_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_4:UC0013_F0002_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_4:UC0013_F0004_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_4:UC0013_F0005_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_4:UC0013_F0008_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_4:UC0013_F0009_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_4:UC0013_F0011_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_4:UC0013_F0012_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_4:UC0015_F0004_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_4:UC0015_F0005_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_4:UC0015_F0010_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_4:UC0015_F0011_H0004",
+    "distance_mm": 8.192904368316544
+  },
+  {
+    "pair": "calyx_3:UC0013_F0001_H0004",
+    "distance_mm": 8.192904368316587
+  },
+  {
+    "pair": "calyx_3:UC0013_F0002_H0004",
+    "distance_mm": 8.192904368316587
+  },
+  {
+    "pair": "calyx_3:UC0013_F0004_H0004",
+    "distance_mm": 8.192904368316587
+  },
+  {
+    "pair": "calyx_3:UC0013_F0005_H0004",
+    "distance_mm": 8.192904368316587
+  },
+  {
+    "pair": "calyx_3:UC0013_F0008_H0004",
+    "distance_mm": 8.192904368316587
+  },
+  {
+    "pair": "calyx_3:UC0013_F0009_H0004",
+    "distance_mm": 8.192904368316587
+  },
+  {
+    "pair": "calyx_3:UC0013_F0011_H0004",
+    "distance_mm": 8.192904368316587
+  },
+  {
+    "pair": "calyx_3:UC0013_F0012_H0004",
+    "distance_mm": 8.192904368316587
+  },
+  {
+    "pair": "calyx_3:UC0015_F0004_H0004",
+    "distance_mm": 8.192904368316587
+  },
+  {
+    "pair": "calyx_3:UC0015_F0005_H0004",
+    "distance_mm": 8.192904368316587
+  },
+  {
+    "pair": "calyx_3:UC0015_F0010_H0004",
+    "distance_mm": 8.192904368316587
+  },
+  {
+    "pair": "calyx_3:UC0015_F0011_H0004",
+    "distance_mm": 8.192904368316587
+  },
+  {
+    "pair": "calyx_0:UC0013_F0001_H0004",
+    "distance_mm": 8.192904368316588
+  },
+  {
+    "pair": "calyx_0:UC0013_F0002_H0004",
+    "distance_mm": 8.192904368316588
+  },
+  {
+    "pair": "calyx_0:UC0013_F0004_H0004",
+    "distance_mm": 8.192904368316588
+  },
+  {
+    "pair": "calyx_0:UC0013_F0005_H0004",
+    "distance_mm": 8.192904368316588
+  },
+  {
+    "pair": "calyx_0:UC0013_F0008_H0004",
+    "distance_mm": 8.192904368316588
+  },
+  {
+    "pair": "calyx_0:UC0013_F0009_H0004",
+    "distance_mm": 8.192904368316588
+  },
+  {
+    "pair": "calyx_0:UC0013_F0011_H0004",
+    "distance_mm": 8.192904368316588
+  },
+  {
+    "pair": "calyx_0:UC0013_F0012_H0004",
+    "distance_mm": 8.192904368316588
+  },
+  {
+    "pair": "calyx_0:UC0015_F0004_H0004",
+    "distance_mm": 8.192904368316588
+  },
+  {
+    "pair": "calyx_0:UC0015_F0005_H0004",
+    "distance_mm": 8.192904368316588
+  },
+  {
+    "pair": "calyx_0:UC0015_F0010_H0004",
+    "distance_mm": 8.192904368316588
+  },
+  {
+    "pair": "calyx_0:UC0015_F0011_H0004",
+    "distance_mm": 8.192904368316588
+  },
+  {
+    "pair": "calyx_1:UC0013_F0001_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_1:UC0013_F0002_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_1:UC0013_F0004_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_1:UC0013_F0005_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_1:UC0013_F0008_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_1:UC0013_F0009_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_1:UC0013_F0011_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_1:UC0013_F0012_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_1:UC0015_F0001_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_1:UC0015_F0002_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_1:UC0015_F0004_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_1:UC0015_F0005_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_1:UC0015_F0007_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_1:UC0015_F0008_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_1:UC0015_F0010_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_1:UC0015_F0011_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_2:UC0013_F0001_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_2:UC0013_F0002_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_2:UC0013_F0004_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_2:UC0013_F0005_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_2:UC0013_F0008_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_2:UC0013_F0009_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_2:UC0013_F0011_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_2:UC0013_F0012_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_2:UC0015_F0001_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_2:UC0015_F0002_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_2:UC0015_F0004_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_2:UC0015_F0005_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_2:UC0015_F0007_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_2:UC0015_F0008_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_2:UC0015_F0010_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_2:UC0015_F0011_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_4:UC0013_F0001_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_4:UC0013_F0002_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_4:UC0013_F0004_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_4:UC0013_F0005_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_4:UC0013_F0008_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_4:UC0013_F0009_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_4:UC0013_F0011_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_4:UC0013_F0012_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_4:UC0015_F0001_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_4:UC0015_F0002_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_4:UC0015_F0004_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_4:UC0015_F0005_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_4:UC0015_F0007_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_4:UC0015_F0008_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_4:UC0015_F0010_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_4:UC0015_F0011_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_5:UC0013_F0001_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_5:UC0013_F0002_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_5:UC0013_F0004_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_5:UC0013_F0005_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_5:UC0013_F0008_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_5:UC0013_F0009_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_5:UC0013_F0011_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_5:UC0013_F0012_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_5:UC0015_F0001_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_5:UC0015_F0002_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_5:UC0015_F0004_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_5:UC0015_F0005_H0009",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_5:UC0015_F0007_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_5:UC0015_F0008_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_5:UC0015_F0010_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_5:UC0015_F0011_H0011",
+    "distance_mm": 8.763399598703437
+  },
+  {
+    "pair": "calyx_3:UC0013_F0001_H0009",
+    "distance_mm": 8.763399598703483
+  },
+  {
+    "pair": "calyx_3:UC0013_F0002_H0009",
+    "distance_mm": 8.763399598703483
+  },
+  {
+    "pair": "calyx_3:UC0013_F0004_H0009",
+    "distance_mm": 8.763399598703483
+  },
+  {
+    "pair": "calyx_3:UC0013_F0005_H0009",
+    "distance_mm": 8.763399598703483
+  },
+  {
+    "pair": "calyx_3:UC0013_F0008_H0011",
+    "distance_mm": 8.763399598703483
+  },
+  {
+    "pair": "calyx_3:UC0013_F0009_H0011",
+    "distance_mm": 8.763399598703483
+  },
+  {
+    "pair": "calyx_3:UC0013_F0011_H0011",
+    "distance_mm": 8.763399598703483
+  },
+  {
+    "pair": "calyx_3:UC0013_F0012_H0011",
+    "distance_mm": 8.763399598703483
+  },
+  {
+    "pair": "calyx_3:UC0015_F0001_H0009",
+    "distance_mm": 8.763399598703483
+  },
+  {
+    "pair": "calyx_3:UC0015_F0002_H0009",
+    "distance_mm": 8.763399598703483
+  },
+  {
+    "pair": "calyx_3:UC0015_F0004_H0009",
+    "distance_mm": 8.763399598703483
+  },
+  {
+    "pair": "calyx_3:UC0015_F0005_H0009",
+    "distance_mm": 8.763399598703483
+  },
+  {
+    "pair": "calyx_3:UC0015_F0007_H0011",
+    "distance_mm": 8.763399598703483
+  },
+  {
+    "pair": "calyx_3:UC0015_F0008_H0011",
+    "distance_mm": 8.763399598703483
+  },
+  {
+    "pair": "calyx_3:UC0015_F0010_H0011",
+    "distance_mm": 8.763399598703483
+  },
+  {
+    "pair": "calyx_3:UC0015_F0011_H0011",
+    "distance_mm": 8.763399598703483
+  },
+  {
+    "pair": "calyx_0:UC0013_F0001_H0009",
+    "distance_mm": 8.763399598703485
+  },
+  {
+    "pair": "calyx_0:UC0013_F0002_H0009",
+    "distance_mm": 8.763399598703485
+  },
+  {
+    "pair": "calyx_0:UC0013_F0004_H0009",
+    "distance_mm": 8.763399598703485
+  },
+  {
+    "pair": "calyx_0:UC0013_F0005_H0009",
+    "distance_mm": 8.763399598703485
+  },
+  {
+    "pair": "calyx_0:UC0013_F0008_H0011",
+    "distance_mm": 8.763399598703485
+  },
+  {
+    "pair": "calyx_0:UC0013_F0009_H0011",
+    "distance_mm": 8.763399598703485
+  },
+  {
+    "pair": "calyx_0:UC0013_F0011_H0011",
+    "distance_mm": 8.763399598703485
+  },
+  {
+    "pair": "calyx_0:UC0013_F0012_H0011",
+    "distance_mm": 8.763399598703485
+  },
+  {
+    "pair": "calyx_0:UC0015_F0001_H0009",
+    "distance_mm": 8.763399598703485
+  },
+  {
+    "pair": "calyx_0:UC0015_F0002_H0009",
+    "distance_mm": 8.763399598703485
+  },
+  {
+    "pair": "calyx_0:UC0015_F0004_H0009",
+    "distance_mm": 8.763399598703485
+  },
+  {
+    "pair": "calyx_0:UC0015_F0005_H0009",
+    "distance_mm": 8.763399598703485
+  },
+  {
+    "pair": "calyx_0:UC0015_F0007_H0011",
+    "distance_mm": 8.763399598703485
+  },
+  {
+    "pair": "calyx_0:UC0015_F0008_H0011",
+    "distance_mm": 8.763399598703485
+  },
+  {
+    "pair": "calyx_0:UC0015_F0010_H0011",
+    "distance_mm": 8.763399598703485
+  },
+  {
+    "pair": "calyx_0:UC0015_F0011_H0011",
+    "distance_mm": 8.763399598703485
+  }
+]

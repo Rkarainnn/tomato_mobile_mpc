@@ -1,7 +1,7 @@
 {
     "robot": "TM5-900",
     "model_version": "V2",
-    "source_urdf": "/home/hikaru/tm5_slam/models/tm5-900_fixed.urdf",
+    "source_urdf": "/home/hirosehikaru/tm5_slam/models/tm5-900_fixed.urdf",
     "coordinate_frame": "link_local",
     "geometry_margin_m": 0.002,
     "reference_self_margin_m": 0.003,

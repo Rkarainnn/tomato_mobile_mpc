@@ -1,0 +1,8 @@
+(array([[ 2.08320751e+00, -1.69738989e+00,  1.56757345e+00,
+        -7.17724716e-01,  7.31214727e-01,  2.50745171e-03],
+       [ 2.07651590e+00, -1.70611653e+00,  1.56286959e+00,
+        -7.19655603e-01,  7.29980477e-01,  1.06626211e-02],
+       [ 2.06778926e+00, -1.71484318e+00,  1.55414294e+00,
+        -7.10928956e-01,  7.21253831e-01,  1.93597484e-03],
+       [ 2.05906261e+00, -1.72356983e+00,  1.54541630e+00,
+        -7.02202310e-01,  7.12527184e-01, -6.79067142e-03]]), {'status': 'EXTRACTION_CANDIDATE', 'initial_violations': 0, 'accepted_samples': 4, 'initial_minimum_clearance_mm': -18.925326797823605, 'final_minimum_clearance_mm': 21.876057552108016, 'remaining_interface_pairs': 0, 'history': [{'step': 1, 'minimum_clearance_mm': -6.3604664910649955, 'active_pairs': 8}, {'step': 2, 'minimum_clearance_mm': 7.700234958745383, 'active_pairs': 8}, {'step': 3, 'minimum_clearance_mm': 21.876057552108016, 'active_pairs': 0}], 'nmpc_executed': False, 'physical_contact_validated': False})

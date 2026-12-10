@@ -1,0 +1,31 @@
+{
+    "controller": "Baseline kinematic NMPC",
+    "status": "GOAL_REACHED",
+    "prediction_steps": 20,
+    "dt_s": 0.1,
+    "target_m": [
+        0.2006625067996644,
+        -0.14003647091457885,
+        0.8334661467657956
+    ],
+    "reference_goal_q_rad": [
+        0.2617993877991494,
+        -0.6108652381980153,
+        1.3089969389957472,
+        0.0,
+        0.9599310885968813,
+        0.0
+    ],
+    "initial_error_mm": 127.40282948672846,
+    "final_error_mm": 4.273582580238837,
+    "executed_steps": 7,
+    "simulated_duration_s": 0.7000000000000001,
+    "mean_solver_time_ms": 22.61465842866528,
+    "maximum_solver_time_ms": 29.81809199991403,
+    "deadline_misses": 0,
+    "environment_obstacle_avoidance": false,
+    "occupancy_validation": false,
+    "sampled_self_collision_validation": true,
+    "dynamic_control_validated": false,
+    "real_robot_safety_validated": false
+}

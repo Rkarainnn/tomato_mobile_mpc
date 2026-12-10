@@ -1,0 +1,117 @@
+{
+  "original_obstacles": 1915,
+  "refined_obstacles": 2167,
+  "replaced_parent_boxes": 17,
+  "created_fine_boxes": 269,
+  "covered_point_instances": 1712,
+  "fine_voxel_m": 0.01,
+  "padding_m": 0.008,
+  "local_radius_m": 0.12,
+  "hard_margin_m": 0.02,
+  "replaced": [
+    {
+      "parent_id": "UC0009",
+      "point_count": 9,
+      "fine_boxes": 2,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0012",
+      "point_count": 137,
+      "fine_boxes": 26,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0013",
+      "point_count": 98,
+      "fine_boxes": 16,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0014",
+      "point_count": 131,
+      "fine_boxes": 23,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0015",
+      "point_count": 97,
+      "fine_boxes": 15,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0025",
+      "point_count": 31,
+      "fine_boxes": 11,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0026",
+      "point_count": 148,
+      "fine_boxes": 22,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0028",
+      "point_count": 26,
+      "fine_boxes": 9,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0029",
+      "point_count": 147,
+      "fine_boxes": 21,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0037",
+      "point_count": 128,
+      "fine_boxes": 17,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0038",
+      "point_count": 74,
+      "fine_boxes": 10,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0039",
+      "point_count": 128,
+      "fine_boxes": 17,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0040",
+      "point_count": 74,
+      "fine_boxes": 10,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0049",
+      "point_count": 82,
+      "fine_boxes": 13,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0050",
+      "point_count": 160,
+      "fine_boxes": 22,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0052",
+      "point_count": 82,
+      "fine_boxes": 13,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0053",
+      "point_count": 160,
+      "fine_boxes": 22,
+      "coverage": 1.0
+    }
+  ],
+  "observed_point_coverage_passed": true,
+  "free_space_validated": false
+}

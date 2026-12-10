@@ -1,0 +1,40 @@
+{
+  "feasible": 71,
+  "selected": {
+    "position_m": [
+      0.3,
+      0.45,
+      0.4
+    ],
+    "direction": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "q_rad": [
+      1.2108991781276968,
+      0.0446459563910274,
+      1.30720565174402,
+      0.218945052898028,
+      1.570796327831903,
+      0.0
+    ],
+    "position_error_mm": 2.1178315528842096e-06,
+    "direction_error_deg": 1.2074182697257333e-06,
+    "joint_distance_rad": 1.6998580285556395,
+    "basket_top_z_m": 0.28,
+    "basket_bottom_z_m": 0.16000000000000003,
+    "basket_center_xy_m": [
+      0.3,
+      0.45
+    ],
+    "basket_size_m": [
+      0.25,
+      0.25,
+      0.12
+    ],
+    "rim_offset_m": 0.12,
+    "score": 1.9398580285556395
+  },
+  "candidate_paths_validated": false
+}

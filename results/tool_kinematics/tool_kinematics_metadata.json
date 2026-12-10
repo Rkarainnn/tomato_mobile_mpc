@@ -1,0 +1,73 @@
+{
+    "source_kinematics": "/home/hirosehikaru/tomato_mobile_mpc/results/symbolic_kinematics",
+    "source_urdf": "/home/hirosehikaru/tm5_slam/models/tm5-900_fixed.urdf",
+    "joint_names": [
+        "joint_1",
+        "joint_2",
+        "joint_3",
+        "joint_4",
+        "joint_5",
+        "joint_6"
+    ],
+    "capsule_ids": [
+        "link_0_00_00",
+        "link_1_00_00",
+        "link_2_00_00",
+        "link_3_00_00",
+        "link_4_00_00",
+        "link_5_00_00",
+        "link_6_00_00",
+        "virtual_tool"
+    ],
+    "capsule_radii_m": [
+        0.09559792633621292,
+        0.10154163345351742,
+        0.1068831005369596,
+        0.07759620796909548,
+        0.07579113703208806,
+        0.08182195494827839,
+        0.06744525599487398,
+        0.018
+    ],
+    "capsule_count": 8,
+    "tool_length_m": 0.12,
+    "tool_radius_m": 0.018,
+    "tool_axis_flange": [
+        0.0,
+        0.0,
+        1.0
+    ],
+    "tool_local_capsule": {
+        "id": "virtual_tool",
+        "link_name": "flange",
+        "coordinate_frame": "flange",
+        "endpoint_a_m": [
+            0.0,
+            0.0,
+            0.018
+        ],
+        "endpoint_b_m": [
+            0.0,
+            0.0,
+            0.102
+        ],
+        "radius_m": 0.018
+    },
+    "validation_poses": 31,
+    "kinematics_validation_passed": true,
+    "max_tcp_error_mm": 5.227250844897889e-05,
+    "max_direction_error": 3.953135985335627e-07,
+    "max_jacobian_error": 3.6480449510378765e-05,
+    "home_collision_inspection": {
+        "robot_links": [
+            {
+                "link_index": 6,
+                "link_name": "link_6",
+                "distance_mm": -20.59825508081282
+            }
+        ],
+        "hard_environment": []
+    },
+    "full_collision_validation_passed": false,
+    "nmpc_integration_validated": false
+}

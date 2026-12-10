@@ -1,0 +1,501 @@
+{
+  "original_obstacles": 1915,
+  "refined_obstacles": 3542,
+  "replaced_parent_boxes": 81,
+  "created_fine_boxes": 1708,
+  "covered_point_instances": 9999,
+  "fine_voxel_m": 0.01,
+  "padding_m": 0.008,
+  "local_radius_m": 0.12,
+  "hard_margin_m": 0.02,
+  "replaced": [
+    {
+      "parent_id": "UC0045",
+      "point_count": 78,
+      "fine_boxes": 9,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0046",
+      "point_count": 140,
+      "fine_boxes": 16,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0047",
+      "point_count": 140,
+      "fine_boxes": 15,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0048",
+      "point_count": 49,
+      "fine_boxes": 12,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0051",
+      "point_count": 49,
+      "fine_boxes": 12,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0060",
+      "point_count": 144,
+      "fine_boxes": 17,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0061",
+      "point_count": 44,
+      "fine_boxes": 13,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0062",
+      "point_count": 28,
+      "fine_boxes": 9,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0063",
+      "point_count": 55,
+      "fine_boxes": 7,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0065",
+      "point_count": 43,
+      "fine_boxes": 13,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0066",
+      "point_count": 25,
+      "fine_boxes": 8,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0076",
+      "point_count": 61,
+      "fine_boxes": 7,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0077",
+      "point_count": 184,
+      "fine_boxes": 38,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0078",
+      "point_count": 118,
+      "fine_boxes": 19,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0079",
+      "point_count": 166,
+      "fine_boxes": 22,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0081",
+      "point_count": 188,
+      "fine_boxes": 37,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0082",
+      "point_count": 118,
+      "fine_boxes": 19,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0093",
+      "point_count": 49,
+      "fine_boxes": 16,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0094",
+      "point_count": 14,
+      "fine_boxes": 7,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0096",
+      "point_count": 58,
+      "fine_boxes": 17,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0099",
+      "point_count": 202,
+      "fine_boxes": 29,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0100",
+      "point_count": 180,
+      "fine_boxes": 28,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0101",
+      "point_count": 110,
+      "fine_boxes": 14,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0102",
+      "point_count": 83,
+      "fine_boxes": 15,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0103",
+      "point_count": 235,
+      "fine_boxes": 34,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0104",
+      "point_count": 349,
+      "fine_boxes": 46,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0105",
+      "point_count": 355,
+      "fine_boxes": 38,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0121",
+      "point_count": 307,
+      "fine_boxes": 29,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0122",
+      "point_count": 265,
+      "fine_boxes": 31,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0123",
+      "point_count": 220,
+      "fine_boxes": 31,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0124",
+      "point_count": 129,
+      "fine_boxes": 21,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0125",
+      "point_count": 334,
+      "fine_boxes": 38,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0126",
+      "point_count": 381,
+      "fine_boxes": 43,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0127",
+      "point_count": 312,
+      "fine_boxes": 30,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0138",
+      "point_count": 14,
+      "fine_boxes": 9,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0139",
+      "point_count": 19,
+      "fine_boxes": 7,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0143",
+      "point_count": 47,
+      "fine_boxes": 21,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0144",
+      "point_count": 24,
+      "fine_boxes": 12,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0145",
+      "point_count": 56,
+      "fine_boxes": 16,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0147",
+      "point_count": 20,
+      "fine_boxes": 9,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0148",
+      "point_count": 23,
+      "fine_boxes": 9,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0242",
+      "point_count": 131,
+      "fine_boxes": 39,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0249",
+      "point_count": 111,
+      "fine_boxes": 25,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0250",
+      "point_count": 194,
+      "fine_boxes": 41,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0251",
+      "point_count": 10,
+      "fine_boxes": 6,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0252",
+      "point_count": 54,
+      "fine_boxes": 13,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0253",
+      "point_count": 113,
+      "fine_boxes": 25,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0265",
+      "point_count": 317,
+      "fine_boxes": 40,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0266",
+      "point_count": 154,
+      "fine_boxes": 28,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0267",
+      "point_count": 42,
+      "fine_boxes": 8,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0268",
+      "point_count": 140,
+      "fine_boxes": 23,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0269",
+      "point_count": 145,
+      "fine_boxes": 25,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0270",
+      "point_count": 79,
+      "fine_boxes": 14,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0285",
+      "point_count": 287,
+      "fine_boxes": 24,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0286",
+      "point_count": 143,
+      "fine_boxes": 19,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0287",
+      "point_count": 150,
+      "fine_boxes": 26,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0288",
+      "point_count": 112,
+      "fine_boxes": 17,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0289",
+      "point_count": 177,
+      "fine_boxes": 20,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0290",
+      "point_count": 217,
+      "fine_boxes": 25,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0291",
+      "point_count": 203,
+      "fine_boxes": 24,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0307",
+      "point_count": 60,
+      "fine_boxes": 16,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0308",
+      "point_count": 167,
+      "fine_boxes": 31,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0309",
+      "point_count": 141,
+      "fine_boxes": 15,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0310",
+      "point_count": 109,
+      "fine_boxes": 31,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0319",
+      "point_count": 48,
+      "fine_boxes": 20,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0320",
+      "point_count": 122,
+      "fine_boxes": 32,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0321",
+      "point_count": 71,
+      "fine_boxes": 16,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0322",
+      "point_count": 27,
+      "fine_boxes": 7,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0473",
+      "point_count": 101,
+      "fine_boxes": 25,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0474",
+      "point_count": 30,
+      "fine_boxes": 12,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0487",
+      "point_count": 130,
+      "fine_boxes": 36,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0488",
+      "point_count": 24,
+      "fine_boxes": 10,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0489",
+      "point_count": 98,
+      "fine_boxes": 34,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0502",
+      "point_count": 7,
+      "fine_boxes": 4,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0503",
+      "point_count": 89,
+      "fine_boxes": 23,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0504",
+      "point_count": 191,
+      "fine_boxes": 53,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0512",
+      "point_count": 14,
+      "fine_boxes": 9,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0520",
+      "point_count": 46,
+      "fine_boxes": 12,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0521",
+      "point_count": 94,
+      "fine_boxes": 16,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0532",
+      "point_count": 91,
+      "fine_boxes": 15,
+      "coverage": 1.0
+    },
+    {
+      "parent_id": "UC0533",
+      "point_count": 144,
+      "fine_boxes": 26,
+      "coverage": 1.0
+    }
+  ],
+  "observed_point_coverage_passed": true,
+  "free_space_validated": false
+}

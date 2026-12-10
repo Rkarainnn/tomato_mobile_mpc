@@ -1,0 +1,83 @@
+[
+  {
+    "view": "S0",
+    "ik_position_error_mm": 9.56271844148882e-06,
+    "ik_angle_error_deg": 2.831646840510158e-06,
+    "status": "SCANNED",
+    "points": 83850
+  },
+  {
+    "view": "S1",
+    "ik_position_error_mm": 13.888006138115264,
+    "ik_angle_error_deg": 0.0426221100549847,
+    "status": "GOAL_REJECTED"
+  },
+  {
+    "view": "S2",
+    "ik_position_error_mm": 4.274984981915998,
+    "ik_angle_error_deg": 0.03850935814311463,
+    "status": "SCANNED",
+    "points": 121916
+  },
+  {
+    "view": "S3",
+    "ik_position_error_mm": 914.1161991685816,
+    "ik_angle_error_deg": 78.81546614962926,
+    "status": "GOAL_REJECTED"
+  },
+  {
+    "view": "S4",
+    "ik_position_error_mm": 11.999034097583023,
+    "ik_angle_error_deg": 0.12467190470058115,
+    "status": "GOAL_REJECTED"
+  },
+  {
+    "view": "S5",
+    "ik_position_error_mm": 12.951474426281868,
+    "ik_angle_error_deg": 0.14878432695032084,
+    "status": "GOAL_REJECTED"
+  },
+  {
+    "view": "S6",
+    "ik_position_error_mm": 648.1458176863767,
+    "ik_angle_error_deg": 42.23238706056014,
+    "status": "GOAL_REJECTED"
+  },
+  {
+    "view": "S7",
+    "ik_position_error_mm": 16.448282157857033,
+    "ik_angle_error_deg": 0.10590513989908952,
+    "status": "GOAL_REJECTED"
+  },
+  {
+    "view": "S8",
+    "ik_position_error_mm": 781.7458016241316,
+    "ik_angle_error_deg": 66.89118567082281,
+    "status": "GOAL_REJECTED"
+  },
+  {
+    "view": "S9",
+    "ik_position_error_mm": 11.093206308347561,
+    "ik_angle_error_deg": 0.045875116003665256,
+    "status": "GOAL_REJECTED"
+  },
+  {
+    "view": "S10",
+    "ik_position_error_mm": 5.680943112229485,
+    "ik_angle_error_deg": 0.03195300154811456,
+    "status": "SCANNED",
+    "points": 42131
+  },
+  {
+    "view": "S11",
+    "ik_position_error_mm": 745.9079416517117,
+    "ik_angle_error_deg": 36.751260160631254,
+    "status": "GOAL_REJECTED"
+  },
+  {
+    "view": "S12",
+    "ik_position_error_mm": 791.3778884216438,
+    "ik_angle_error_deg": 65.72199463797604,
+    "status": "GOAL_REJECTED"
+  }
+]

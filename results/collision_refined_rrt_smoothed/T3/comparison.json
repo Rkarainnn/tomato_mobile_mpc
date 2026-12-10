@@ -1,0 +1,186 @@
+{
+  "target_id": "T3",
+  "method": "Shortcut smoothing",
+  "force_weight": 10.0,
+  "sampled_validation_only": true,
+  "physical_force_validated": false,
+  "modes": {
+    "RIGID": {
+      "status": "PASS",
+      "trials": 40,
+      "accepted_shortcuts": 7,
+      "optimization_time_s": 9.357946281001205,
+      "before": {
+        "waypoints": 20,
+        "validation_samples": 292,
+        "tcp_path_length_m": 1.1715275197271702,
+        "joint_path_length_rad": 3.646225517231206,
+        "max_overlap_mm": 0.0,
+        "max_force_proxy_N": 0.0,
+        "contact_samples": 0
+      },
+      "after": {
+        "waypoints": 5,
+        "validation_samples": 232,
+        "tcp_path_length_m": 0.8468586858789457,
+        "joint_path_length_rad": 2.623736720934388,
+        "max_overlap_mm": 0.0,
+        "max_force_proxy_N": 0.0,
+        "contact_samples": 0
+      },
+      "cost_before": 3.646225517231206,
+      "cost_after": 2.623736720934388,
+      "goal": {
+        "yaw_deg": -65,
+        "elevation_deg": 25,
+        "direction": [
+          0.383022221559489,
+          -0.8213938048432696,
+          0.42261826174069944
+        ],
+        "target_m": [
+          0.6852809806898482,
+          -0.1668190373183584,
+          0.4431858022285223
+        ],
+        "q_rad": [
+          0.29424240973419447,
+          0.2614419588883156,
+          1.8081435328522255,
+          -0.20395409285630195,
+          -0.45746677584081996,
+          -1.3085482316874741
+        ],
+        "position_error_mm": 4.9423748112630585e-06,
+        "direction_error_deg": 4.26886823125797e-06,
+        "fruit_gap_mm": 1.999004900132155,
+        "joint_distance_rad": 2.13011632015007,
+        "contact_pairs": 0,
+        "max_overlap_mm": 0.0,
+        "max_force_proxy_N": 0.0,
+        "force_cost": 0,
+        "score": 2.13011632015007,
+        "contacts": [],
+        "violations": []
+      }
+    },
+    "SOFT_CLEARANCE": {
+      "status": "PASS",
+      "trials": 40,
+      "accepted_shortcuts": 7,
+      "optimization_time_s": 8.913695183999153,
+      "before": {
+        "waypoints": 20,
+        "validation_samples": 292,
+        "tcp_path_length_m": 1.172246823179384,
+        "joint_path_length_rad": 3.643565787956331,
+        "max_overlap_mm": 0.0,
+        "max_force_proxy_N": 0.0,
+        "contact_samples": 0
+      },
+      "after": {
+        "waypoints": 5,
+        "validation_samples": 232,
+        "tcp_path_length_m": 0.8470665789989265,
+        "joint_path_length_rad": 2.623681865926255,
+        "max_overlap_mm": 0.0,
+        "max_force_proxy_N": 0.0,
+        "contact_samples": 0
+      },
+      "cost_before": 3.643565787956331,
+      "cost_after": 2.623681865926255,
+      "goal": {
+        "yaw_deg": -65,
+        "elevation_deg": 25,
+        "direction": [
+          0.383022221559489,
+          -0.8213938048432696,
+          0.42261826174069944
+        ],
+        "target_m": [
+          0.6852809806898482,
+          -0.1668190373183584,
+          0.4431858022285223
+        ],
+        "q_rad": [
+          0.29424240973419447,
+          0.2614419588883156,
+          1.8081435328522255,
+          -0.20395409285630195,
+          -0.45746677584081996,
+          -1.3085482316874741
+        ],
+        "position_error_mm": 4.9423748112630585e-06,
+        "direction_error_deg": 4.26886823125797e-06,
+        "fruit_gap_mm": 1.999004900132155,
+        "joint_distance_rad": 2.13011632015007,
+        "contact_pairs": 0,
+        "max_overlap_mm": 0.0,
+        "max_force_proxy_N": 0.0,
+        "force_cost": 0,
+        "score": 2.13011632015007,
+        "contacts": [],
+        "violations": []
+      }
+    },
+    "RIGID_SOFT": {
+      "status": "PASS",
+      "trials": 40,
+      "accepted_shortcuts": 7,
+      "optimization_time_s": 8.933080830000108,
+      "before": {
+        "waypoints": 20,
+        "validation_samples": 292,
+        "tcp_path_length_m": 1.172246823179384,
+        "joint_path_length_rad": 3.643565787956331,
+        "max_overlap_mm": 0.0,
+        "max_force_proxy_N": 0.0,
+        "contact_samples": 0
+      },
+      "after": {
+        "waypoints": 5,
+        "validation_samples": 232,
+        "tcp_path_length_m": 0.8470665789989265,
+        "joint_path_length_rad": 2.623681865926255,
+        "max_overlap_mm": 0.0,
+        "max_force_proxy_N": 0.0,
+        "contact_samples": 0
+      },
+      "cost_before": 3.643565787956331,
+      "cost_after": 2.623681865926255,
+      "goal": {
+        "yaw_deg": -65,
+        "elevation_deg": 25,
+        "direction": [
+          0.383022221559489,
+          -0.8213938048432696,
+          0.42261826174069944
+        ],
+        "target_m": [
+          0.6852809806898482,
+          -0.1668190373183584,
+          0.4431858022285223
+        ],
+        "q_rad": [
+          0.29424240973419447,
+          0.2614419588883156,
+          1.8081435328522255,
+          -0.20395409285630195,
+          -0.45746677584081996,
+          -1.3085482316874741
+        ],
+        "position_error_mm": 4.9423748112630585e-06,
+        "direction_error_deg": 4.26886823125797e-06,
+        "fruit_gap_mm": 1.999004900132155,
+        "joint_distance_rad": 2.13011632015007,
+        "contact_pairs": 0,
+        "max_overlap_mm": 0.0,
+        "max_force_proxy_N": 0.0,
+        "force_cost": 0,
+        "score": 2.13011632015007,
+        "contacts": [],
+        "violations": []
+      }
+    }
+  }
+}

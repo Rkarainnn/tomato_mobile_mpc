@@ -1,0 +1,264 @@
+{
+  "total_targets": 4,
+  "detected_interfaces": 4,
+  "all_targets_passed": true,
+  "targets": {
+    "T1": {
+      "target": "T1",
+      "status": "INTERFACE_DETECTED",
+      "registry_key": "A",
+      "association_distance_mm": 40.125037944139216,
+      "fruit_id": 847,
+      "calyx_id": 848,
+      "stem_id": 849,
+      "fixed_branch_id": 851,
+      "cut_point_m": [
+        0.51,
+        -0.2,
+        0.76945
+      ],
+      "branch_candidates": [
+        {
+          "id": 851,
+          "endpoint_error_m": 0.0,
+          "radius_m": 0.0018,
+          "source": "attach"
+        }
+      ],
+      "verified_mixed_voxels": [
+        {
+          "index": 828,
+          "xyz_m": [
+            0.5080080055160812,
+            -0.19924913002217995,
+            0.7701663462416386
+          ],
+          "raw_ids": [
+            849,
+            851
+          ],
+          "distance_to_cut_mm": 2.246107674503697
+        },
+        {
+          "index": 885,
+          "xyz_m": [
+            0.5116536192397432,
+            -0.20292608748348473,
+            0.7703776360095371
+          ],
+          "raw_ids": [
+            849,
+            851
+          ],
+          "distance_to_cut_mm": 3.4866822506854156
+        }
+      ],
+      "unresolved_mixed_voxels": [],
+      "physical_contact_validated": false,
+      "simulation_ground_truth_used": true
+    },
+    "T2": {
+      "target": "T2",
+      "status": "INTERFACE_DETECTED",
+      "registry_key": "B",
+      "association_distance_mm": 40.17625970995193,
+      "fruit_id": 852,
+      "calyx_id": 853,
+      "stem_id": 854,
+      "fixed_branch_id": 856,
+      "cut_point_m": [
+        0.51,
+        0.2,
+        0.76945
+      ],
+      "branch_candidates": [
+        {
+          "id": 856,
+          "endpoint_error_m": 0.0,
+          "radius_m": 0.0018,
+          "source": "attach"
+        }
+      ],
+      "verified_mixed_voxels": [
+        {
+          "index": 869,
+          "xyz_m": [
+            0.5092514418394921,
+            0.19968512641189087,
+            0.7720708856788773
+          ],
+          "raw_ids": [
+            854,
+            856
+          ],
+          "distance_to_cut_mm": 2.74381603572394
+        },
+        {
+          "index": 914,
+          "xyz_m": [
+            0.5104220525522728,
+            0.1965716497095905,
+            0.7702380796210248
+          ],
+          "raw_ids": [
+            854,
+            856
+          ],
+          "distance_to_cut_mm": 3.5429907648349066
+        }
+      ],
+      "unresolved_mixed_voxels": [],
+      "physical_contact_validated": false,
+      "simulation_ground_truth_used": true
+    },
+    "T3": {
+      "target": "T3",
+      "status": "INTERFACE_DETECTED",
+      "registry_key": "C",
+      "association_distance_mm": 41.051216033091336,
+      "fruit_id": 877,
+      "calyx_id": 878,
+      "stem_id": 879,
+      "fixed_branch_id": 881,
+      "cut_point_m": [
+        0.7,
+        -0.2,
+        0.5103
+      ],
+      "branch_candidates": [
+        {
+          "id": 881,
+          "endpoint_error_m": 0.0,
+          "radius_m": 0.0018,
+          "source": "attach"
+        }
+      ],
+      "verified_mixed_voxels": [
+        {
+          "index": 3739,
+          "xyz_m": [
+            0.6982216707791242,
+            -0.2020948969035355,
+            0.5120179012010383
+          ],
+          "raw_ids": [
+            879,
+            881
+          ],
+          "distance_to_cut_mm": 3.2407147962744154
+        },
+        {
+          "index": 3752,
+          "xyz_m": [
+            0.6982657761292255,
+            -0.19940037875024105,
+            0.5120853870953135
+          ],
+          "raw_ids": [
+            879,
+            881
+          ],
+          "distance_to_cut_mm": 2.5602119360003264
+        }
+      ],
+      "unresolved_mixed_voxels": [],
+      "physical_contact_validated": false,
+      "simulation_ground_truth_used": true
+    },
+    "T4": {
+      "target": "T4",
+      "status": "INTERFACE_DETECTED",
+      "registry_key": "D",
+      "association_distance_mm": 41.1543218693195,
+      "fruit_id": 902,
+      "calyx_id": 903,
+      "stem_id": 904,
+      "fixed_branch_id": 906,
+      "cut_point_m": [
+        0.7,
+        0.2,
+        0.5103
+      ],
+      "branch_candidates": [
+        {
+          "id": 906,
+          "endpoint_error_m": 0.0,
+          "radius_m": 0.0018,
+          "source": "attach"
+        }
+      ],
+      "verified_mixed_voxels": [
+        {
+          "index": 3797,
+          "xyz_m": [
+            0.6982541418534404,
+            0.19757447119993474,
+            0.512036354283725
+          ],
+          "raw_ids": [
+            904,
+            906
+          ],
+          "distance_to_cut_mm": 3.456318391940283
+        },
+        {
+          "index": 3811,
+          "xyz_m": [
+            0.697866507795977,
+            0.1996064745585866,
+            0.5116104730644443
+          ],
+          "raw_ids": [
+            904,
+            906
+          ],
+          "distance_to_cut_mm": 2.5345593128392743
+        },
+        {
+          "index": 3823,
+          "xyz_m": [
+            0.6982267925915505,
+            0.2015942557538154,
+            0.5110064300034663
+          ],
+          "raw_ids": [
+            904,
+            906
+          ],
+          "distance_to_cut_mm": 2.486957834735231
+        },
+        {
+          "index": 3898,
+          "xyz_m": [
+            0.6997954072282666,
+            0.1967440586873641,
+            0.5122013723979477
+          ],
+          "raw_ids": [
+            904,
+            906
+          ],
+          "distance_to_cut_mm": 3.776007021875394
+        },
+        {
+          "index": 3916,
+          "xyz_m": [
+            0.6994264416021405,
+            0.2023346340409613,
+            0.512128173083102
+          ],
+          "raw_ids": [
+            904,
+            906
+          ],
+          "distance_to_cut_mm": 3.020215582164469
+        }
+      ],
+      "unresolved_mixed_voxels": [],
+      "physical_contact_validated": false,
+      "simulation_ground_truth_used": true
+    }
+  },
+  "nmpc_executed": false,
+  "physical_contact_validated": false
+}

@@ -1,0 +1,1784 @@
+{
+  "T1": {
+    "total_violations": 0,
+    "categories": {},
+    "blockers": [],
+    "cut_interface_pairs": 24
+  },
+  "T2": {
+    "total_violations": 0,
+    "categories": {},
+    "blockers": [],
+    "cut_interface_pairs": 24
+  },
+  "T3": {
+    "total_violations": 34,
+    "categories": {
+      "unclassified": 33,
+      "soft": 1
+    },
+    "blockers": [
+      {
+        "pair": "fruit:LOCAL_ROD_430",
+        "distance_mm": -50.99127407181338,
+        "category": "unclassified",
+        "rod_id": 430,
+        "source": "plant",
+        "rod_length_mm": 148.554801700137,
+        "raw_radius_mm": 1.0,
+        "modeled_radius_mm": 11.322222286065868,
+        "radius_increase_mm": 10.322222286065868,
+        "raw_clearance_mm": -40.66905178574751,
+        "observed_points": 69,
+        "max_residual_mm": 3.322222286065867,
+        "p95_residual_mm": 2.9138746358339174,
+        "points_inside_payload": 6,
+        "rod_a_m": [
+          0.7485537898778842,
+          -0.20054828923429607,
+          0.46
+        ],
+        "rod_b_m": [
+          0.6,
+          -0.2,
+          0.46
+        ]
+      },
+      {
+        "pair": "calyx_0:LOCAL_ROD_25",
+        "distance_mm": -7.288286251789038,
+        "category": "unclassified",
+        "rod_id": 25,
+        "source": "plant",
+        "rod_length_mm": 38.82231284433589,
+        "raw_radius_mm": 4.5,
+        "modeled_radius_mm": 14.519635637628976,
+        "radius_increase_mm": 10.019635637628976,
+        "raw_clearance_mm": 2.7313493858399376,
+        "observed_points": 112,
+        "max_residual_mm": 6.519635637628977,
+        "p95_residual_mm": 6.348978652991489,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.748015385056205,
+          -0.20103504221663024,
+          0.47
+        ],
+        "rod_b_m": [
+          0.746496287935253,
+          -0.2028521328914723,
+          0.50875
+        ]
+      },
+      {
+        "pair": "fruit:LOCAL_ROD_24",
+        "distance_mm": -7.224343727823934,
+        "category": "unclassified",
+        "rod_id": 24,
+        "source": "plant",
+        "rod_length_mm": 38.867915904396156,
+        "raw_radius_mm": 4.5,
+        "modeled_radius_mm": 14.874511944556073,
+        "radius_increase_mm": 10.374511944556073,
+        "raw_clearance_mm": 3.150168216732141,
+        "observed_points": 3,
+        "max_residual_mm": 6.874511944556072,
+        "p95_residual_mm": 6.8055789327511365,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7503754214193429,
+          -0.19914226248409866,
+          0.43125
+        ],
+        "rod_b_m": [
+          0.748015385056205,
+          -0.20103504221663024,
+          0.47
+        ]
+      },
+      {
+        "pair": "fruit:LOCAL_ROD_25",
+        "distance_mm": -6.37439114881605,
+        "category": "unclassified",
+        "rod_id": 25,
+        "source": "plant",
+        "rod_length_mm": 38.82231284433589,
+        "raw_radius_mm": 4.5,
+        "modeled_radius_mm": 14.519635637628976,
+        "radius_increase_mm": 10.019635637628976,
+        "raw_clearance_mm": 3.6452444888129336,
+        "observed_points": 112,
+        "max_residual_mm": 6.519635637628977,
+        "p95_residual_mm": 6.348978652991489,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.748015385056205,
+          -0.20103504221663024,
+          0.47
+        ],
+        "rod_b_m": [
+          0.746496287935253,
+          -0.2028521328914723,
+          0.50875
+        ]
+      },
+      {
+        "pair": "fruit:LOCAL_ROD_117",
+        "distance_mm": -4.567835839155377,
+        "category": "unclassified",
+        "rod_id": 117,
+        "source": "compound",
+        "rod_length_mm": 65.10658515472821,
+        "raw_radius_mm": 1.7,
+        "modeled_radius_mm": 12.184510401840736,
+        "radius_increase_mm": 10.484510401840737,
+        "raw_clearance_mm": 5.91667456268536,
+        "observed_points": 96,
+        "max_residual_mm": 4.184510401840738,
+        "p95_residual_mm": 4.034552475802835,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7484735738738345,
+          -0.20061804559727828,
+          0.46142857142857147
+        ],
+        "rod_b_m": [
+          0.7935634640905087,
+          -0.21707714035513995,
+          0.5054156994379093
+        ]
+      },
+      {
+        "pair": "calyx_0:LOCAL_ROD_24",
+        "distance_mm": -0.5638937986178165,
+        "category": "unclassified",
+        "rod_id": 24,
+        "source": "plant",
+        "rod_length_mm": 38.867915904396156,
+        "raw_radius_mm": 4.5,
+        "modeled_radius_mm": 14.874511944556073,
+        "radius_increase_mm": 10.374511944556073,
+        "raw_clearance_mm": 9.810618145938257,
+        "observed_points": 3,
+        "max_residual_mm": 6.874511944556072,
+        "p95_residual_mm": 6.8055789327511365,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7503754214193429,
+          -0.19914226248409866,
+          0.43125
+        ],
+        "rod_b_m": [
+          0.748015385056205,
+          -0.20103504221663024,
+          0.47
+        ]
+      },
+      {
+        "pair": "calyx_0:LOCAL_ROD_346",
+        "distance_mm": 0.4353751331507739,
+        "category": "unclassified",
+        "rod_id": 346,
+        "source": "plant",
+        "rod_length_mm": 84.11301920630365,
+        "raw_radius_mm": 2.5,
+        "modeled_radius_mm": 12.70349030387219,
+        "radius_increase_mm": 10.203490303872188,
+        "raw_clearance_mm": 10.638865437022966,
+        "observed_points": 188,
+        "max_residual_mm": 4.703490303872188,
+        "p95_residual_mm": 4.4342727908812885,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7467545065692549,
+          -0.20245548259382734,
+          0.5
+        ],
+        "rod_b_m": [
+          0.791754506569255,
+          -0.14745548259382735,
+          0.545
+        ]
+      },
+      {
+        "pair": "fruit:LOCAL_ROD_23",
+        "distance_mm": 2.644409103102548,
+        "category": "unclassified",
+        "rod_id": 23,
+        "source": "plant",
+        "rod_length_mm": 38.90269275879778,
+        "raw_radius_mm": 4.5,
+        "modeled_radius_mm": 14.71729585804287,
+        "radius_increase_mm": 10.21729585804287,
+        "raw_clearance_mm": 12.861704961145422,
+        "observed_points": 108,
+        "max_residual_mm": 6.717295858042871,
+        "p95_residual_mm": 6.368661437938855,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7532922514838287,
+          -0.19731220612968672,
+          0.39249999999999996
+        ],
+        "rod_b_m": [
+          0.7503754214193429,
+          -0.19914226248409866,
+          0.43125
+        ]
+      },
+      {
+        "pair": "calyx_0:LOCAL_ROD_26",
+        "distance_mm": 5.669391821243861,
+        "category": "unclassified",
+        "rod_id": 26,
+        "source": "plant",
+        "rod_length_mm": 38.78653287583421,
+        "raw_radius_mm": 4.5,
+        "modeled_radius_mm": 14.475402187312996,
+        "radius_increase_mm": 9.975402187312996,
+        "raw_clearance_mm": 15.644794008556858,
+        "observed_points": 116,
+        "max_residual_mm": 6.475402187312997,
+        "p95_residual_mm": 6.33797225714911,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.746496287935253,
+          -0.2028521328914723,
+          0.50875
+        ],
+        "rod_b_m": [
+          0.7460010275235597,
+          -0.20446065695183982,
+          0.5475
+        ]
+      },
+      {
+        "pair": "calyx_3:LOCAL_ROD_430",
+        "distance_mm": 7.132954513570088,
+        "category": "unclassified",
+        "rod_id": 430,
+        "source": "plant",
+        "rod_length_mm": 148.554801700137,
+        "raw_radius_mm": 1.0,
+        "modeled_radius_mm": 11.322222286065868,
+        "radius_increase_mm": 10.322222286065868,
+        "raw_clearance_mm": 17.455176799635954,
+        "observed_points": 69,
+        "max_residual_mm": 3.322222286065867,
+        "p95_residual_mm": 2.9138746358339174,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7485537898778842,
+          -0.20054828923429607,
+          0.46
+        ],
+        "rod_b_m": [
+          0.6,
+          -0.2,
+          0.46
+        ]
+      },
+      {
+        "pair": "calyx_0:LOCAL_ROD_430",
+        "distance_mm": 7.13655507661344,
+        "category": "unclassified",
+        "rod_id": 430,
+        "source": "plant",
+        "rod_length_mm": 148.554801700137,
+        "raw_radius_mm": 1.0,
+        "modeled_radius_mm": 11.322222286065868,
+        "radius_increase_mm": 10.322222286065868,
+        "raw_clearance_mm": 17.458777362679307,
+        "observed_points": 69,
+        "max_residual_mm": 3.322222286065867,
+        "p95_residual_mm": 2.9138746358339174,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7485537898778842,
+          -0.20054828923429607,
+          0.46
+        ],
+        "rod_b_m": [
+          0.6,
+          -0.2,
+          0.46
+        ]
+      },
+      {
+        "pair": "fruit:LOCAL_ROD_346",
+        "distance_mm": 8.016213227739897,
+        "category": "unclassified",
+        "rod_id": 346,
+        "source": "plant",
+        "rod_length_mm": 84.11301920630365,
+        "raw_radius_mm": 2.5,
+        "modeled_radius_mm": 12.70349030387219,
+        "radius_increase_mm": 10.203490303872188,
+        "raw_clearance_mm": 18.219703531612083,
+        "observed_points": 188,
+        "max_residual_mm": 4.703490303872188,
+        "p95_residual_mm": 4.4342727908812885,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7467545065692549,
+          -0.20245548259382734,
+          0.5
+        ],
+        "rod_b_m": [
+          0.791754506569255,
+          -0.14745548259382735,
+          0.545
+        ]
+      },
+      {
+        "pair": "calyx_0:UC_FINE_00018",
+        "distance_mm": 8.59232542760703,
+        "category": "unclassified",
+        "box_size_mm": [
+          16.000000000000014,
+          16.000000000000014,
+          16.000000000000014
+        ],
+        "box_center_m": [
+          0.7430189530473761,
+          -0.1991221342604791,
+          0.5087335383054605
+        ]
+      },
+      {
+        "pair": "calyx_0:LOCAL_ROD_117",
+        "distance_mm": 8.633898694352162,
+        "category": "unclassified",
+        "rod_id": 117,
+        "source": "compound",
+        "rod_length_mm": 65.10658515472821,
+        "raw_radius_mm": 1.7,
+        "modeled_radius_mm": 12.184510401840736,
+        "radius_increase_mm": 10.484510401840737,
+        "raw_clearance_mm": 19.118409096192895,
+        "observed_points": 96,
+        "max_residual_mm": 4.184510401840738,
+        "p95_residual_mm": 4.034552475802835,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7484735738738345,
+          -0.20061804559727828,
+          0.46142857142857147
+        ],
+        "rod_b_m": [
+          0.7935634640905087,
+          -0.21707714035513995,
+          0.5054156994379093
+        ]
+      },
+      {
+        "pair": "calyx_0:UC_FINE_00013",
+        "distance_mm": 8.680857658597606,
+        "category": "unclassified",
+        "box_size_mm": [
+          16.000000000000014,
+          16.000000000000014,
+          16.000000000000014
+        ],
+        "box_center_m": [
+          0.7417713523146559,
+          -0.2048121423984126,
+          0.5090912492567238
+        ]
+      },
+      {
+        "pair": "calyx_0:UC_FINE_00026",
+        "distance_mm": 9.219434167228131,
+        "category": "unclassified",
+        "box_size_mm": [
+          16.000000000000014,
+          16.000000000000014,
+          16.000000000000014
+        ],
+        "box_center_m": [
+          0.7489997667897244,
+          -0.19625054096089745,
+          0.5074756343863887
+        ]
+      },
+      {
+        "pair": "calyx_0:UC_FINE_00008",
+        "distance_mm": 9.591943571728311,
+        "category": "unclassified",
+        "box_size_mm": [
+          16.000000000000014,
+          16.000000000000014,
+          16.000000000000014
+        ],
+        "box_center_m": [
+          0.7446138228726923,
+          -0.20828091745966706,
+          0.5094262036331427
+        ]
+      },
+      {
+        "pair": "calyx_0:UC_FINE_00019",
+        "distance_mm": 11.292620277222213,
+        "category": "unclassified",
+        "box_size_mm": [
+          16.000000000000014,
+          16.000000000000014,
+          16.000000000000014
+        ],
+        "box_center_m": [
+          0.7448350064942405,
+          -0.19721424785561292,
+          0.5111180821460802
+        ]
+      },
+      {
+        "pair": "fruit:LOCAL_ROD_26",
+        "distance_mm": 12.127385716190417,
+        "category": "unclassified",
+        "rod_id": 26,
+        "source": "plant",
+        "rod_length_mm": 38.78653287583421,
+        "raw_radius_mm": 4.5,
+        "modeled_radius_mm": 14.475402187312996,
+        "radius_increase_mm": 9.975402187312996,
+        "raw_clearance_mm": 22.102787903503415,
+        "observed_points": 116,
+        "max_residual_mm": 6.475402187312997,
+        "p95_residual_mm": 6.33797225714911,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.746496287935253,
+          -0.2028521328914723,
+          0.50875
+        ],
+        "rod_b_m": [
+          0.7460010275235597,
+          -0.20446065695183982,
+          0.5475
+        ]
+      },
+      {
+        "pair": "fruit:UC_FINE_00013",
+        "distance_mm": 12.391433700835162,
+        "category": "unclassified",
+        "box_size_mm": [
+          16.000000000000014,
+          16.000000000000014,
+          16.000000000000014
+        ],
+        "box_center_m": [
+          0.7417713523146559,
+          -0.2048121423984126,
+          0.5090912492567238
+        ]
+      },
+      {
+        "pair": "fruit:UC_FINE_00018",
+        "distance_mm": 12.911194435274782,
+        "category": "unclassified",
+        "box_size_mm": [
+          16.000000000000014,
+          16.000000000000014,
+          16.000000000000014
+        ],
+        "box_center_m": [
+          0.7430189530473761,
+          -0.1991221342604791,
+          0.5087335383054605
+        ]
+      },
+      {
+        "pair": "fruit:L0049",
+        "distance_mm": 13.073327381786688,
+        "category": "soft",
+        "box_size_mm": [
+          58.321597915952374,
+          42.103352985684296,
+          26.864880963963333
+        ],
+        "box_center_m": [
+          0.7578471302421581,
+          -0.13368670787531972,
+          0.44565816499397637
+        ],
+        "stiffness_N_per_m": null
+      },
+      {
+        "pair": "calyx_5:LOCAL_ROD_430",
+        "distance_mm": 13.139567033285378,
+        "category": "unclassified",
+        "rod_id": 430,
+        "source": "plant",
+        "rod_length_mm": 148.554801700137,
+        "raw_radius_mm": 1.0,
+        "modeled_radius_mm": 11.322222286065868,
+        "radius_increase_mm": 10.322222286065868,
+        "raw_clearance_mm": 23.461789319351244,
+        "observed_points": 69,
+        "max_residual_mm": 3.322222286065867,
+        "p95_residual_mm": 2.9138746358339174,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7485537898778842,
+          -0.20054828923429607,
+          0.46
+        ],
+        "rod_b_m": [
+          0.6,
+          -0.2,
+          0.46
+        ]
+      },
+      {
+        "pair": "calyx_4:LOCAL_ROD_430",
+        "distance_mm": 13.148187211568374,
+        "category": "unclassified",
+        "rod_id": 430,
+        "source": "plant",
+        "rod_length_mm": 148.554801700137,
+        "raw_radius_mm": 1.0,
+        "modeled_radius_mm": 11.322222286065868,
+        "radius_increase_mm": 10.322222286065868,
+        "raw_clearance_mm": 23.470409497634236,
+        "observed_points": 69,
+        "max_residual_mm": 3.322222286065867,
+        "p95_residual_mm": 2.9138746358339174,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7485537898778842,
+          -0.20054828923429607,
+          0.46
+        ],
+        "rod_b_m": [
+          0.6,
+          -0.2,
+          0.46
+        ]
+      },
+      {
+        "pair": "calyx_2:LOCAL_ROD_430",
+        "distance_mm": 13.311357166435686,
+        "category": "unclassified",
+        "rod_id": 430,
+        "source": "plant",
+        "rod_length_mm": 148.554801700137,
+        "raw_radius_mm": 1.0,
+        "modeled_radius_mm": 11.322222286065868,
+        "radius_increase_mm": 10.322222286065868,
+        "raw_clearance_mm": 23.63357945250155,
+        "observed_points": 69,
+        "max_residual_mm": 3.322222286065867,
+        "p95_residual_mm": 2.9138746358339174,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7485537898778842,
+          -0.20054828923429607,
+          0.46
+        ],
+        "rod_b_m": [
+          0.6,
+          -0.2,
+          0.46
+        ]
+      },
+      {
+        "pair": "calyx_1:LOCAL_ROD_430",
+        "distance_mm": 13.318814380420656,
+        "category": "unclassified",
+        "rod_id": 430,
+        "source": "plant",
+        "rod_length_mm": 148.554801700137,
+        "raw_radius_mm": 1.0,
+        "modeled_radius_mm": 11.322222286065868,
+        "radius_increase_mm": 10.322222286065868,
+        "raw_clearance_mm": 23.641036666486524,
+        "observed_points": 69,
+        "max_residual_mm": 3.322222286065867,
+        "p95_residual_mm": 2.9138746358339174,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7485537898778842,
+          -0.20054828923429607,
+          0.46
+        ],
+        "rod_b_m": [
+          0.6,
+          -0.2,
+          0.46
+        ]
+      },
+      {
+        "pair": "fruit:UC_FINE_00008",
+        "distance_mm": 14.476517219881663,
+        "category": "unclassified",
+        "box_size_mm": [
+          16.000000000000014,
+          16.000000000000014,
+          16.000000000000014
+        ],
+        "box_center_m": [
+          0.7446138228726923,
+          -0.20828091745966706,
+          0.5094262036331427
+        ]
+      },
+      {
+        "pair": "stem:LOCAL_ROD_430",
+        "distance_mm": 14.609433228146955,
+        "category": "unclassified",
+        "rod_id": 430,
+        "source": "plant",
+        "rod_length_mm": 148.554801700137,
+        "raw_radius_mm": 1.0,
+        "modeled_radius_mm": 11.322222286065868,
+        "radius_increase_mm": 10.322222286065868,
+        "raw_clearance_mm": 24.931655514212817,
+        "observed_points": 69,
+        "max_residual_mm": 3.322222286065867,
+        "p95_residual_mm": 2.9138746358339174,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7485537898778842,
+          -0.20054828923429607,
+          0.46
+        ],
+        "rod_b_m": [
+          0.6,
+          -0.2,
+          0.46
+        ]
+      },
+      {
+        "pair": "fruit:LOCAL_ROD_15",
+        "distance_mm": 14.920880483333878,
+        "category": "unclassified",
+        "rod_id": 15,
+        "source": "create_trellis",
+        "rod_length_mm": 999.9999999999999,
+        "raw_radius_mm": 1.0,
+        "modeled_radius_mm": 11.413697470694615,
+        "radius_increase_mm": 10.413697470694615,
+        "raw_clearance_mm": 25.334577954028493,
+        "observed_points": 1065,
+        "max_residual_mm": 3.413697470694615,
+        "p95_residual_mm": 2.6005646440111168,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.765,
+          -0.183,
+          0.16
+        ],
+        "rod_b_m": [
+          0.765,
+          -0.183,
+          1.16
+        ]
+      },
+      {
+        "pair": "fruit:UC_FINE_00019",
+        "distance_mm": 15.904764018247358,
+        "category": "unclassified",
+        "box_size_mm": [
+          16.000000000000014,
+          16.000000000000014,
+          16.000000000000014
+        ],
+        "box_center_m": [
+          0.7448350064942405,
+          -0.19721424785561292,
+          0.5111180821460802
+        ]
+      },
+      {
+        "pair": "fruit:UC_FINE_00026",
+        "distance_mm": 16.073374798083595,
+        "category": "unclassified",
+        "box_size_mm": [
+          16.000000000000014,
+          16.000000000000014,
+          16.000000000000014
+        ],
+        "box_center_m": [
+          0.7489997667897244,
+          -0.19625054096089745,
+          0.5074756343863887
+        ]
+      },
+      {
+        "pair": "calyx_0:LOCAL_ROD_15",
+        "distance_mm": 17.58765199655691,
+        "category": "unclassified",
+        "rod_id": 15,
+        "source": "create_trellis",
+        "rod_length_mm": 999.9999999999999,
+        "raw_radius_mm": 1.0,
+        "modeled_radius_mm": 11.413697470694615,
+        "radius_increase_mm": 10.413697470694615,
+        "raw_clearance_mm": 28.001349467251526,
+        "observed_points": 1065,
+        "max_residual_mm": 3.413697470694615,
+        "p95_residual_mm": 2.6005646440111168,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.765,
+          -0.183,
+          0.16
+        ],
+        "rod_b_m": [
+          0.765,
+          -0.183,
+          1.16
+        ]
+      },
+      {
+        "pair": "calyx_0:LOCAL_ROD_136",
+        "distance_mm": 17.794110986283822,
+        "category": "unclassified",
+        "rod_id": 136,
+        "source": "compound",
+        "rod_length_mm": 60.5699789403397,
+        "raw_radius_mm": 1.7,
+        "modeled_radius_mm": 11.832548764249882,
+        "radius_increase_mm": 10.132548764249883,
+        "raw_clearance_mm": 27.92665975053371,
+        "observed_points": 82,
+        "max_residual_mm": 3.8325487642498826,
+        "p95_residual_mm": 3.2258947519483336,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7462554346990543,
+          -0.20331540694848477,
+          0.5192857142857144
+        ],
+        "rod_b_m": [
+          0.7829678596887097,
+          -0.23423785593589394,
+          0.5562278629621679
+        ]
+      },
+      {
+        "pair": "calyx_5:LOCAL_ROD_25",
+        "distance_mm": 18.655552882349994,
+        "category": "unclassified",
+        "rod_id": 25,
+        "source": "plant",
+        "rod_length_mm": 38.82231284433589,
+        "raw_radius_mm": 4.5,
+        "modeled_radius_mm": 14.519635637628976,
+        "radius_increase_mm": 10.019635637628976,
+        "raw_clearance_mm": 28.675188519978974,
+        "observed_points": 112,
+        "max_residual_mm": 6.519635637628977,
+        "p95_residual_mm": 6.348978652991489,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.748015385056205,
+          -0.20103504221663024,
+          0.47
+        ],
+        "rod_b_m": [
+          0.746496287935253,
+          -0.2028521328914723,
+          0.50875
+        ]
+      }
+    ],
+    "cut_interface_pairs": 24
+  },
+  "T4": {
+    "total_violations": 47,
+    "categories": {
+      "unclassified": 41,
+      "soft": 6
+    },
+    "blockers": [
+      {
+        "pair": "fruit:LOCAL_ROD_845",
+        "distance_mm": -51.215976425260806,
+        "category": "unclassified",
+        "rod_id": 845,
+        "source": "plant",
+        "rod_length_mm": 146.61787804543877,
+        "raw_radius_mm": 1.0,
+        "modeled_radius_mm": 11.484740891592349,
+        "radius_increase_mm": 10.484740891592349,
+        "raw_clearance_mm": -40.73123553366845,
+        "observed_points": 147,
+        "max_residual_mm": 3.484740891592348,
+        "p95_residual_mm": 3.2226117287850338,
+        "points_inside_payload": 9,
+        "rod_a_m": [
+          0.7466168528562208,
+          0.19945171076570395,
+          0.46
+        ],
+        "rod_b_m": [
+          0.6,
+          0.2,
+          0.46
+        ]
+      },
+      {
+        "pair": "fruit:LOCAL_ROD_439",
+        "distance_mm": -9.056649321203807,
+        "category": "unclassified",
+        "rod_id": 439,
+        "source": "plant",
+        "rod_length_mm": 38.820640767668785,
+        "raw_radius_mm": 4.5,
+        "modeled_radius_mm": 14.321161645961691,
+        "radius_increase_mm": 9.821161645961693,
+        "raw_clearance_mm": 0.7645123247578891,
+        "observed_points": 36,
+        "max_residual_mm": 6.321161645961691,
+        "p95_residual_mm": 6.200401933597079,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.747733796359849,
+          0.20085773751590136,
+          0.43125
+        ],
+        "rod_b_m": [
+          0.7463564676058801,
+          0.19896495778336978,
+          0.47
+        ]
+      },
+      {
+        "pair": "fruit:LOCAL_ROD_440",
+        "distance_mm": -8.795285381003277,
+        "category": "unclassified",
+        "rod_id": 440,
+        "source": "plant",
+        "rod_length_mm": 38.79404151445558,
+        "raw_radius_mm": 4.5,
+        "modeled_radius_mm": 14.80406788536644,
+        "radius_increase_mm": 10.30406788536644,
+        "raw_clearance_mm": 1.5087825043631624,
+        "observed_points": 119,
+        "max_residual_mm": 6.804067885366439,
+        "p95_residual_mm": 6.478833589210406,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7463564676058801,
+          0.19896495778336978,
+          0.47
+        ],
+        "rod_b_m": [
+          0.7460198097607316,
+          0.19714786710852772,
+          0.50875
+        ]
+      },
+      {
+        "pair": "calyx_0:LOCAL_ROD_440",
+        "distance_mm": -8.747007694379512,
+        "category": "unclassified",
+        "rod_id": 440,
+        "source": "plant",
+        "rod_length_mm": 38.79404151445558,
+        "raw_radius_mm": 4.5,
+        "modeled_radius_mm": 14.80406788536644,
+        "radius_increase_mm": 10.30406788536644,
+        "raw_clearance_mm": 1.5570601909869268,
+        "observed_points": 119,
+        "max_residual_mm": 6.804067885366439,
+        "p95_residual_mm": 6.478833589210406,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7463564676058801,
+          0.19896495778336978,
+          0.47
+        ],
+        "rod_b_m": [
+          0.7460198097607316,
+          0.19714786710852772,
+          0.50875
+        ]
+      },
+      {
+        "pair": "fruit:LOCAL_ROD_532",
+        "distance_mm": -6.895050699220334,
+        "category": "unclassified",
+        "rod_id": 532,
+        "source": "compound",
+        "rod_length_mm": 52.074101678119,
+        "raw_radius_mm": 1.7,
+        "modeled_radius_mm": 12.07500546409998,
+        "radius_increase_mm": 10.37500546409998,
+        "raw_clearance_mm": 3.479954764879646,
+        "observed_points": 68,
+        "max_residual_mm": 4.07500546409998,
+        "p95_residual_mm": 3.9841413268818835,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7465754452158365,
+          0.19938195440272174,
+          0.46142857142857147
+        ],
+        "rod_b_m": [
+          0.7916653354325107,
+          0.21584104916058341,
+          0.48162045260846836
+        ]
+      },
+      {
+        "pair": "calyx_0:LOCAL_ROD_439",
+        "distance_mm": -1.1173284214828163,
+        "category": "unclassified",
+        "rod_id": 439,
+        "source": "plant",
+        "rod_length_mm": 38.820640767668785,
+        "raw_radius_mm": 4.5,
+        "modeled_radius_mm": 14.321161645961691,
+        "radius_increase_mm": 9.821161645961693,
+        "raw_clearance_mm": 8.703833224478876,
+        "observed_points": 36,
+        "max_residual_mm": 6.321161645961691,
+        "p95_residual_mm": 6.200401933597079,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.747733796359849,
+          0.20085773751590136,
+          0.43125
+        ],
+        "rod_b_m": [
+          0.7463564676058801,
+          0.19896495778336978,
+          0.47
+        ]
+      },
+      {
+        "pair": "fruit:UC_FINE_00028",
+        "distance_mm": -0.3525125431080717,
+        "category": "unclassified",
+        "box_size_mm": [
+          17.622307780968516,
+          19.053516208679707,
+          16.502096780779574
+        ],
+        "box_center_m": [
+          0.7440755051117124,
+          0.19817725942108094,
+          0.4311417254762434
+        ]
+      },
+      {
+        "pair": "calyx_0:LOCAL_ROD_761",
+        "distance_mm": -0.2740736941514962,
+        "category": "unclassified",
+        "rod_id": 761,
+        "source": "plant",
+        "rod_length_mm": 84.11301920630365,
+        "raw_radius_mm": 2.5,
+        "modeled_radius_mm": 12.918833746562823,
+        "radius_increase_mm": 10.418833746562823,
+        "raw_clearance_mm": 10.14476005241133,
+        "observed_points": 191,
+        "max_residual_mm": 4.918833746562823,
+        "p95_residual_mm": 4.565929550629081,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7460006906819231,
+          0.19754451740617268,
+          0.5
+        ],
+        "rod_b_m": [
+          0.7910006906819231,
+          0.1425445174061727,
+          0.545
+        ]
+      },
+      {
+        "pair": "fruit:UC_FINE_00036",
+        "distance_mm": -0.0910928636263103,
+        "category": "unclassified",
+        "box_size_mm": [
+          16.000000000000014,
+          16.000000000000014,
+          16.000000000000014
+        ],
+        "box_center_m": [
+          0.7432215595055266,
+          0.2021423674999292,
+          0.430824261004253
+        ]
+      },
+      {
+        "pair": "fruit:LOCAL_ROD_438",
+        "distance_mm": -0.06746175217108019,
+        "category": "unclassified",
+        "rod_id": 438,
+        "source": "plant",
+        "rod_length_mm": 38.8585110392599,
+        "raw_radius_mm": 4.5,
+        "modeled_radius_mm": 14.60472412321729,
+        "radius_increase_mm": 10.10472412321729,
+        "raw_clearance_mm": 10.037262371046213,
+        "observed_points": 113,
+        "max_residual_mm": 6.604724123217291,
+        "p95_residual_mm": 6.383582308945515,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7499859672965132,
+          0.2026877938703133,
+          0.39249999999999996
+        ],
+        "rod_b_m": [
+          0.747733796359849,
+          0.20085773751590136,
+          0.43125
+        ]
+      },
+      {
+        "pair": "fruit:L0087",
+        "distance_mm": 2.346575191302637,
+        "category": "soft",
+        "box_size_mm": [
+          72.46233280909476,
+          46.875654957868605,
+          32.02223873300003
+        ],
+        "box_center_m": [
+          0.7506751854406961,
+          0.1362491222049238,
+          0.4455233763705556
+        ],
+        "stiffness_N_per_m": null
+      },
+      {
+        "pair": "calyx_0:UC_FINE_00051",
+        "distance_mm": 2.9053235193074003,
+        "category": "unclassified",
+        "box_size_mm": [
+          16.000000000000014,
+          16.000000000000014,
+          16.000000000000014
+        ],
+        "box_center_m": [
+          0.7479822616793608,
+          0.19145163663546247,
+          0.500510182326636
+        ]
+      },
+      {
+        "pair": "fruit:UC_FINE_00056",
+        "distance_mm": 4.224194105993395,
+        "category": "unclassified",
+        "box_size_mm": [
+          16.000000000000014,
+          16.000000000000014,
+          16.000000000000014
+        ],
+        "box_center_m": [
+          0.7479247377462686,
+          0.1957082828793602,
+          0.4302988244868097
+        ]
+      },
+      {
+        "pair": "calyx_0:LOCAL_ROD_441",
+        "distance_mm": 5.1399877623493735,
+        "category": "unclassified",
+        "rod_id": 441,
+        "source": "plant",
+        "rod_length_mm": 38.79051686677112,
+        "raw_radius_mm": 4.5,
+        "modeled_radius_mm": 14.777568193139048,
+        "radius_increase_mm": 10.277568193139047,
+        "raw_clearance_mm": 15.417555955488423,
+        "observed_points": 128,
+        "max_residual_mm": 6.777568193139047,
+        "p95_residual_mm": 6.428963153653543,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7460198097607316,
+          0.19714786710852772,
+          0.50875
+        ],
+        "rod_b_m": [
+          0.7467643560242223,
+          0.1955393430481602,
+          0.5475
+        ]
+      },
+      {
+        "pair": "calyx_0:UC_FINE_00052",
+        "distance_mm": 5.652287398777708,
+        "category": "unclassified",
+        "box_size_mm": [
+          19.188043059518822,
+          18.502544555337508,
+          19.411688337246936
+        ],
+        "box_center_m": [
+          0.7469493326737522,
+          0.1912945477393591,
+          0.5068750447600037
+        ]
+      },
+      {
+        "pair": "robot_7:L0087",
+        "distance_mm": 6.623299580570405,
+        "category": "soft",
+        "box_size_mm": [
+          72.46233280909476,
+          46.875654957868605,
+          32.02223873300003
+        ],
+        "box_center_m": [
+          0.7506751854406961,
+          0.1362491222049238,
+          0.4455233763705556
+        ],
+        "stiffness_N_per_m": null
+      },
+      {
+        "pair": "fruit:LOCAL_ROD_761",
+        "distance_mm": 6.829549478591108,
+        "category": "unclassified",
+        "rod_id": 761,
+        "source": "plant",
+        "rod_length_mm": 84.11301920630365,
+        "raw_radius_mm": 2.5,
+        "modeled_radius_mm": 12.918833746562823,
+        "radius_increase_mm": 10.418833746562823,
+        "raw_clearance_mm": 17.24838322515393,
+        "observed_points": 191,
+        "max_residual_mm": 4.918833746562823,
+        "p95_residual_mm": 4.565929550629081,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7460006906819231,
+          0.19754451740617268,
+          0.5
+        ],
+        "rod_b_m": [
+          0.7910006906819231,
+          0.1425445174061727,
+          0.545
+        ]
+      },
+      {
+        "pair": "calyx_3:LOCAL_ROD_845",
+        "distance_mm": 6.970467626804928,
+        "category": "unclassified",
+        "rod_id": 845,
+        "source": "plant",
+        "rod_length_mm": 146.61787804543877,
+        "raw_radius_mm": 1.0,
+        "modeled_radius_mm": 11.484740891592349,
+        "radius_increase_mm": 10.484740891592349,
+        "raw_clearance_mm": 17.455208518397278,
+        "observed_points": 147,
+        "max_residual_mm": 3.484740891592348,
+        "p95_residual_mm": 3.2226117287850338,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7466168528562208,
+          0.19945171076570395,
+          0.46
+        ],
+        "rod_b_m": [
+          0.6,
+          0.2,
+          0.46
+        ]
+      },
+      {
+        "pair": "calyx_0:LOCAL_ROD_845",
+        "distance_mm": 6.974163938459989,
+        "category": "unclassified",
+        "rod_id": 845,
+        "source": "plant",
+        "rod_length_mm": 146.61787804543877,
+        "raw_radius_mm": 1.0,
+        "modeled_radius_mm": 11.484740891592349,
+        "radius_increase_mm": 10.484740891592349,
+        "raw_clearance_mm": 17.458904830052337,
+        "observed_points": 147,
+        "max_residual_mm": 3.484740891592348,
+        "p95_residual_mm": 3.2226117287850338,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7466168528562208,
+          0.19945171076570395,
+          0.46
+        ],
+        "rod_b_m": [
+          0.6,
+          0.2,
+          0.46
+        ]
+      },
+      {
+        "pair": "calyx_0:UC_FINE_00029",
+        "distance_mm": 8.26641595428049,
+        "category": "unclassified",
+        "box_size_mm": [
+          16.109001679927125,
+          18.77304581464312,
+          16.201274112519705
+        ],
+        "box_center_m": [
+          0.7415856964906455,
+          0.19796942343453047,
+          0.5088209399071234
+        ]
+      },
+      {
+        "pair": "calyx_0:LOCAL_ROD_532",
+        "distance_mm": 8.33273078653147,
+        "category": "unclassified",
+        "rod_id": 532,
+        "source": "compound",
+        "rod_length_mm": 52.074101678119,
+        "raw_radius_mm": 1.7,
+        "modeled_radius_mm": 12.07500546409998,
+        "radius_increase_mm": 10.37500546409998,
+        "raw_clearance_mm": 18.70773625063145,
+        "observed_points": 68,
+        "max_residual_mm": 4.07500546409998,
+        "p95_residual_mm": 3.9841413268818835,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7465754452158365,
+          0.19938195440272174,
+          0.46142857142857147
+        ],
+        "rod_b_m": [
+          0.7916653354325107,
+          0.21584104916058341,
+          0.48162045260846836
+        ]
+      },
+      {
+        "pair": "calyx_0:UC_FINE_00022",
+        "distance_mm": 8.7445085594376,
+        "category": "unclassified",
+        "box_size_mm": [
+          16.000000000000014,
+          16.000000000000014,
+          16.000000000000014
+        ],
+        "box_center_m": [
+          0.7423009435305886,
+          0.19338294744010465,
+          0.5090462028698899
+        ]
+      },
+      {
+        "pair": "fruit:UC_FINE_00051",
+        "distance_mm": 10.247575273273426,
+        "category": "unclassified",
+        "box_size_mm": [
+          16.000000000000014,
+          16.000000000000014,
+          16.000000000000014
+        ],
+        "box_center_m": [
+          0.7479822616793608,
+          0.19145163663546247,
+          0.500510182326636
+        ]
+      },
+      {
+        "pair": "fruit:LOCAL_ROD_441",
+        "distance_mm": 11.122123782600148,
+        "category": "unclassified",
+        "rod_id": 441,
+        "source": "plant",
+        "rod_length_mm": 38.79051686677112,
+        "raw_radius_mm": 4.5,
+        "modeled_radius_mm": 14.777568193139048,
+        "radius_increase_mm": 10.277568193139047,
+        "raw_clearance_mm": 21.399691975739202,
+        "observed_points": 128,
+        "max_residual_mm": 6.777568193139047,
+        "p95_residual_mm": 6.428963153653543,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7460198097607316,
+          0.19714786710852772,
+          0.50875
+        ],
+        "rod_b_m": [
+          0.7467643560242223,
+          0.1955393430481602,
+          0.5475
+        ]
+      },
+      {
+        "pair": "fruit:UC_FINE_00052",
+        "distance_mm": 11.463940834822335,
+        "category": "unclassified",
+        "box_size_mm": [
+          19.188043059518822,
+          18.502544555337508,
+          19.411688337246936
+        ],
+        "box_center_m": [
+          0.7469493326737522,
+          0.1912945477393591,
+          0.5068750447600037
+        ]
+      },
+      {
+        "pair": "fruit:UC_FINE_00029",
+        "distance_mm": 11.581450652220333,
+        "category": "unclassified",
+        "box_size_mm": [
+          16.109001679927125,
+          18.77304581464312,
+          16.201274112519705
+        ],
+        "box_center_m": [
+          0.7415856964906455,
+          0.19796942343453047,
+          0.5088209399071234
+        ]
+      },
+      {
+        "pair": "calyx_0:UC_FINE_00030",
+        "distance_mm": 11.620530768981956,
+        "category": "unclassified",
+        "box_size_mm": [
+          16.000000000000014,
+          16.000000000000014,
+          16.000000000000014
+        ],
+        "box_center_m": [
+          0.7420425476688637,
+          0.19923239696648523,
+          0.5120406101312547
+        ]
+      },
+      {
+        "pair": "fruit:UC_FINE_00022",
+        "distance_mm": 12.318645576405718,
+        "category": "unclassified",
+        "box_size_mm": [
+          16.000000000000014,
+          16.000000000000014,
+          16.000000000000014
+        ],
+        "box_center_m": [
+          0.7423009435305886,
+          0.19338294744010465,
+          0.5090462028698899
+        ]
+      },
+      {
+        "pair": "calyx_5:LOCAL_ROD_845",
+        "distance_mm": 12.975783339780499,
+        "category": "unclassified",
+        "rod_id": 845,
+        "source": "plant",
+        "rod_length_mm": 146.61787804543877,
+        "raw_radius_mm": 1.0,
+        "modeled_radius_mm": 11.484740891592349,
+        "radius_increase_mm": 10.484740891592349,
+        "raw_clearance_mm": 23.460524231372844,
+        "observed_points": 147,
+        "max_residual_mm": 3.484740891592348,
+        "p95_residual_mm": 3.2226117287850338,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7466168528562208,
+          0.19945171076570395,
+          0.46
+        ],
+        "rod_b_m": [
+          0.6,
+          0.2,
+          0.46
+        ]
+      },
+      {
+        "pair": "calyx_4:LOCAL_ROD_845",
+        "distance_mm": 12.984512255756469,
+        "category": "unclassified",
+        "rod_id": 845,
+        "source": "plant",
+        "rod_length_mm": 146.61787804543877,
+        "raw_radius_mm": 1.0,
+        "modeled_radius_mm": 11.484740891592349,
+        "radius_increase_mm": 10.484740891592349,
+        "raw_clearance_mm": 23.469253147348816,
+        "observed_points": 147,
+        "max_residual_mm": 3.484740891592348,
+        "p95_residual_mm": 3.2226117287850338,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7466168528562208,
+          0.19945171076570395,
+          0.46
+        ],
+        "rod_b_m": [
+          0.6,
+          0.2,
+          0.46
+        ]
+      },
+      {
+        "pair": "calyx_2:LOCAL_ROD_845",
+        "distance_mm": 13.149965566049913,
+        "category": "unclassified",
+        "rod_id": 845,
+        "source": "plant",
+        "rod_length_mm": 146.61787804543877,
+        "raw_radius_mm": 1.0,
+        "modeled_radius_mm": 11.484740891592349,
+        "radius_increase_mm": 10.484740891592349,
+        "raw_clearance_mm": 23.634706457642263,
+        "observed_points": 147,
+        "max_residual_mm": 3.484740891592348,
+        "p95_residual_mm": 3.2226117287850338,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7466168528562208,
+          0.19945171076570395,
+          0.46
+        ],
+        "rod_b_m": [
+          0.6,
+          0.2,
+          0.46
+        ]
+      },
+      {
+        "pair": "calyx_1:LOCAL_ROD_845",
+        "distance_mm": 13.157525852371759,
+        "category": "unclassified",
+        "rod_id": 845,
+        "source": "plant",
+        "rod_length_mm": 146.61787804543877,
+        "raw_radius_mm": 1.0,
+        "modeled_radius_mm": 11.484740891592349,
+        "radius_increase_mm": 10.484740891592349,
+        "raw_clearance_mm": 23.642266743964107,
+        "observed_points": 147,
+        "max_residual_mm": 3.484740891592348,
+        "p95_residual_mm": 3.2226117287850338,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7466168528562208,
+          0.19945171076570395,
+          0.46
+        ],
+        "rod_b_m": [
+          0.6,
+          0.2,
+          0.46
+        ]
+      },
+      {
+        "pair": "stem:LOCAL_ROD_845",
+        "distance_mm": 13.843244719018415,
+        "category": "unclassified",
+        "rod_id": 845,
+        "source": "plant",
+        "rod_length_mm": 146.61787804543877,
+        "raw_radius_mm": 1.0,
+        "modeled_radius_mm": 11.484740891592349,
+        "radius_increase_mm": 10.484740891592349,
+        "raw_clearance_mm": 24.327985610610767,
+        "observed_points": 147,
+        "max_residual_mm": 3.484740891592348,
+        "p95_residual_mm": 3.2226117287850338,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7466168528562208,
+          0.19945171076570395,
+          0.46
+        ],
+        "rod_b_m": [
+          0.6,
+          0.2,
+          0.46
+        ]
+      },
+      {
+        "pair": "fruit:UC_FINE_00030",
+        "distance_mm": 14.517727350948174,
+        "category": "unclassified",
+        "box_size_mm": [
+          16.000000000000014,
+          16.000000000000014,
+          16.000000000000014
+        ],
+        "box_center_m": [
+          0.7420425476688637,
+          0.19923239696648523,
+          0.5120406101312547
+        ]
+      },
+      {
+        "pair": "fruit:LOCAL_ROD_16",
+        "distance_mm": 14.588513942474645,
+        "category": "unclassified",
+        "rod_id": 16,
+        "source": "create_trellis",
+        "rod_length_mm": 999.9999999999999,
+        "raw_radius_mm": 1.0,
+        "modeled_radius_mm": 11.140561664984029,
+        "radius_increase_mm": 10.140561664984029,
+        "raw_clearance_mm": 24.729075607458668,
+        "observed_points": 930,
+        "max_residual_mm": 3.140561664984028,
+        "p95_residual_mm": 2.6473242464031173,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.765,
+          0.21700000000000003,
+          0.16
+        ],
+        "rod_b_m": [
+          0.765,
+          0.21700000000000003,
+          1.16
+        ]
+      },
+      {
+        "pair": "robot_7:L0077",
+        "distance_mm": 15.730478179424999,
+        "category": "soft",
+        "box_size_mm": [
+          74.72952209961315,
+          74.63751308114475,
+          61.390484639277986
+        ],
+        "box_center_m": [
+          0.7501099323266781,
+          0.08987344017923785,
+          0.4568036307583134
+        ],
+        "stiffness_N_per_m": null
+      },
+      {
+        "pair": "fruit:L0097",
+        "distance_mm": 15.742261682319944,
+        "category": "soft",
+        "box_size_mm": [
+          47.980914660298964,
+          73.09696671690035,
+          53.63808101418416
+        ],
+        "box_center_m": [
+          0.7632854999756408,
+          0.27074779874613075,
+          0.5101298098547544
+        ],
+        "stiffness_N_per_m": null
+      },
+      {
+        "pair": "calyx_1:L0097",
+        "distance_mm": 16.329059860196942,
+        "category": "soft",
+        "box_size_mm": [
+          47.980914660298964,
+          73.09696671690035,
+          53.63808101418416
+        ],
+        "box_center_m": [
+          0.7632854999756408,
+          0.27074779874613075,
+          0.5101298098547544
+        ],
+        "stiffness_N_per_m": null
+      },
+      {
+        "pair": "calyx_5:LOCAL_ROD_440",
+        "distance_mm": 17.431157011957385,
+        "category": "unclassified",
+        "rod_id": 440,
+        "source": "plant",
+        "rod_length_mm": 38.79404151445558,
+        "raw_radius_mm": 4.5,
+        "modeled_radius_mm": 14.80406788536644,
+        "radius_increase_mm": 10.30406788536644,
+        "raw_clearance_mm": 27.735224897323825,
+        "observed_points": 119,
+        "max_residual_mm": 6.804067885366439,
+        "p95_residual_mm": 6.478833589210406,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7463564676058801,
+          0.19896495778336978,
+          0.47
+        ],
+        "rod_b_m": [
+          0.7460198097607316,
+          0.19714786710852772,
+          0.50875
+        ]
+      },
+      {
+        "pair": "fruit:UC_FINE_00080",
+        "distance_mm": 17.479114831370637,
+        "category": "unclassified",
+        "box_size_mm": [
+          16.000000000000014,
+          16.000000000000014,
+          16.000000000000014
+        ],
+        "box_center_m": [
+          0.7511481889954497,
+          0.19595474634760016,
+          0.4124685895073873
+        ]
+      },
+      {
+        "pair": "calyx_0:LOCAL_ROD_551",
+        "distance_mm": 17.552001839417205,
+        "category": "unclassified",
+        "rod_id": 551,
+        "source": "compound",
+        "rod_length_mm": 48.53734988888525,
+        "raw_radius_mm": 1.7,
+        "modeled_radius_mm": 12.026126907050278,
+        "radius_increase_mm": 10.326126907050279,
+        "raw_clearance_mm": 27.878128746467482,
+        "observed_points": 63,
+        "max_residual_mm": 4.026126907050278,
+        "p95_residual_mm": 3.7928269052726145,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7461166561304072,
+          0.19668459305151526,
+          0.5192857142857144
+        ],
+        "rod_b_m": [
+          0.7828290811200627,
+          0.22760704203892443,
+          0.5264880982130032
+        ]
+      },
+      {
+        "pair": "calyx_0:LOCAL_ROD_16",
+        "distance_mm": 17.86078780226741,
+        "category": "unclassified",
+        "rod_id": 16,
+        "source": "create_trellis",
+        "rod_length_mm": 999.9999999999999,
+        "raw_radius_mm": 1.0,
+        "modeled_radius_mm": 11.140561664984029,
+        "radius_increase_mm": 10.140561664984029,
+        "raw_clearance_mm": 28.001349467251437,
+        "observed_points": 930,
+        "max_residual_mm": 3.140561664984028,
+        "p95_residual_mm": 2.6473242464031173,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.765,
+          0.21700000000000003,
+          0.16
+        ],
+        "rod_b_m": [
+          0.765,
+          0.21700000000000003,
+          1.16
+        ]
+      },
+      {
+        "pair": "calyx_1:LOCAL_ROD_440",
+        "distance_mm": 19.292303367444077,
+        "category": "unclassified",
+        "rod_id": 440,
+        "source": "plant",
+        "rod_length_mm": 38.79404151445558,
+        "raw_radius_mm": 4.5,
+        "modeled_radius_mm": 14.80406788536644,
+        "radius_increase_mm": 10.30406788536644,
+        "raw_clearance_mm": 29.59637125281052,
+        "observed_points": 119,
+        "max_residual_mm": 6.804067885366439,
+        "p95_residual_mm": 6.478833589210406,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.7463564676058801,
+          0.19896495778336978,
+          0.47
+        ],
+        "rod_b_m": [
+          0.7460198097607316,
+          0.19714786710852772,
+          0.50875
+        ]
+      },
+      {
+        "pair": "calyx_5:UC_FINE_00052",
+        "distance_mm": 19.330960271897695,
+        "category": "unclassified",
+        "box_size_mm": [
+          19.188043059518822,
+          18.502544555337508,
+          19.411688337246936
+        ],
+        "box_center_m": [
+          0.7469493326737522,
+          0.1912945477393591,
+          0.5068750447600037
+        ]
+      },
+      {
+        "pair": "calyx_5:L0087",
+        "distance_mm": 19.492045078431207,
+        "category": "soft",
+        "box_size_mm": [
+          72.46233280909476,
+          46.875654957868605,
+          32.02223873300003
+        ],
+        "box_center_m": [
+          0.7506751854406961,
+          0.1362491222049238,
+          0.4455233763705556
+        ],
+        "stiffness_N_per_m": null
+      },
+      {
+        "pair": "fruit:LOCAL_ROD_513",
+        "distance_mm": 19.74182447340614,
+        "category": "unclassified",
+        "rod_id": 513,
+        "source": "compound",
+        "rod_length_mm": 61.91707304041195,
+        "raw_radius_mm": 1.7,
+        "modeled_radius_mm": 11.929144500671091,
+        "radius_increase_mm": 10.22914450067109,
+        "raw_clearance_mm": 29.970968974077238,
+        "observed_points": 93,
+        "max_residual_mm": 3.9291445006710912,
+        "p95_residual_mm": 3.583592662623607,
+        "points_inside_payload": 0,
+        "rod_a_m": [
+          0.749267347146643,
+          0.20217931256845237,
+          0.4035714285714286
+        ],
+        "rod_b_m": [
+          0.7731507574454459,
+          0.16054299773993955,
+          0.44268311395945176
+        ]
+      },
+      {
+        "pair": "calyx_5:UC_FINE_00022",
+        "distance_mm": 19.929366999243054,
+        "category": "unclassified",
+        "box_size_mm": [
+          16.000000000000014,
+          16.000000000000014,
+          16.000000000000014
+        ],
+        "box_center_m": [
+          0.7423009435305886,
+          0.19338294744010465,
+          0.5090462028698899
+        ]
+      }
+    ],
+    "cut_interface_pairs": 48
+  }
+}

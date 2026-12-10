@@ -1,0 +1,98 @@
+{
+  "target": "T1",
+  "status": "EXTRACTION_NMPC_SUCCESS",
+  "steps": 10,
+  "simulation_time_s": 1.0,
+  "final_minimum_clearance_mm": 21.540293774507493,
+  "remaining_interface_pairs": 0,
+  "mean_solver_ms": 1282.595446000212,
+  "nmpc_executed": true,
+  "reference_dense_validated": true,
+  "path_constrained": true,
+  "optimized_motion_steps": 9,
+  "final_joint_velocity_rad_s": 0.0,
+  "physical_contact_validated": false,
+  "history": [
+    {
+      "step": 1,
+      "segment": 1,
+      "minimum_clearance_mm": -11.944602489048334,
+      "active_pairs": 24,
+      "solver_ms": 1230.5781430004572,
+      "selected_pairs": 33,
+      "joint_error_deg": 4.999959181447907e-09
+    },
+    {
+      "step": 2,
+      "segment": 2,
+      "minimum_clearance_mm": -2.6355762955425535,
+      "active_pairs": 24,
+      "solver_ms": 1217.5727180001559,
+      "selected_pairs": 35,
+      "joint_error_deg": 1.2875269004972768e-08
+    },
+    {
+      "step": 3,
+      "segment": 3,
+      "minimum_clearance_mm": 6.248829021689878,
+      "active_pairs": 11,
+      "solver_ms": 1718.5105170028692,
+      "selected_pairs": 35,
+      "joint_error_deg": 0.014031152363845653
+    },
+    {
+      "step": 4,
+      "segment": 3,
+      "minimum_clearance_mm": 6.505467334166774,
+      "active_pairs": 10,
+      "solver_ms": 1126.2571100014611,
+      "selected_pairs": 35,
+      "joint_error_deg": 0.0
+    },
+    {
+      "step": 5,
+      "segment": 4,
+      "minimum_clearance_mm": 12.552325511976546,
+      "active_pairs": 5,
+      "solver_ms": 1300.426437999704,
+      "selected_pairs": 36,
+      "joint_error_deg": 0.11327184533726406
+    },
+    {
+      "step": 6,
+      "segment": 4,
+      "minimum_clearance_mm": 14.406533199958536,
+      "active_pairs": 4,
+      "solver_ms": 1263.9878989975841,
+      "selected_pairs": 36,
+      "joint_error_deg": 4.093264972851253e-07
+    },
+    {
+      "step": 7,
+      "segment": 5,
+      "minimum_clearance_mm": 20.124348045761796,
+      "active_pairs": 0,
+      "solver_ms": 1251.2976799989701,
+      "selected_pairs": 37,
+      "joint_error_deg": 0.18843588220450594
+    },
+    {
+      "step": 8,
+      "segment": 5,
+      "minimum_clearance_mm": 21.34932447414155,
+      "active_pairs": 0,
+      "solver_ms": 1238.6411789993872,
+      "selected_pairs": 37,
+      "joint_error_deg": 0.03324175475655608
+    },
+    {
+      "step": 9,
+      "segment": 5,
+      "minimum_clearance_mm": 21.540293774507493,
+      "active_pairs": 0,
+      "solver_ms": 1196.087330001319,
+      "selected_pairs": 37,
+      "joint_error_deg": 0.0
+    }
+  ]
+}

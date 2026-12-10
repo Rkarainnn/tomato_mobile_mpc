@@ -1,0 +1,91 @@
+{
+  "status": "START_BLOCKED",
+  "initial_violations": 34,
+  "blockers": [
+    {
+      "pair": "fruit:LOCAL_ROD_430",
+      "distance_mm": -50.99127407181338
+    },
+    {
+      "pair": "calyx_0:LOCAL_ROD_25",
+      "distance_mm": -7.288286251789038
+    },
+    {
+      "pair": "fruit:LOCAL_ROD_24",
+      "distance_mm": -7.224343727823934
+    },
+    {
+      "pair": "fruit:LOCAL_ROD_25",
+      "distance_mm": -6.37439114881605
+    },
+    {
+      "pair": "fruit:LOCAL_ROD_117",
+      "distance_mm": -4.567835839155377
+    },
+    {
+      "pair": "calyx_0:LOCAL_ROD_24",
+      "distance_mm": -0.5638937986178165
+    },
+    {
+      "pair": "calyx_0:LOCAL_ROD_346",
+      "distance_mm": 0.4353751331507739
+    },
+    {
+      "pair": "fruit:LOCAL_ROD_23",
+      "distance_mm": 2.644409103102548
+    },
+    {
+      "pair": "calyx_0:LOCAL_ROD_26",
+      "distance_mm": 5.669391821243861
+    },
+    {
+      "pair": "calyx_3:LOCAL_ROD_430",
+      "distance_mm": 7.132954513570088
+    },
+    {
+      "pair": "calyx_0:LOCAL_ROD_430",
+      "distance_mm": 7.13655507661344
+    },
+    {
+      "pair": "fruit:LOCAL_ROD_346",
+      "distance_mm": 8.016213227739897
+    },
+    {
+      "pair": "calyx_0:UC_FINE_00018",
+      "distance_mm": 8.59232542760703
+    },
+    {
+      "pair": "calyx_0:LOCAL_ROD_117",
+      "distance_mm": 8.633898694352162
+    },
+    {
+      "pair": "calyx_0:UC_FINE_00013",
+      "distance_mm": 8.680857658597606
+    },
+    {
+      "pair": "calyx_0:UC_FINE_00026",
+      "distance_mm": 9.219434167228131
+    },
+    {
+      "pair": "calyx_0:UC_FINE_00008",
+      "distance_mm": 9.591943571728311
+    },
+    {
+      "pair": "calyx_0:UC_FINE_00019",
+      "distance_mm": 11.292620277222213
+    },
+    {
+      "pair": "fruit:LOCAL_ROD_26",
+      "distance_mm": 12.127385716190417
+    },
+    {
+      "pair": "fruit:UC_FINE_00013",
+      "distance_mm": 12.391433700835162
+    }
+  ],
+  "target": "T3",
+  "environment_obstacles": 2118,
+  "payload_capsules": 8,
+  "planning_time_s": 0.1847998719968018,
+  "nmpc_executed": false
+}

@@ -1,0 +1,1082 @@
+[
+  {
+    "step": 1,
+    "segment": 1,
+    "progress": 0.03453722561017554,
+    "solver_ms": 159.20484900198062,
+    "validation_ms": 14.481598998827394,
+    "selected_pairs": 40,
+    "max_velocity_rad_s": 0.06321024108586232,
+    "max_acceleration_rad_s2": 0.6321024108586232
+  },
+  {
+    "step": 2,
+    "segment": 1,
+    "progress": 0.10694813450070294,
+    "solver_ms": 77.43698100239271,
+    "validation_ms": 27.23322799647576,
+    "selected_pairs": 40,
+    "max_velocity_rad_s": 0.1325268873614479,
+    "max_acceleration_rad_s2": 0.6931664627558559
+  },
+  {
+    "step": 3,
+    "segment": 1,
+    "progress": 0.21760610294190863,
+    "solver_ms": 75.87273399985861,
+    "validation_ms": 35.531681998691056,
+    "selected_pairs": 40,
+    "max_velocity_rad_s": 0.2025268891656293,
+    "max_acceleration_rad_s2": 0.7000000180418139
+  },
+  {
+    "step": 4,
+    "segment": 1,
+    "progress": 0.3474156726750487,
+    "solver_ms": 97.45231899796636,
+    "validation_ms": 52.054791998671135,
+    "selected_pairs": 40,
+    "max_velocity_rad_s": 0.2375782667287077,
+    "max_acceleration_rad_s2": 0.35051377563078384
+  },
+  {
+    "step": 5,
+    "segment": 1,
+    "progress": 0.4739503207282124,
+    "solver_ms": 97.05205299906083,
+    "validation_ms": 41.6043350014661,
+    "selected_pairs": 40,
+    "max_velocity_rad_s": 0.23158448508379087,
+    "max_acceleration_rad_s2": 0.05993781644916818
+  },
+  {
+    "step": 6,
+    "segment": 1,
+    "progress": 0.5870914638025378,
+    "solver_ms": 100.53262500150595,
+    "validation_ms": 36.80855800121208,
+    "selected_pairs": 40,
+    "max_velocity_rad_s": 0.20707161053350753,
+    "max_acceleration_rad_s2": 0.24512874550283337
+  },
+  {
+    "step": 7,
+    "segment": 1,
+    "progress": 0.6783339029314743,
+    "solver_ms": 99.35747599956812,
+    "validation_ms": 36.925206000887556,
+    "selected_pairs": 40,
+    "max_velocity_rad_s": 0.16699246892903166,
+    "max_acceleration_rad_s2": 0.4007914160447587
+  },
+  {
+    "step": 8,
+    "segment": 1,
+    "progress": 0.7497946510853941,
+    "solver_ms": 116.92308399869944,
+    "validation_ms": 20.458383001823677,
+    "selected_pairs": 40,
+    "max_velocity_rad_s": 0.13078789738265842,
+    "max_acceleration_rad_s2": 0.36204571546373243
+  },
+  {
+    "step": 9,
+    "segment": 1,
+    "progress": 0.8283740406557267,
+    "solver_ms": 141.54884899835452,
+    "validation_ms": 27.236909001658205,
+    "selected_pairs": 40,
+    "max_velocity_rad_s": 0.14381647834669173,
+    "max_acceleration_rad_s2": 0.1302858096403331
+  },
+  {
+    "step": 10,
+    "segment": 1,
+    "progress": 0.9139251966687312,
+    "solver_ms": 124.08119600149803,
+    "validation_ms": 28.030755998770474,
+    "selected_pairs": 40,
+    "max_velocity_rad_s": 0.15657624783743437,
+    "max_acceleration_rad_s2": 0.12759769490742645
+  },
+  {
+    "step": 11,
+    "segment": 1,
+    "progress": 0.9706159100662988,
+    "solver_ms": 92.06092200111016,
+    "validation_ms": 20.5919330001052,
+    "selected_pairs": 40,
+    "max_velocity_rad_s": 0.1037556896328698,
+    "max_acceleration_rad_s2": 0.5282055820456457
+  },
+  {
+    "step": 12,
+    "segment": 1,
+    "progress": 0.9956010419438269,
+    "solver_ms": 97.91408599994611,
+    "validation_ms": 13.2006050007476,
+    "selected_pairs": 40,
+    "max_velocity_rad_s": 0.045727940841759775,
+    "max_acceleration_rad_s2": 0.5802774879111002
+  },
+  {
+    "step": 13,
+    "segment": 1,
+    "progress": 1.0000000099996214,
+    "solver_ms": 90.92128400152433,
+    "validation_ms": 9.736297997733345,
+    "selected_pairs": 40,
+    "max_velocity_rad_s": 0.00805101818178029,
+    "max_acceleration_rad_s2": 0.3767692265997948
+  },
+  {
+    "step": 15,
+    "segment": 2,
+    "progress": 0.0003044412932591875,
+    "solver_ms": 57.91547099943273,
+    "validation_ms": 7.136404001357732,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.004343372135075828,
+    "max_acceleration_rad_s2": 0.04343372135075828
+  },
+  {
+    "step": 16,
+    "segment": 2,
+    "progress": 0.0008708358755398467,
+    "solver_ms": 39.00799099938013,
+    "validation_ms": 6.972242001211271,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.008080580724774885,
+    "max_acceleration_rad_s2": 0.037372085896990564
+  },
+  {
+    "step": 17,
+    "segment": 2,
+    "progress": 0.0017319443432822798,
+    "solver_ms": 35.10152400122024,
+    "validation_ms": 6.888017000164837,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.012285174865835835,
+    "max_acceleration_rad_s2": 0.0420459414106095
+  },
+  {
+    "step": 18,
+    "segment": 2,
+    "progress": 0.0029620308529624503,
+    "solver_ms": 34.404291000100784,
+    "validation_ms": 7.105411998054478,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.01754927333503666,
+    "max_acceleration_rad_s2": 0.05264098469200824
+  },
+  {
+    "step": 19,
+    "segment": 2,
+    "progress": 0.004651354065655734,
+    "solver_ms": 33.71206999872811,
+    "validation_ms": 6.932534000952728,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.024101064906796636,
+    "max_acceleration_rad_s2": 0.06551791571759977
+  },
+  {
+    "step": 20,
+    "segment": 2,
+    "progress": 0.00689049565630944,
+    "solver_ms": 39.103903000068385,
+    "validation_ms": 7.137501001125202,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.0319451579226307,
+    "max_acceleration_rad_s2": 0.07844093015834067
+  },
+  {
+    "step": 21,
+    "segment": 2,
+    "progress": 0.009762463196211003,
+    "solver_ms": 43.936705002124654,
+    "validation_ms": 7.621127002494177,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.040973494929384985,
+    "max_acceleration_rad_s2": 0.09028337006754282
+  },
+  {
+    "step": 22,
+    "segment": 2,
+    "progress": 0.013339755022847288,
+    "solver_ms": 41.42774999854737,
+    "validation_ms": 14.544513000146253,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.05103614385719556,
+    "max_acceleration_rad_s2": 0.10062648927810572
+  },
+  {
+    "step": 23,
+    "segment": 2,
+    "progress": 0.017684036499297978,
+    "solver_ms": 35.44049199990695,
+    "validation_ms": 13.622799000586383,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.061978553926579014,
+    "max_acceleration_rad_s2": 0.10942410069383457
+  },
+  {
+    "step": 24,
+    "segment": 2,
+    "progress": 0.022846904591706817,
+    "solver_ms": 42.806622997886734,
+    "validation_ms": 13.371844001085265,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.07365708235429694,
+    "max_acceleration_rad_s2": 0.11678528427717924
+  },
+  {
+    "step": 25,
+    "segment": 2,
+    "progress": 0.028878328536786912,
+    "solver_ms": 58.383968000271125,
+    "validation_ms": 13.837375001457985,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.08604850681535932,
+    "max_acceleration_rad_s2": 0.12391424461062381
+  },
+  {
+    "step": 26,
+    "segment": 2,
+    "progress": 0.03596221382178494,
+    "solver_ms": 53.57965400253306,
+    "validation_ms": 20.78763199824607,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.10106365541135605,
+    "max_acceleration_rad_s2": 0.1501514859599673
+  },
+  {
+    "step": 27,
+    "segment": 2,
+    "progress": 0.0441290526731435,
+    "solver_ms": 53.42371900042053,
+    "validation_ms": 20.17941200028872,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.1165138274079218,
+    "max_acceleration_rad_s2": 0.15450171996565745
+  },
+  {
+    "step": 28,
+    "segment": 2,
+    "progress": 0.05335254932495212,
+    "solver_ms": 61.25344600150129,
+    "validation_ms": 31.811316999664996,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.13158884564100368,
+    "max_acceleration_rad_s2": 0.15075018233081883
+  },
+  {
+    "step": 29,
+    "segment": 2,
+    "progress": 0.06359657241970464,
+    "solver_ms": 71.50924400048098,
+    "validation_ms": 25.7714510007645,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.14614838869095695,
+    "max_acceleration_rad_s2": 0.14559543049953272
+  },
+  {
+    "step": 30,
+    "segment": 2,
+    "progress": 0.07500381200156646,
+    "solver_ms": 50.750076999975136,
+    "validation_ms": 30.09979900161852,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.16274364757678117,
+    "max_acceleration_rad_s2": 0.1659525888582422
+  },
+  {
+    "step": 31,
+    "segment": 2,
+    "progress": 0.0875545754154202,
+    "solver_ms": 54.62476699904073,
+    "validation_ms": 33.608067002205644,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.17905795728982096,
+    "max_acceleration_rad_s2": 0.16314309713039793
+  },
+  {
+    "step": 32,
+    "segment": 2,
+    "progress": 0.10116735176802097,
+    "solver_ms": 37.12185499898624,
+    "validation_ms": 33.20231299949228,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.19420937566629226,
+    "max_acceleration_rad_s2": 0.15151418376471298
+  },
+  {
+    "step": 33,
+    "segment": 2,
+    "progress": 0.11576420539515409,
+    "solver_ms": 41.97481200026232,
+    "validation_ms": 35.2636440002243,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.20824890942075652,
+    "max_acceleration_rad_s2": 0.14039533754464262
+  },
+  {
+    "step": 34,
+    "segment": 2,
+    "progress": 0.13129109852316767,
+    "solver_ms": 48.87488700114773,
+    "validation_ms": 42.037896000692854,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.22151750255212602,
+    "max_acceleration_rad_s2": 0.13268593131369494
+  },
+  {
+    "step": 35,
+    "segment": 2,
+    "progress": 0.14771660228421768,
+    "solver_ms": 42.342286000348395,
+    "validation_ms": 40.78011299861828,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.2343377095024701,
+    "max_acceleration_rad_s2": 0.12820206950344082
+  },
+  {
+    "step": 36,
+    "segment": 2,
+    "progress": 0.16500411923517735,
+    "solver_ms": 38.41820500019821,
+    "validation_ms": 49.59579899878008,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.24663579176667189,
+    "max_acceleration_rad_s2": 0.12298082264201787
+  },
+  {
+    "step": 37,
+    "segment": 2,
+    "progress": 0.18311496075976907,
+    "solver_ms": 39.99082799782627,
+    "validation_ms": 39.43382599754841,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.25838191520792336,
+    "max_acceleration_rad_s2": 0.11746123441251477
+  },
+  {
+    "step": 38,
+    "segment": 2,
+    "progress": 0.20200868116875353,
+    "solver_ms": 37.38610900109052,
+    "validation_ms": 45.88016700290609,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.26955101219607647,
+    "max_acceleration_rad_s2": 0.11169096988153104
+  },
+  {
+    "step": 39,
+    "segment": 2,
+    "progress": 0.22163028127954515,
+    "solver_ms": 45.82928899981198,
+    "validation_ms": 46.13428100128658,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.2799354524297641,
+    "max_acceleration_rad_s2": 0.1038444023368762
+  },
+  {
+    "step": 40,
+    "segment": 2,
+    "progress": 0.24125640973129484,
+    "solver_ms": 43.34465200008708,
+    "validation_ms": 49.78590500104474,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.2800000569048168,
+    "max_acceleration_rad_s2": 0.0006460447505268752
+  },
+  {
+    "step": 41,
+    "segment": 2,
+    "progress": 0.2608825381879509,
+    "solver_ms": 35.954270999354776,
+    "validation_ms": 51.295339999342104,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.2800000569748141,
+    "max_acceleration_rad_s2": 6.999734125656687e-10
+  },
+  {
+    "step": 42,
+    "segment": 2,
+    "progress": 0.28050866663372154,
+    "solver_ms": 37.747007998405024,
+    "validation_ms": 48.65358199822367,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.28000005681951606,
+    "max_acceleration_rad_s2": 1.5529805219571813e-09
+  },
+  {
+    "step": 43,
+    "segment": 2,
+    "progress": 0.30013479509371727,
+    "solver_ms": 35.12122000029194,
+    "validation_ms": 46.510925003531156,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.2800000570224605,
+    "max_acceleration_rad_s2": 2.0294443903168258e-09
+  },
+  {
+    "step": 44,
+    "segment": 2,
+    "progress": 0.319760923554353,
+    "solver_ms": 29.077012000925606,
+    "validation_ms": 46.56847699880018,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.28000005703159075,
+    "max_acceleration_rad_s2": 9.130252109912362e-11
+  },
+  {
+    "step": 45,
+    "segment": 2,
+    "progress": 0.3393870520128234,
+    "solver_ms": 31.538068000372732,
+    "validation_ms": 51.95606300185318,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.28000005700069897,
+    "max_acceleration_rad_s2": 3.0891789126741287e-10
+  },
+  {
+    "step": 46,
+    "segment": 2,
+    "progress": 0.3590131804728958,
+    "solver_ms": 30.312757000501733,
+    "validation_ms": 49.88999199849786,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.2800000570235548,
+    "max_acceleration_rad_s2": 2.285582834105071e-10
+  },
+  {
+    "step": 47,
+    "segment": 2,
+    "progress": 0.378639308934679,
+    "solver_ms": 30.14785399864195,
+    "validation_ms": 47.6156760014419,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.2800000570479619,
+    "max_acceleration_rad_s2": 2.440708746220821e-10
+  },
+  {
+    "step": 48,
+    "segment": 2,
+    "progress": 0.39826543739635034,
+    "solver_ms": 30.36804099974688,
+    "validation_ms": 46.73252499924274,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.2800000570463656,
+    "max_acceleration_rad_s2": 1.59627866480605e-11
+  },
+  {
+    "step": 49,
+    "segment": 2,
+    "progress": 0.41789156585826653,
+    "solver_ms": 29.15078300065943,
+    "validation_ms": 46.719983001821674,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.28000005704985925,
+    "max_acceleration_rad_s2": 3.4936498138904426e-11
+  },
+  {
+    "step": 50,
+    "segment": 2,
+    "progress": 0.43751769432048904,
+    "solver_ms": 30.198992000805447,
+    "validation_ms": 45.448490000126185,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.2800000570542292,
+    "max_acceleration_rad_s2": 4.3699488472270787e-11
+  },
+  {
+    "step": 51,
+    "segment": 2,
+    "progress": 0.45714382278281296,
+    "solver_ms": 30.95246700104326,
+    "validation_ms": 48.709246002545115,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.2800000570556761,
+    "max_acceleration_rad_s2": 1.4468981568427353e-11
+  },
+  {
+    "step": 52,
+    "segment": 2,
+    "progress": 0.47676995124524024,
+    "solver_ms": 29.79192999919178,
+    "validation_ms": 47.40381099691149,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.2800000570571511,
+    "max_acceleration_rad_s2": 1.4749867993657517e-11
+  },
+  {
+    "step": 53,
+    "segment": 2,
+    "progress": 0.49639607970772853,
+    "solver_ms": 30.511277000186965,
+    "validation_ms": 46.66989299948909,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.28000005705802106,
+    "max_acceleration_rad_s2": 8.699707620962727e-12
+  },
+  {
+    "step": 54,
+    "segment": 2,
+    "progress": 0.5160222081702376,
+    "solver_ms": 29.73369699975592,
+    "validation_ms": 47.65944499740726,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.280000057058317,
+    "max_acceleration_rad_s2": 2.9592994721383548e-12
+  },
+  {
+    "step": 55,
+    "segment": 2,
+    "progress": 0.535648336632779,
+    "solver_ms": 30.13697200003662,
+    "validation_ms": 46.79239899996901,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.28000005705877945,
+    "max_acceleration_rad_s2": 4.6246340090760896e-12
+  },
+  {
+    "step": 56,
+    "segment": 2,
+    "progress": 0.5552744650953373,
+    "solver_ms": 29.496907998691313,
+    "validation_ms": 45.722692000708776,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.28000005705902015,
+    "max_acceleration_rad_s2": 2.4069635173873394e-12
+  },
+  {
+    "step": 57,
+    "segment": 2,
+    "progress": 0.5749005935579182,
+    "solver_ms": 29.992355001013493,
+    "validation_ms": 49.622160997387255,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.28000005705934283,
+    "max_acceleration_rad_s2": 3.2268632210730175e-12
+  },
+  {
+    "step": 58,
+    "segment": 2,
+    "progress": 0.5945267220205182,
+    "solver_ms": 33.37528400152223,
+    "validation_ms": 47.63797900159261,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.2800000570596138,
+    "max_acceleration_rad_s2": 2.7094992915976945e-12
+  },
+  {
+    "step": 59,
+    "segment": 2,
+    "progress": 0.6141528504831316,
+    "solver_ms": 30.999175000033574,
+    "validation_ms": 48.440721999213565,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.2800000570598071,
+    "max_acceleration_rad_s2": 1.9328982858723975e-12
+  },
+  {
+    "step": 60,
+    "segment": 2,
+    "progress": 0.6337789789457549,
+    "solver_ms": 29.894243998569436,
+    "validation_ms": 47.48039100013557,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.28000005705994624,
+    "max_acceleration_rad_s2": 1.3916645613676337e-12
+  },
+  {
+    "step": 61,
+    "segment": 2,
+    "progress": 0.6534051074083858,
+    "solver_ms": 31.212084999424405,
+    "validation_ms": 53.54749899925082,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.28000005706005515,
+    "max_acceleration_rad_s2": 1.0891287871572786e-12
+  },
+  {
+    "step": 62,
+    "segment": 2,
+    "progress": 0.6730312358693451,
+    "solver_ms": 30.2031170031114,
+    "validation_ms": 48.08296199917095,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.2800000570362082,
+    "max_acceleration_rad_s2": 2.3846924435133587e-10
+  },
+  {
+    "step": 63,
+    "segment": 2,
+    "progress": 0.6926573643311794,
+    "solver_ms": 29.761532998236362,
+    "validation_ms": 47.155201998975826,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.2800000570486912,
+    "max_acceleration_rad_s2": 1.2482959110826641e-10
+  },
+  {
+    "step": 64,
+    "segment": 2,
+    "progress": 0.7122834927924134,
+    "solver_ms": 29.492390000086743,
+    "validation_ms": 46.525394998752745,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.2800000570401274,
+    "max_acceleration_rad_s2": 8.563760811597376e-11
+  },
+  {
+    "step": 65,
+    "segment": 2,
+    "progress": 0.7319096212544178,
+    "solver_ms": 29.917641000793083,
+    "validation_ms": 47.32727999726194,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.2800000570511175,
+    "max_acceleration_rad_s2": 1.0990097720764425e-10
+  },
+  {
+    "step": 66,
+    "segment": 2,
+    "progress": 0.7515357497167181,
+    "solver_ms": 29.783554997266037,
+    "validation_ms": 46.76738300258876,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.28000005705533865,
+    "max_acceleration_rad_s2": 4.2211234507760764e-11
+  },
+  {
+    "step": 67,
+    "segment": 2,
+    "progress": 0.7711618781792761,
+    "solver_ms": 31.74109600149677,
+    "validation_ms": 62.81156999830273,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.28000005705901476,
+    "max_acceleration_rad_s2": 3.676114967987587e-11
+  },
+  {
+    "step": 68,
+    "segment": 2,
+    "progress": 0.7907880066417943,
+    "solver_ms": 35.52888899866957,
+    "validation_ms": 56.5082920002169,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.2800000570584483,
+    "max_acceleration_rad_s2": 5.664357871637549e-12
+  },
+  {
+    "step": 69,
+    "segment": 2,
+    "progress": 0.8104141351040304,
+    "solver_ms": 37.26769100103411,
+    "validation_ms": 58.16585600041435,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.28000005705442377,
+    "max_acceleration_rad_s2": 4.0245584642661925e-11
+  },
+  {
+    "step": 70,
+    "segment": 2,
+    "progress": 0.8300402635664119,
+    "solver_ms": 36.58795899900724,
+    "validation_ms": 50.90715000187629,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.2800000570564978,
+    "max_acceleration_rad_s2": 2.074007632302255e-11
+  },
+  {
+    "step": 71,
+    "segment": 2,
+    "progress": 0.8496663920286709,
+    "solver_ms": 31.83785700093722,
+    "validation_ms": 51.84419999932288,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.2800000570547497,
+    "max_acceleration_rad_s2": 1.7481016634235402e-11
+  },
+  {
+    "step": 72,
+    "segment": 2,
+    "progress": 0.8692925204906926,
+    "solver_ms": 31.519285999820568,
+    "validation_ms": 57.6605140013271,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.28000005705136477,
+    "max_acceleration_rad_s2": 3.3849034686284085e-11
+  },
+  {
+    "step": 73,
+    "segment": 2,
+    "progress": 0.888918648952377,
+    "solver_ms": 29.671820997464238,
+    "validation_ms": 44.409856000129366,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.28000005704655306,
+    "max_acceleration_rad_s2": 4.8117065887254284e-11
+  },
+  {
+    "step": 74,
+    "segment": 2,
+    "progress": 0.9085447774136713,
+    "solver_ms": 29.79510400109575,
+    "validation_ms": 46.13141200024984,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.28000005704098735,
+    "max_acceleration_rad_s2": 5.5657145558996035e-11
+  },
+  {
+    "step": 75,
+    "segment": 2,
+    "progress": 0.9281709058679715,
+    "solver_ms": 37.490975999389775,
+    "validation_ms": 45.80906100090942,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.2800000569412037,
+    "max_acceleration_rad_s2": 9.978362580653766e-10
+  },
+  {
+    "step": 76,
+    "segment": 2,
+    "progress": 0.9445916477756501,
+    "solver_ms": 50.80965399974957,
+    "validation_ms": 39.85219300011522,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.23426977357622564,
+    "max_acceleration_rad_s2": 0.45730283364978086
+  },
+  {
+    "step": 77,
+    "segment": 2,
+    "progress": 0.9571984062034571,
+    "solver_ms": 48.38323500007391,
+    "validation_ms": 34.795867002685554,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.17985682127014443,
+    "max_acceleration_rad_s2": 0.544129523060812
+  },
+  {
+    "step": 78,
+    "segment": 2,
+    "progress": 0.9667511858536652,
+    "solver_ms": 38.76442299952032,
+    "validation_ms": 27.313244001561543,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.13628662689298673,
+    "max_acceleration_rad_s2": 0.435701943771577
+  },
+  {
+    "step": 79,
+    "segment": 2,
+    "progress": 0.974105744333017,
+    "solver_ms": 35.89756800283794,
+    "validation_ms": 20.68144800068694,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.10492526826118491,
+    "max_acceleration_rad_s2": 0.3136135863180182
+  },
+  {
+    "step": 80,
+    "segment": 2,
+    "progress": 0.979932278726141,
+    "solver_ms": 30.74924799875589,
+    "validation_ms": 13.37331099784933,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.0831254093563799,
+    "max_acceleration_rad_s2": 0.21799858904805014
+  },
+  {
+    "step": 81,
+    "segment": 2,
+    "progress": 0.984667599723139,
+    "solver_ms": 32.457221001095604,
+    "validation_ms": 14.342176000354812,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.06755739685907453,
+    "max_acceleration_rad_s2": 0.1556801249730537
+  },
+  {
+    "step": 82,
+    "segment": 2,
+    "progress": 0.9885630375965715,
+    "solver_ms": 33.084709000831936,
+    "validation_ms": 14.592668001569109,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.05557503757869453,
+    "max_acceleration_rad_s2": 0.11982359280379995
+  },
+  {
+    "step": 83,
+    "segment": 2,
+    "progress": 0.9917534833453102,
+    "solver_ms": 37.82430499995826,
+    "validation_ms": 15.843534001760418,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.04551712750656727,
+    "max_acceleration_rad_s2": 0.10057910072127259
+  },
+  {
+    "step": 84,
+    "segment": 2,
+    "progress": 0.9943154425972834,
+    "solver_ms": 37.307372000213945,
+    "validation_ms": 7.253539999510394,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.03655070015993708,
+    "max_acceleration_rad_s2": 0.08966427346630189
+  },
+  {
+    "step": 85,
+    "segment": 2,
+    "progress": 0.9963056444818446,
+    "solver_ms": 38.94928600129788,
+    "validation_ms": 6.895766000525327,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.028393610196692714,
+    "max_acceleration_rad_s2": 0.08157089963244368
+  },
+  {
+    "step": 86,
+    "segment": 2,
+    "progress": 0.997773472660219,
+    "solver_ms": 46.08932900009677,
+    "validation_ms": 6.6137209978478495,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.020941062037871924,
+    "max_acceleration_rad_s2": 0.07452548158820789
+  },
+  {
+    "step": 87,
+    "segment": 2,
+    "progress": 0.9987738788924563,
+    "solver_ms": 51.77170499882777,
+    "validation_ms": 6.96920699920156,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.014272494070494923,
+    "max_acceleration_rad_s2": 0.06668567967377001
+  },
+  {
+    "step": 88,
+    "segment": 2,
+    "progress": 0.9994061410249078,
+    "solver_ms": 50.45778999920003,
+    "validation_ms": 6.841458998678718,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.009020293202523233,
+    "max_acceleration_rad_s2": 0.052522008679716896
+  },
+  {
+    "step": 89,
+    "segment": 2,
+    "progress": 0.9997700562074674,
+    "solver_ms": 65.7489559998794,
+    "validation_ms": 7.23974900029134,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.0051918681810182166,
+    "max_acceleration_rad_s2": 0.038284250215050164
+  },
+  {
+    "step": 90,
+    "segment": 2,
+    "progress": 0.9999445762733399,
+    "solver_ms": 56.63662200095132,
+    "validation_ms": 7.211970998469042,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.0024898251581037313,
+    "max_acceleration_rad_s2": 0.02702043022914485
+  },
+  {
+    "step": 91,
+    "segment": 2,
+    "progress": 0.9999998532258318,
+    "solver_ms": 56.34050899971044,
+    "validation_ms": 7.767592000163859,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 0.0007886196139672093,
+    "max_acceleration_rad_s2": 0.01701205544136522
+  },
+  {
+    "step": 92,
+    "segment": 2,
+    "progress": 0.9999998708405804,
+    "solver_ms": 26.897406998614315,
+    "validation_ms": 7.618103998538572,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 2.513043062349304e-07,
+    "max_acceleration_rad_s2": 0.007883683096609743
+  },
+  {
+    "step": 93,
+    "segment": 2,
+    "progress": 0.9999998863564826,
+    "solver_ms": 25.643978002335643,
+    "validation_ms": 7.141728001442971,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 2.2136069805708307e-07,
+    "max_acceleration_rad_s2": 2.9943608177847326e-07
+  },
+  {
+    "step": 94,
+    "segment": 2,
+    "progress": 0.999999900057598,
+    "solver_ms": 25.531700997817097,
+    "validation_ms": 7.200258001830662,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 1.9546968138215487e-07,
+    "max_acceleration_rad_s2": 2.5891016674928196e-07
+  },
+  {
+    "step": 95,
+    "segment": 2,
+    "progress": 0.9999999121563504,
+    "solver_ms": 27.567129000090063,
+    "validation_ms": 7.607389001350384,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 1.726092528608297e-07,
+    "max_acceleration_rad_s2": 2.2860428521325166e-07
+  },
+  {
+    "step": 96,
+    "segment": 2,
+    "progress": 0.9999999228402636,
+    "solver_ms": 28.568256999278674,
+    "validation_ms": 7.861676996981259,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 1.5242416870517302e-07,
+    "max_acceleration_rad_s2": 2.0185084155656683e-07
+  },
+  {
+    "step": 97,
+    "segment": 2,
+    "progress": 0.9999999322748888,
+    "solver_ms": 27.533625001524342,
+    "validation_ms": 7.487184997444274,
+    "selected_pairs": 17,
+    "max_velocity_rad_s": 1.346009529291295e-07,
+    "max_acceleration_rad_s2": 1.7823215776043512e-07
+  },
+  {
+    "step": 99,
+    "segment": 3,
+    "progress": 0.039057162766505456,
+    "solver_ms": 15.217963999020867,
+    "validation_ms": 15.678095998737263,
+    "selected_pairs": 2,
+    "max_velocity_rad_s": 0.05797461980976807,
+    "max_acceleration_rad_s2": 0.5797461980976807
+  },
+  {
+    "step": 100,
+    "segment": 3,
+    "progress": 0.12169506889256668,
+    "solver_ms": 10.9182169981068,
+    "validation_ms": 21.244810999633046,
+    "selected_pairs": 2,
+    "max_velocity_rad_s": 0.12266383040096995,
+    "max_acceleration_rad_s2": 0.6468921059120188
+  },
+  {
+    "step": 101,
+    "segment": 3,
+    "progress": 0.2395169748318554,
+    "solver_ms": 10.244822002277942,
+    "validation_ms": 39.981302001251606,
+    "selected_pairs": 2,
+    "max_velocity_rad_s": 0.17488930885554127,
+    "max_acceleration_rad_s2": 0.5222547845457132
+  },
+  {
+    "step": 102,
+    "segment": 3,
+    "progress": 0.3766103987313947,
+    "solver_ms": 9.200329001032514,
+    "validation_ms": 34.28004300076282,
+    "selected_pairs": 2,
+    "max_velocity_rad_s": 0.20349504587699166,
+    "max_acceleration_rad_s2": 0.2860573702145039
+  },
+  {
+    "step": 103,
+    "segment": 3,
+    "progress": 0.5038777903281776,
+    "solver_ms": 8.600658002251294,
+    "validation_ms": 33.331255999655696,
+    "selected_pairs": 2,
+    "max_velocity_rad_s": 0.18890974457396603,
+    "max_acceleration_rad_s2": 0.14585301303025627
+  },
+  {
+    "step": 104,
+    "segment": 3,
+    "progress": 0.6091786498366175,
+    "solver_ms": 9.735953000927111,
+    "validation_ms": 26.31664299769909,
+    "selected_pairs": 2,
+    "max_velocity_rad_s": 0.15630365503351223,
+    "max_acceleration_rad_s2": 0.326060895404538
+  },
+  {
+    "step": 105,
+    "segment": 3,
+    "progress": 0.694992085441666,
+    "solver_ms": 13.496338000550168,
+    "validation_ms": 19.692170000780607,
+    "selected_pairs": 2,
+    "max_velocity_rad_s": 0.12737743736058454,
+    "max_acceleration_rad_s2": 0.2892621767292769
+  },
+  {
+    "step": 106,
+    "segment": 3,
+    "progress": 0.791828348596621,
+    "solver_ms": 17.277966002438916,
+    "validation_ms": 26.22283899836475,
+    "selected_pairs": 2,
+    "max_velocity_rad_s": 0.14373920537365925,
+    "max_acceleration_rad_s2": 0.16361768013074707
+  },
+  {
+    "step": 107,
+    "segment": 3,
+    "progress": 0.8945426182602811,
+    "solver_ms": 13.256647001981037,
+    "validation_ms": 25.6793500011554,
+    "selected_pairs": 2,
+    "max_velocity_rad_s": 0.15246424243328333,
+    "max_acceleration_rad_s2": 0.08725037059624074
+  },
+  {
+    "step": 108,
+    "segment": 3,
+    "progress": 0.9634757668991607,
+    "solver_ms": 11.539218001416884,
+    "validation_ms": 19.32500100156176,
+    "selected_pairs": 2,
+    "max_velocity_rad_s": 0.10232113142781779,
+    "max_acceleration_rad_s2": 0.5014311100546553
+  },
+  {
+    "step": 109,
+    "segment": 3,
+    "progress": 0.9944256552110252,
+    "solver_ms": 10.481250999873737,
+    "validation_ms": 12.359217002085643,
+    "selected_pairs": 2,
+    "max_velocity_rad_s": 0.04594056201066112,
+    "max_acceleration_rad_s2": 0.5638056941715667
+  },
+  {
+    "step": 110,
+    "segment": 3,
+    "progress": 1.0000000099980988,
+    "solver_ms": 9.412409002834465,
+    "validation_ms": 6.499803002952831,
+    "selected_pairs": 2,
+    "max_velocity_rad_s": 0.008274310691674176,
+    "max_acceleration_rad_s2": 0.37666251318986943
+  }
+]

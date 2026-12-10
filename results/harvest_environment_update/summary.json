@@ -1,0 +1,62 @@
+{
+  "T1": {
+    "target": "T1",
+    "picked": [
+      "T1"
+    ],
+    "old_obstacles": 2167,
+    "new_obstacles": 2461,
+    "removed_fruits": 1,
+    "removed_unknown_boxes": 71,
+    "rebuilt_unknown_boxes": 38,
+    "transferred_unknown_points": 189,
+    "remaining_unknown_points": 33437,
+    "retained_local_point_coverage": true,
+    "free_space_validated": false
+  },
+  "T2": {
+    "target": "T2",
+    "picked": [
+      "T2"
+    ],
+    "old_obstacles": 2344,
+    "new_obstacles": 2529,
+    "removed_fruits": 1,
+    "removed_unknown_boxes": 59,
+    "rebuilt_unknown_boxes": 42,
+    "transferred_unknown_points": 165,
+    "remaining_unknown_points": 33461,
+    "retained_local_point_coverage": true,
+    "free_space_validated": false
+  },
+  "T3": {
+    "target": "T3",
+    "picked": [
+      "T3"
+    ],
+    "old_obstacles": 3979,
+    "new_obstacles": 4049,
+    "removed_fruits": 1,
+    "removed_unknown_boxes": 103,
+    "rebuilt_unknown_boxes": 16,
+    "transferred_unknown_points": 208,
+    "remaining_unknown_points": 33418,
+    "retained_local_point_coverage": true,
+    "free_space_validated": false
+  },
+  "T4": {
+    "target": "T4",
+    "picked": [
+      "T4"
+    ],
+    "old_obstacles": 3443,
+    "new_obstacles": 3691,
+    "removed_fruits": 1,
+    "removed_unknown_boxes": 95,
+    "rebuilt_unknown_boxes": 24,
+    "transferred_unknown_points": 240,
+    "remaining_unknown_points": 33386,
+    "retained_local_point_coverage": true,
+    "free_space_validated": false
+  }
+}

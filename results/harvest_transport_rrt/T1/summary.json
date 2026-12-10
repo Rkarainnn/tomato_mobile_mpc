@@ -1,0 +1,36 @@
+{
+  "target": "T1",
+  "start_source": "results/harvest_extraction_nmpc_v4/T1/trajectory.npz",
+  "start_violations": 0,
+  "goal_violations": 0,
+  "hard_margin_mm": 20.0,
+  "nmpc_executed": false,
+  "physical_contact_validated": false,
+  "planning_method": "RRT_CONNECT",
+  "dense_path_validated": true,
+  "status": "TRANSPORT_PATH_SUCCESS",
+  "waypoints": 15,
+  "joint_path_length_rad": 2.723401207883062,
+  "planning_wall_time_s": 5.291411947997403,
+  "state_checks": 800,
+  "edge_checks": 44,
+  "iterations": 6,
+  "frequent_blockers": [
+    {
+      "pair": "calyx_4:CUT_BRANCH",
+      "count": 5
+    },
+    {
+      "pair": "fruit:CUT_BRANCH",
+      "count": 1
+    },
+    {
+      "pair": "fruit:UC0001",
+      "count": 1
+    },
+    {
+      "pair": "fruit:UC0002",
+      "count": 1
+    }
+  ]
+}

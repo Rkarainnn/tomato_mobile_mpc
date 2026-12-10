@@ -1,0 +1,25 @@
+{
+  "status": "REFERENCE_READY",
+  "target_id": "T2",
+  "mode": "RIGID",
+  "controller": "Quintic reference trajectory",
+  "executed_steps": 199,
+  "simulated_duration_s": 19.900000000000002,
+  "final_error_mm": 1.3155303873521694e-06,
+  "final_direction_error_deg": 8.537736462515939e-07,
+  "final_target_clearance_mm": 1.9989993359488394,
+  "max_velocity_rad_s": 0.3478482247388837,
+  "max_acceleration_rad_s2": 0.6465923076758167,
+  "tcp_path_length_m": 1.7180467723028918,
+  "source_path_metrics": {
+    "waypoints": 7,
+    "validation_samples": 408,
+    "tcp_path_length_m": 1.7181449309268304,
+    "joint_path_length_rad": 4.4299213453469815,
+    "max_overlap_mm": 0.0,
+    "max_force_proxy_N": 0.0,
+    "contact_samples": 0
+  },
+  "nmpc_executed": false,
+  "physical_contact_validated": false
+}

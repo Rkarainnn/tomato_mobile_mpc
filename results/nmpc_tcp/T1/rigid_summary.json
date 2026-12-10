@@ -1,0 +1,33 @@
+{
+    "controller": "TCP Rigid NMPC V1",
+    "status": "SOLVER_FAILED",
+    "target_id": "T1",
+    "target_m": [
+        0.47145614395565777,
+        -0.20033215282221073,
+        0.7203268987624304
+    ],
+    "tomato_center_m": [
+        0.510212347830345,
+        -0.20033215282221073,
+        0.7203268987624304
+    ],
+    "tomato_radius_m": 0.03675620387468719,
+    "tcp_length_m": 0.15,
+    "capsule_count": 9,
+    "initial_error_mm": 299.9503703488877,
+    "final_error_mm": 150.1616014009495,
+    "final_direction_error_deg": 20.420599468560518,
+    "final_target_clearance_mm": 140.94306245601175,
+    "final_velocity_rad_s": 0.350000009998832,
+    "executed_steps": 12,
+    "simulated_duration_s": 1.2000000000000002,
+    "mean_solver_time_ms": 568.8883947498956,
+    "mean_control_cycle_ms": 746.3990355834085,
+    "leaves_treated_as_rigid": true,
+    "sampled_validation_only": true,
+    "physical_contact_validated": false,
+    "occupancy_validation": false,
+    "camera_attachment_validated": false,
+    "real_robot_safety_validated": false
+}

@@ -1,0 +1,347 @@
+{
+  "individual_tests": {
+    "T1": {
+      "picked_targets": [
+        "T1"
+      ],
+      "active_cut": "T1",
+      "original_obstacles": 1915,
+      "updated_obstacles": 1906,
+      "removed_tomatoes": 1,
+      "removed_unknown_points": 189,
+      "retained_unknown_points": 33437,
+      "rod_capsules": 2,
+      "mixed_voxel_spheres": 2,
+      "fine_boxes": 3,
+      "coarse_boxes": 1157,
+      "placed_payload_capsules": 0,
+      "uncovered_points": 0,
+      "point_coverage_passed": true,
+      "categories": {
+        "rigid": 8,
+        "tomatoes": 3,
+        "soft": 731,
+        "unclassified": 1161,
+        "cut_interface": 3
+      },
+      "free_space_validated": false,
+      "physical_contact_validated": false
+    },
+    "T2": {
+      "picked_targets": [
+        "T2"
+      ],
+      "active_cut": "T2",
+      "original_obstacles": 1915,
+      "updated_obstacles": 1926,
+      "removed_tomatoes": 1,
+      "removed_unknown_points": 165,
+      "retained_unknown_points": 33461,
+      "rod_capsules": 8,
+      "mixed_voxel_spheres": 2,
+      "fine_boxes": 31,
+      "coarse_boxes": 1143,
+      "placed_payload_capsules": 0,
+      "uncovered_points": 0,
+      "point_coverage_passed": true,
+      "categories": {
+        "rigid": 8,
+        "tomatoes": 3,
+        "soft": 731,
+        "unclassified": 1181,
+        "cut_interface": 3
+      },
+      "free_space_validated": false,
+      "physical_contact_validated": false
+    },
+    "T3": {
+      "picked_targets": [
+        "T3"
+      ],
+      "active_cut": "T3",
+      "original_obstacles": 1915,
+      "updated_obstacles": 2113,
+      "removed_tomatoes": 1,
+      "removed_unknown_points": 208,
+      "retained_unknown_points": 33418,
+      "rod_capsules": 28,
+      "mixed_voxel_spheres": 2,
+      "fine_boxes": 233,
+      "coarse_boxes": 1108,
+      "placed_payload_capsules": 0,
+      "uncovered_points": 0,
+      "point_coverage_passed": true,
+      "categories": {
+        "rigid": 8,
+        "tomatoes": 3,
+        "soft": 731,
+        "unclassified": 1368,
+        "cut_interface": 3
+      },
+      "free_space_validated": false,
+      "physical_contact_validated": false
+    },
+    "T4": {
+      "picked_targets": [
+        "T4"
+      ],
+      "active_cut": "T4",
+      "original_obstacles": 1915,
+      "updated_obstacles": 2179,
+      "removed_tomatoes": 1,
+      "removed_unknown_points": 240,
+      "retained_unknown_points": 33386,
+      "rod_capsules": 29,
+      "mixed_voxel_spheres": 5,
+      "fine_boxes": 292,
+      "coarse_boxes": 1111,
+      "placed_payload_capsules": 0,
+      "uncovered_points": 0,
+      "point_coverage_passed": true,
+      "categories": {
+        "rigid": 8,
+        "tomatoes": 3,
+        "soft": 731,
+        "unclassified": 1431,
+        "cut_interface": 6
+      },
+      "free_space_validated": false,
+      "physical_contact_validated": false
+    }
+  },
+  "cumulative_tests": {
+    "T1": {
+      "active_extraction": {
+        "picked_targets": [
+          "T1"
+        ],
+        "active_cut": "T1",
+        "original_obstacles": 1915,
+        "updated_obstacles": 1906,
+        "removed_tomatoes": 1,
+        "removed_unknown_points": 189,
+        "retained_unknown_points": 33437,
+        "rod_capsules": 2,
+        "mixed_voxel_spheres": 2,
+        "fine_boxes": 3,
+        "coarse_boxes": 1157,
+        "placed_payload_capsules": 0,
+        "uncovered_points": 0,
+        "point_coverage_passed": true,
+        "categories": {
+          "rigid": 8,
+          "tomatoes": 3,
+          "soft": 731,
+          "unclassified": 1161,
+          "cut_interface": 3
+        },
+        "free_space_validated": false,
+        "physical_contact_validated": false
+      },
+      "finished_extraction": {
+        "picked_targets": [
+          "T1"
+        ],
+        "active_cut": null,
+        "original_obstacles": 1915,
+        "updated_obstacles": 1906,
+        "removed_tomatoes": 1,
+        "removed_unknown_points": 189,
+        "retained_unknown_points": 33437,
+        "rod_capsules": 2,
+        "mixed_voxel_spheres": 2,
+        "fine_boxes": 3,
+        "coarse_boxes": 1157,
+        "placed_payload_capsules": 0,
+        "uncovered_points": 0,
+        "point_coverage_passed": true,
+        "categories": {
+          "rigid": 8,
+          "tomatoes": 3,
+          "soft": 731,
+          "unclassified": 1164
+        },
+        "free_space_validated": false,
+        "physical_contact_validated": false
+      }
+    },
+    "T2": {
+      "active_extraction": {
+        "picked_targets": [
+          "T1",
+          "T2"
+        ],
+        "active_cut": "T2",
+        "original_obstacles": 1915,
+        "updated_obstacles": 1917,
+        "removed_tomatoes": 2,
+        "removed_unknown_points": 354,
+        "retained_unknown_points": 33272,
+        "rod_capsules": 10,
+        "mixed_voxel_spheres": 4,
+        "fine_boxes": 34,
+        "coarse_boxes": 1128,
+        "placed_payload_capsules": 0,
+        "uncovered_points": 0,
+        "point_coverage_passed": true,
+        "categories": {
+          "rigid": 8,
+          "tomatoes": 2,
+          "soft": 731,
+          "unclassified": 1173,
+          "cut_interface": 3
+        },
+        "free_space_validated": false,
+        "physical_contact_validated": false
+      },
+      "finished_extraction": {
+        "picked_targets": [
+          "T1",
+          "T2"
+        ],
+        "active_cut": null,
+        "original_obstacles": 1915,
+        "updated_obstacles": 1917,
+        "removed_tomatoes": 2,
+        "removed_unknown_points": 354,
+        "retained_unknown_points": 33272,
+        "rod_capsules": 10,
+        "mixed_voxel_spheres": 4,
+        "fine_boxes": 34,
+        "coarse_boxes": 1128,
+        "placed_payload_capsules": 0,
+        "uncovered_points": 0,
+        "point_coverage_passed": true,
+        "categories": {
+          "rigid": 8,
+          "tomatoes": 2,
+          "soft": 731,
+          "unclassified": 1176
+        },
+        "free_space_validated": false,
+        "physical_contact_validated": false
+      }
+    },
+    "T3": {
+      "active_extraction": {
+        "picked_targets": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "active_cut": "T3",
+        "original_obstacles": 1915,
+        "updated_obstacles": 2115,
+        "removed_tomatoes": 3,
+        "removed_unknown_points": 562,
+        "retained_unknown_points": 33064,
+        "rod_capsules": 38,
+        "mixed_voxel_spheres": 6,
+        "fine_boxes": 267,
+        "coarse_boxes": 1064,
+        "placed_payload_capsules": 0,
+        "uncovered_points": 0,
+        "point_coverage_passed": true,
+        "categories": {
+          "rigid": 8,
+          "tomatoes": 1,
+          "soft": 731,
+          "unclassified": 1372,
+          "cut_interface": 3
+        },
+        "free_space_validated": false,
+        "physical_contact_validated": false
+      },
+      "finished_extraction": {
+        "picked_targets": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "active_cut": null,
+        "original_obstacles": 1915,
+        "updated_obstacles": 2115,
+        "removed_tomatoes": 3,
+        "removed_unknown_points": 562,
+        "retained_unknown_points": 33064,
+        "rod_capsules": 38,
+        "mixed_voxel_spheres": 6,
+        "fine_boxes": 267,
+        "coarse_boxes": 1064,
+        "placed_payload_capsules": 0,
+        "uncovered_points": 0,
+        "point_coverage_passed": true,
+        "categories": {
+          "rigid": 8,
+          "tomatoes": 1,
+          "soft": 731,
+          "unclassified": 1375
+        },
+        "free_space_validated": false,
+        "physical_contact_validated": false
+      }
+    },
+    "T4": {
+      "active_extraction": {
+        "picked_targets": [
+          "T1",
+          "T2",
+          "T3",
+          "T4"
+        ],
+        "active_cut": "T4",
+        "original_obstacles": 1915,
+        "updated_obstacles": 2379,
+        "removed_tomatoes": 4,
+        "removed_unknown_points": 802,
+        "retained_unknown_points": 32824,
+        "rod_capsules": 67,
+        "mixed_voxel_spheres": 11,
+        "fine_boxes": 559,
+        "coarse_boxes": 1003,
+        "placed_payload_capsules": 0,
+        "uncovered_points": 0,
+        "point_coverage_passed": true,
+        "categories": {
+          "rigid": 8,
+          "soft": 731,
+          "unclassified": 1634,
+          "cut_interface": 6
+        },
+        "free_space_validated": false,
+        "physical_contact_validated": false
+      },
+      "finished_extraction": {
+        "picked_targets": [
+          "T1",
+          "T2",
+          "T3",
+          "T4"
+        ],
+        "active_cut": null,
+        "original_obstacles": 1915,
+        "updated_obstacles": 2379,
+        "removed_tomatoes": 4,
+        "removed_unknown_points": 802,
+        "retained_unknown_points": 32824,
+        "rod_capsules": 67,
+        "mixed_voxel_spheres": 11,
+        "fine_boxes": 559,
+        "coarse_boxes": 1003,
+        "placed_payload_capsules": 0,
+        "uncovered_points": 0,
+        "point_coverage_passed": true,
+        "categories": {
+          "rigid": 8,
+          "soft": 731,
+          "unclassified": 1640
+        },
+        "free_space_validated": false,
+        "physical_contact_validated": false
+      }
+    }
+  },
+  "all_tests_passed": true,
+  "nmpc_executed": false,
+  "physical_contact_validated": false
+}

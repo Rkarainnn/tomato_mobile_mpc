@@ -1,0 +1,16 @@
+{
+  "target": "T1",
+  "status": "DENSE_REFERENCE_FAILED",
+  "steps": 0,
+  "simulation_time_s": 0.0,
+  "final_minimum_clearance_mm": -18.399707655015305,
+  "remaining_interface_pairs": 24,
+  "mean_solver_ms": null,
+  "nmpc_executed": false,
+  "reference_dense_validated": false,
+  "path_constrained": true,
+  "optimized_motion_steps": 0,
+  "final_joint_velocity_rad_s": null,
+  "physical_contact_validated": false,
+  "history": []
+}

@@ -1,0 +1,41 @@
+{
+  "coordinate_frame": "robot_base",
+  "tested_poses": 67,
+  "feasible_poses": 57,
+  "selected": {
+    "position_m": [
+      0.3,
+      -0.45,
+      0.4
+    ],
+    "direction": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "q_rad": [
+      -0.7546882679386026,
+      0.044645952397187244,
+      1.3072056586402654,
+      0.21894504720783714,
+      1.5707963275735506,
+      0.0
+    ],
+    "position_error_mm": 1.0730280996464023e-06,
+    "direction_error_deg": 1.4787793334710982e-06,
+    "joint_distance_rad": 1.411663864471888,
+    "basket_center_xy_m": [
+      0.3,
+      -0.45
+    ],
+    "basket_top_z_m": 0.30000000000000004,
+    "basket_bottom_z_m": 0.18000000000000005,
+    "basket_size_m": [
+      0.25,
+      0.25,
+      0.12
+    ]
+  },
+  "payload_validated": false,
+  "transfer_path_validated": false
+}

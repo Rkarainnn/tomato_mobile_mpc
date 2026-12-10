@@ -1,8 +1,8 @@
 {
     "robot": "TM5-900",
     "coordinate_frame": "robot_base",
-    "source": "/home/hikaru/tomato_mobile_mpc/results/active_scan_v2/scan_20261209_170537/tomato_model_13_views",
-    "robot_model": "/home/hikaru/tomato_mobile_mpc/results/robot_collision_model_v2/robot_collision_model_v2.json",
+    "source": "/home/hirosehikaru/tomato_mobile_mpc/results/active_scan_v2/scan_20261209_170537/tomato_model_13_views",
+    "robot_model": "/home/hirosehikaru/tomato_mobile_mpc/results/robot_collision_model_v2/robot_collision_model_v2.json",
     "robot_capsules": 7,
     "segment_samples": 33,
     "tested_configurations": 6,

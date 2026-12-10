@@ -1,0 +1,25 @@
+{
+  "target": "T1",
+  "status": "START_BLOCKED",
+  "accepted_samples": 1,
+  "first_failure": [
+    "fruit:UC0013_F0001_H0000",
+    "fruit:UC0013_F0001_H0001",
+    "fruit:UC0013_F0001_H0002",
+    "fruit:UC0013_F0001_H0003",
+    "fruit:UC0013_F0001_H0004",
+    "fruit:UC0013_F0001_H0005",
+    "fruit:UC0013_F0001_H0006",
+    "fruit:UC0013_F0001_H0007",
+    "fruit:UC0013_F0001_H0009",
+    "fruit:UC0013_F0002_H0000"
+  ],
+  "cut_branch_radius_mm": 11.780347530497306,
+  "initial_cut_clearances_mm": {
+    "fruit:CUT_BRANCH": -1.462797100735422,
+    "calyx:CUT_BRANCH": -26.027921486441052,
+    "stem:CUT_BRANCH": -18.925326797823605
+  },
+  "nmpc_executed": false,
+  "physical_contact_validated": false
+}

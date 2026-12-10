@@ -1,0 +1,2896 @@
+{
+  "target_id": "T4",
+  "path_type": "joint_space_linear",
+  "sampled_validation_only": true,
+  "physical_force_validated": false,
+  "modes": {
+    "SOFT_CLEARANCE": {
+      "tested": 27,
+      "feasible_paths": 0,
+      "best": null,
+      "results": [
+        {
+          "rank": 1,
+          "candidate": {
+            "yaw_deg": 60,
+            "elevation_deg": 50,
+            "direction": [
+              0.32139380484326974,
+              0.5566703992264194,
+              0.766044443118978
+            ],
+            "target_m": [
+              0.6880135772465522,
+              0.17773960250511997,
+              0.4291529674542078
+            ],
+            "q_rad": [
+              0.25555147127886296,
+              0.42554167852184716,
+              1.8121514210281802,
+              -0.13414884089439127,
+              -2.045809588089805,
+              1.426867054910268
+            ],
+            "position_error_mm": 1.887744184607443e-06,
+            "direction_error_deg": 1.4787793334710982e-06,
+            "fruit_gap_mm": 1.999001122791326,
+            "joint_distance_rad": 3.4146181298522675,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.4146181298522675,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "candidate": {
+            "yaw_deg": 60,
+            "elevation_deg": 50,
+            "direction": [
+              0.32139380484326974,
+              0.5566703992264194,
+              0.766044443118978
+            ],
+            "target_m": [
+              0.6880135772465522,
+              0.17773960250511997,
+              0.4291529674542078
+            ],
+            "q_rad": [
+              0.2555514554208041,
+              0.42554172177491134,
+              1.8121513953610173,
+              -0.13414892424499814,
+              -2.045809626935964,
+              1.426867054910268
+            ],
+            "position_error_mm": 5.9560733354559985e-06,
+            "direction_error_deg": 5.122641877509565e-06,
+            "fruit_gap_mm": 1.9990047031753708,
+            "joint_distance_rad": 3.4146181776738214,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.4146181776738214,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "candidate": {
+            "yaw_deg": 60,
+            "elevation_deg": 50,
+            "direction": [
+              0.32139380484326974,
+              0.5566703992264194,
+              0.766044443118978
+            ],
+            "target_m": [
+              0.6880135772465522,
+              0.17773960250511997,
+              0.4291529674542078
+            ],
+            "q_rad": [
+              0.25555144964865567,
+              0.4255417320640383,
+              1.8121513639118965,
+              -0.13414890416494463,
+              -2.045809642155568,
+              1.426867054910268
+            ],
+            "position_error_mm": 1.0147769564460982e-05,
+            "direction_error_deg": 5.263014220319208e-06,
+            "fruit_gap_mm": 1.9989983885960947,
+            "joint_distance_rad": 3.4146181904981465,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.4146181904981465,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "candidate": {
+            "yaw_deg": 65,
+            "elevation_deg": 50,
+            "direction": [
+              0.27165378227418446,
+              0.5825634160695854,
+              0.766044443118978
+            ],
+            "target_m": [
+              0.6900268471813308,
+              0.17669156051320778,
+              0.4291529674542078
+            ],
+            "q_rad": [
+              0.23668722222847374,
+              0.4558594796353661,
+              1.779240586597608,
+              -0.18238443785276875,
+              -2.097426687543487,
+              1.426867054910268
+            ],
+            "position_error_mm": 6.796038949558588e-06,
+            "direction_error_deg": 4.676310850554341e-06,
+            "fruit_gap_mm": 1.9989990582399488,
+            "joint_distance_rad": 3.466999161199799,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.466999161199799,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "candidate": {
+            "yaw_deg": 65,
+            "elevation_deg": 50,
+            "direction": [
+              0.27165378227418446,
+              0.5825634160695854,
+              0.766044443118978
+            ],
+            "target_m": [
+              0.6900268471813308,
+              0.17669156051320778,
+              0.4291529674542078
+            ],
+            "q_rad": [
+              0.23668722326145364,
+              0.45585956451698123,
+              1.779240542843683,
+              -0.18238459743954566,
+              -2.097426674602045,
+              1.426867054910268
+            ],
+            "position_error_mm": 1.8391371240468838e-06,
+            "direction_error_deg": 2.4148365394514667e-06,
+            "fruit_gap_mm": 1.9990014052698248,
+            "joint_distance_rad": 3.4669991866634455,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.4669991866634455,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "candidate": {
+            "yaw_deg": 65,
+            "elevation_deg": 50,
+            "direction": [
+              0.27165378227418446,
+              0.5825634160695854,
+              0.766044443118978
+            ],
+            "target_m": [
+              0.6900268471813308,
+              0.17669156051320778,
+              0.4291529674542078
+            ],
+            "q_rad": [
+              0.23668720905525625,
+              0.4558595592435601,
+              1.779240528317574,
+              -0.182384571126516,
+              -2.097426716015564,
+              1.426867054910268
+            ],
+            "position_error_mm": 9.772578288134958e-07,
+            "direction_error_deg": 1.2074182697257333e-06,
+            "fruit_gap_mm": 1.9990001551584078,
+            "joint_distance_rad": 3.46699921598357,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.46699921598357,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "candidate": {
+            "yaw_deg": 65,
+            "elevation_deg": 45,
+            "direction": [
+              0.29883623873011983,
+              0.6408563820557885,
+              0.7071067811865475
+            ],
+            "target_m": [
+              0.6889266140187874,
+              0.1743321028819594,
+              0.43153851970501145
+            ],
+            "q_rad": [
+              0.21107856937349437,
+              0.41151818402632523,
+              1.7765350374353284,
+              -0.07454398810053349,
+              -2.170044967605504,
+              1.426867054910268
+            ],
+            "position_error_mm": 3.3443824689047613e-06,
+            "direction_error_deg": 3.078324659199975e-06,
+            "fruit_gap_mm": 1.9989972120639175,
+            "joint_distance_rad": 3.506514198085869,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.506514198085869,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "candidate": {
+            "yaw_deg": 65,
+            "elevation_deg": 45,
+            "direction": [
+              0.29883623873011983,
+              0.6408563820557885,
+              0.7071067811865475
+            ],
+            "target_m": [
+              0.6889266140187874,
+              0.1743321028819594,
+              0.43153851970501145
+            ],
+            "q_rad": [
+              0.2110785586525487,
+              0.41151830035271314,
+              1.776534991599554,
+              -0.07454424627368064,
+              -2.1700449826161794,
+              1.426867054910268
+            ],
+            "position_error_mm": 6.15460958283743e-06,
+            "direction_error_deg": 5.663293681020318e-06,
+            "fruit_gap_mm": 1.99900345426101,
+            "joint_distance_rad": 3.506514252598209,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.506514252598209,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "candidate": {
+            "yaw_deg": 65,
+            "elevation_deg": 45,
+            "direction": [
+              0.29883623873011983,
+              0.6408563820557885,
+              0.7071067811865475
+            ],
+            "target_m": [
+              0.6889266140187874,
+              0.1743321028819594,
+              0.43153851970501145
+            ],
+            "q_rad": [
+              0.21107851662414792,
+              0.4115183678415509,
+              1.7765349055761013,
+              -0.0745443279892962,
+              -2.170045096775198,
+              1.426867054910268
+            ],
+            "position_error_mm": 1.5970959383205018e-05,
+            "direction_error_deg": 1.1000103948581645e-05,
+            "fruit_gap_mm": 1.9990016372648036,
+            "joint_distance_rad": 3.5065143660130578,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.5065143660130578,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 50,
+            "direction": [
+              0.21984631039295427,
+              0.6040227735550536,
+              0.766044443118978
+            ],
+            "target_m": [
+              0.6921237988944205,
+              0.17582297467400448,
+              0.4291529674542078
+            ],
+            "q_rad": [
+              0.22056330895041557,
+              0.488437646309409,
+              1.743795758903541,
+              -0.23647041249660208,
+              -2.142769053969354,
+              1.426867054910268
+            ],
+            "position_error_mm": 5.273531740586112e-06,
+            "direction_error_deg": 1.1262047877356564e-05,
+            "fruit_gap_mm": 1.999001366652299,
+            "joint_distance_rad": 3.516712349353136,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.516712349353136,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 11,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 50,
+            "direction": [
+              0.21984631039295427,
+              0.6040227735550536,
+              0.766044443118978
+            ],
+            "target_m": [
+              0.6921237988944205,
+              0.17582297467400448,
+              0.4291529674542078
+            ],
+            "q_rad": [
+              0.2205632158422478,
+              0.4884376799724875,
+              1.7437956514131667,
+              -0.236470428311275,
+              -2.142769323555943,
+              1.426867054910268
+            ],
+            "position_error_mm": 5.801326894495433e-06,
+            "direction_error_deg": 5.193302344775284e-06,
+            "fruit_gap_mm": 1.9990046392421232,
+            "joint_distance_rad": 3.5167125759521496,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.5167125759521496,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 12,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 50,
+            "direction": [
+              0.21984631039295427,
+              0.6040227735550536,
+              0.766044443118978
+            ],
+            "target_m": [
+              0.6921237988944205,
+              0.17582297467400448,
+              0.4291529674542078
+            ],
+            "q_rad": [
+              0.22056319680255004,
+              0.4884377914691049,
+              1.7437955346576008,
+              -0.23647056913592898,
+              -2.1427693676550184,
+              1.426867054910268
+            ],
+            "position_error_mm": 2.1483847898939852e-05,
+            "direction_error_deg": 1.1891690845819462e-05,
+            "fruit_gap_mm": 1.998999624844365,
+            "joint_distance_rad": 3.516712655589213,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.516712655589213,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 13,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 45,
+            "direction": [
+              0.24184476264797533,
+              0.6644630243886747,
+              0.7071067811865475
+            ],
+            "target_m": [
+              0.6912333927335632,
+              0.17337660385290568,
+              0.43153851970501145
+            ],
+            "q_rad": [
+              0.1937727346169344,
+              0.44740425228141445,
+              1.7397138832279346,
+              -0.13950720018077045,
+              -2.2211363969181077,
+              1.426867054910268
+            ],
+            "position_error_mm": 4.482517474284762e-06,
+            "direction_error_deg": 4.353408482428142e-06,
+            "fruit_gap_mm": 1.9989971194193032,
+            "joint_distance_rad": 3.560975248905601,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.560975248905601,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 14,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 45,
+            "direction": [
+              0.24184476264797533,
+              0.6644630243886747,
+              0.7071067811865475
+            ],
+            "target_m": [
+              0.6912333927335632,
+              0.17337660385290568,
+              0.43153851970501145
+            ],
+            "q_rad": [
+              0.19377273099591763,
+              0.4474042975631778,
+              1.7397138616559154,
+              -0.13950729891764432,
+              -2.2211364008389136,
+              1.426867054910268
+            ],
+            "position_error_mm": 1.053359023377208e-06,
+            "direction_error_deg": 1.2074182697257333e-06,
+            "fruit_gap_mm": 1.9989995361595556,
+            "joint_distance_rad": 3.5609752705402555,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.5609752705402555,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 15,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 45,
+            "direction": [
+              0.24184476264797533,
+              0.6644630243886747,
+              0.7071067811865475
+            ],
+            "target_m": [
+              0.6912333927335632,
+              0.17337660385290568,
+              0.43153851970501145
+            ],
+            "q_rad": [
+              0.19377271349402908,
+              0.44740436245956305,
+              1.7397138185209935,
+              -0.13950743329344184,
+              -2.221136444203583,
+              1.426867054910268
+            ],
+            "position_error_mm": 4.658149937964871e-06,
+            "direction_error_deg": 4.26886823125797e-06,
+            "fruit_gap_mm": 1.9990037465724073,
+            "joint_distance_rad": 3.560975331885973,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.560975331885973,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 16,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 40,
+            "direction": [
+              0.262002630229385,
+              0.7198463103929541,
+              0.6427876096865393
+            ],
+            "target_m": [
+              0.6904174858108325,
+              0.17113491800632624,
+              0.43414189315605844
+            ],
+            "q_rad": [
+              0.16880807174428286,
+              0.4087435304968843,
+              1.7263978004854736,
+              -0.031324297865818564,
+              -2.2984458433289365,
+              1.426867054910268
+            ],
+            "position_error_mm": 0.0203636539805806,
+            "direction_error_deg": 0.03680227099761917,
+            "fruit_gap_mm": 1.9873066961700256,
+            "joint_distance_rad": 3.60911443856313,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.60911443856313,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 17,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 40,
+            "direction": [
+              0.262002630229385,
+              0.7198463103929541,
+              0.6427876096865393
+            ],
+            "target_m": [
+              0.6904174858108325,
+              0.17113491800632624,
+              0.43414189315605844
+            ],
+            "q_rad": [
+              0.16857076824680847,
+              0.4088222290759812,
+              1.7260692402840319,
+              -0.03127351755781147,
+              -2.2992085221619094,
+              1.426867054910268
+            ],
+            "position_error_mm": 2.685772324989502e-05,
+            "direction_error_deg": 2.1900583802360337e-05,
+            "fruit_gap_mm": 1.9989757855100807,
+            "joint_distance_rad": 3.609766496223314,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.609766496223314,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 18,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 40,
+            "direction": [
+              0.262002630229385,
+              0.7198463103929541,
+              0.6427876096865393
+            ],
+            "target_m": [
+              0.6904174858108325,
+              0.17113491800632624,
+              0.43414189315605844
+            ],
+            "q_rad": [
+              0.16857069680629627,
+              0.40882255477174034,
+              1.7260690900745963,
+              -0.031274318956934284,
+              -2.2992086964741705,
+              1.426867054910268
+            ],
+            "position_error_mm": 8.015115076690324e-06,
+            "direction_error_deg": 4.90455619685548e-06,
+            "fruit_gap_mm": 1.9989995430138228,
+            "joint_distance_rad": 3.6097667500718624,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.6097667500718624,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 19,
+          "candidate": {
+            "yaw_deg": 75,
+            "elevation_deg": 45,
+            "direction": [
+              0.18301270189221933,
+              0.6830127018922194,
+              0.7071067811865475
+            ],
+            "target_m": [
+              0.6936146706864657,
+              0.17262578979837132,
+              0.43153851970501145
+            ],
+            "q_rad": [
+              0.17960595556437262,
+              0.48569177153688375,
+              1.7002878380363082,
+              -0.21144054187110045,
+              -2.2644251682003746,
+              1.426867054910268
+            ],
+            "position_error_mm": 6.895656985154239e-05,
+            "direction_error_deg": 5.6063747119807686e-05,
+            "fruit_gap_mm": 1.9989389388393939,
+            "joint_distance_rad": 3.612031979723135,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.612031979723135,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 20,
+          "candidate": {
+            "yaw_deg": 75,
+            "elevation_deg": 45,
+            "direction": [
+              0.18301270189221933,
+              0.6830127018922194,
+              0.7071067811865475
+            ],
+            "target_m": [
+              0.6936146706864657,
+              0.17262578979837132,
+              0.43153851970501145
+            ],
+            "q_rad": [
+              0.17960576444509344,
+              0.4856923779684048,
+              1.7002873892262553,
+              -0.21144183412116352,
+              -2.2644256445941746,
+              1.426867054910268
+            ],
+            "position_error_mm": 8.467203298398182e-06,
+            "direction_error_deg": 7.143182815269534e-06,
+            "fruit_gap_mm": 1.9989961017661886,
+            "joint_distance_rad": 3.6120326454253697,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.6120326454253697,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 21,
+          "candidate": {
+            "yaw_deg": 75,
+            "elevation_deg": 45,
+            "direction": [
+              0.18301270189221933,
+              0.6830127018922194,
+              0.7071067811865475
+            ],
+            "target_m": [
+              0.6936146706864657,
+              0.17262578979837132,
+              0.43153851970501145
+            ],
+            "q_rad": [
+              0.17960576520377672,
+              0.4856924083954809,
+              1.700287377226317,
+              -0.2114419035632783,
+              -2.2644256368161075,
+              1.426867054910268
+            ],
+            "position_error_mm": 6.896569687239638e-06,
+            "direction_error_deg": 4.9783130603797145e-06,
+            "fruit_gap_mm": 1.9989981306456281,
+            "joint_distance_rad": 3.6120326532379194,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.6120326532379194,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 22,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 35,
+            "direction": [
+              0.2801664995932356,
+              0.7697511313200571,
+              0.573576436351046
+            ],
+            "target_m": [
+              0.6896822876705684,
+              0.16911497771712558,
+              0.4369432745634264
+            ],
+            "q_rad": [
+              0.1460990414403662,
+              0.3737502003084556,
+              1.7029813968876941,
+              0.09010902907512496,
+              -2.373577998329157,
+              1.426867054910268
+            ],
+            "position_error_mm": 0.07711868610543265,
+            "direction_error_deg": 0.12181589281467538,
+            "fruit_gap_mm": 1.9573128533421844,
+            "joint_distance_rad": 3.661371651664636,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.661371651664636,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 23,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 35,
+            "direction": [
+              0.2801664995932356,
+              0.7697511313200571,
+              0.573576436351046
+            ],
+            "target_m": [
+              0.6896822876705684,
+              0.16911497771712558,
+              0.4369432745634264
+            ],
+            "q_rad": [
+              0.14533853092315224,
+              0.3739913456198633,
+              1.701770825478758,
+              0.09061382895821445,
+              -2.376126876142681,
+              1.426867054910268
+            ],
+            "position_error_mm": 1.3126969768691792e-06,
+            "direction_error_deg": 2.831646840510158e-06,
+            "fruit_gap_mm": 1.9990000992043468,
+            "joint_distance_rad": 3.663586040414743,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.663586040414743,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 24,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 35,
+            "direction": [
+              0.2801664995932356,
+              0.7697511313200571,
+              0.573576436351046
+            ],
+            "target_m": [
+              0.6896822876705684,
+              0.16911497771712558,
+              0.4369432745634264
+            ],
+            "q_rad": [
+              0.14533853047348788,
+              0.3739913904015266,
+              1.701770830030261,
+              0.09061367618548248,
+              -2.3761268661948853,
+              1.426867054910268
+            ],
+            "position_error_mm": 4.218573051851684e-06,
+            "direction_error_deg": 3.7215130446689415e-06,
+            "fruit_gap_mm": 1.9990038020967007,
+            "joint_distance_rad": 3.663586042368199,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.663586042368199,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 25,
+          "candidate": {
+            "yaw_deg": 75,
+            "elevation_deg": 40,
+            "direction": [
+              0.19826689127414615,
+              0.739942111693848,
+              0.6427876096865393
+            ],
+            "target_m": [
+              0.6929972443308705,
+              0.17032152326935804,
+              0.43414189315605844
+            ],
+            "q_rad": [
+              0.15383733619307766,
+              0.4499720627142028,
+              1.6864505910310292,
+              -0.11712637717496419,
+              -2.347344213994705,
+              1.426867054910268
+            ],
+            "position_error_mm": 6.702959621600484e-05,
+            "direction_error_deg": 0.0003250153787841047,
+            "fruit_gap_mm": 1.9989478214205922,
+            "joint_distance_rad": 3.664276792783702,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.664276792783702,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 26,
+          "candidate": {
+            "yaw_deg": 75,
+            "elevation_deg": 40,
+            "direction": [
+              0.19826689127414615,
+              0.739942111693848,
+              0.6427876096865393
+            ],
+            "target_m": [
+              0.6929972443308705,
+              0.17032152326935804,
+              0.43414189315605844
+            ],
+            "q_rad": [
+              0.15383650692763703,
+              0.4499753322453148,
+              1.686448095084648,
+              -0.11713482377347892,
+              -2.3473470603244384,
+              1.426867054910268
+            ],
+            "position_error_mm": 8.898108675175269e-06,
+            "direction_error_deg": 8.099607985145754e-06,
+            "fruit_gap_mm": 1.9989918611223665,
+            "joint_distance_rad": 3.664280484923323,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.664280484923323,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 27,
+          "candidate": {
+            "yaw_deg": 75,
+            "elevation_deg": 40,
+            "direction": [
+              0.19826689127414615,
+              0.739942111693848,
+              0.6427876096865393
+            ],
+            "target_m": [
+              0.6929972443308705,
+              0.17032152326935804,
+              0.43414189315605844
+            ],
+            "q_rad": [
+              0.15383649563117976,
+              0.4499754112203958,
+              1.6864480652660219,
+              -0.11713503565001128,
+              -2.3473470796420743,
+              1.426867054910268
+            ],
+            "position_error_mm": 2.256192505515062e-06,
+            "direction_error_deg": 2.091309789151873e-06,
+            "fruit_gap_mm": 1.9989993346215749,
+            "joint_distance_rad": 3.6642805334219886,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.6642805334219886,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        }
+      ]
+    },
+    "RIGID_SOFT": {
+      "tested": 27,
+      "feasible_paths": 0,
+      "best": null,
+      "results": [
+        {
+          "rank": 1,
+          "candidate": {
+            "yaw_deg": 60,
+            "elevation_deg": 50,
+            "direction": [
+              0.32139380484326974,
+              0.5566703992264194,
+              0.766044443118978
+            ],
+            "target_m": [
+              0.6880135772465522,
+              0.17773960250511997,
+              0.4291529674542078
+            ],
+            "q_rad": [
+              0.25555147127886296,
+              0.42554167852184716,
+              1.8121514210281802,
+              -0.13414884089439127,
+              -2.045809588089805,
+              1.426867054910268
+            ],
+            "position_error_mm": 1.887744184607443e-06,
+            "direction_error_deg": 1.4787793334710982e-06,
+            "fruit_gap_mm": 1.999001122791326,
+            "joint_distance_rad": 3.4146181298522675,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.4146181298522675,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "candidate": {
+            "yaw_deg": 60,
+            "elevation_deg": 50,
+            "direction": [
+              0.32139380484326974,
+              0.5566703992264194,
+              0.766044443118978
+            ],
+            "target_m": [
+              0.6880135772465522,
+              0.17773960250511997,
+              0.4291529674542078
+            ],
+            "q_rad": [
+              0.2555514554208041,
+              0.42554172177491134,
+              1.8121513953610173,
+              -0.13414892424499814,
+              -2.045809626935964,
+              1.426867054910268
+            ],
+            "position_error_mm": 5.9560733354559985e-06,
+            "direction_error_deg": 5.122641877509565e-06,
+            "fruit_gap_mm": 1.9990047031753708,
+            "joint_distance_rad": 3.4146181776738214,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.4146181776738214,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "candidate": {
+            "yaw_deg": 60,
+            "elevation_deg": 50,
+            "direction": [
+              0.32139380484326974,
+              0.5566703992264194,
+              0.766044443118978
+            ],
+            "target_m": [
+              0.6880135772465522,
+              0.17773960250511997,
+              0.4291529674542078
+            ],
+            "q_rad": [
+              0.25555144964865567,
+              0.4255417320640383,
+              1.8121513639118965,
+              -0.13414890416494463,
+              -2.045809642155568,
+              1.426867054910268
+            ],
+            "position_error_mm": 1.0147769564460982e-05,
+            "direction_error_deg": 5.263014220319208e-06,
+            "fruit_gap_mm": 1.9989983885960947,
+            "joint_distance_rad": 3.4146181904981465,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.4146181904981465,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "candidate": {
+            "yaw_deg": 65,
+            "elevation_deg": 50,
+            "direction": [
+              0.27165378227418446,
+              0.5825634160695854,
+              0.766044443118978
+            ],
+            "target_m": [
+              0.6900268471813308,
+              0.17669156051320778,
+              0.4291529674542078
+            ],
+            "q_rad": [
+              0.23668722222847374,
+              0.4558594796353661,
+              1.779240586597608,
+              -0.18238443785276875,
+              -2.097426687543487,
+              1.426867054910268
+            ],
+            "position_error_mm": 6.796038949558588e-06,
+            "direction_error_deg": 4.676310850554341e-06,
+            "fruit_gap_mm": 1.9989990582399488,
+            "joint_distance_rad": 3.466999161199799,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.466999161199799,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "candidate": {
+            "yaw_deg": 65,
+            "elevation_deg": 50,
+            "direction": [
+              0.27165378227418446,
+              0.5825634160695854,
+              0.766044443118978
+            ],
+            "target_m": [
+              0.6900268471813308,
+              0.17669156051320778,
+              0.4291529674542078
+            ],
+            "q_rad": [
+              0.23668722326145364,
+              0.45585956451698123,
+              1.779240542843683,
+              -0.18238459743954566,
+              -2.097426674602045,
+              1.426867054910268
+            ],
+            "position_error_mm": 1.8391371240468838e-06,
+            "direction_error_deg": 2.4148365394514667e-06,
+            "fruit_gap_mm": 1.9990014052698248,
+            "joint_distance_rad": 3.4669991866634455,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.4669991866634455,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "candidate": {
+            "yaw_deg": 65,
+            "elevation_deg": 50,
+            "direction": [
+              0.27165378227418446,
+              0.5825634160695854,
+              0.766044443118978
+            ],
+            "target_m": [
+              0.6900268471813308,
+              0.17669156051320778,
+              0.4291529674542078
+            ],
+            "q_rad": [
+              0.23668720905525625,
+              0.4558595592435601,
+              1.779240528317574,
+              -0.182384571126516,
+              -2.097426716015564,
+              1.426867054910268
+            ],
+            "position_error_mm": 9.772578288134958e-07,
+            "direction_error_deg": 1.2074182697257333e-06,
+            "fruit_gap_mm": 1.9990001551584078,
+            "joint_distance_rad": 3.46699921598357,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.46699921598357,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "candidate": {
+            "yaw_deg": 65,
+            "elevation_deg": 45,
+            "direction": [
+              0.29883623873011983,
+              0.6408563820557885,
+              0.7071067811865475
+            ],
+            "target_m": [
+              0.6889266140187874,
+              0.1743321028819594,
+              0.43153851970501145
+            ],
+            "q_rad": [
+              0.21107856937349437,
+              0.41151818402632523,
+              1.7765350374353284,
+              -0.07454398810053349,
+              -2.170044967605504,
+              1.426867054910268
+            ],
+            "position_error_mm": 3.3443824689047613e-06,
+            "direction_error_deg": 3.078324659199975e-06,
+            "fruit_gap_mm": 1.9989972120639175,
+            "joint_distance_rad": 3.506514198085869,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.506514198085869,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "candidate": {
+            "yaw_deg": 65,
+            "elevation_deg": 45,
+            "direction": [
+              0.29883623873011983,
+              0.6408563820557885,
+              0.7071067811865475
+            ],
+            "target_m": [
+              0.6889266140187874,
+              0.1743321028819594,
+              0.43153851970501145
+            ],
+            "q_rad": [
+              0.2110785586525487,
+              0.41151830035271314,
+              1.776534991599554,
+              -0.07454424627368064,
+              -2.1700449826161794,
+              1.426867054910268
+            ],
+            "position_error_mm": 6.15460958283743e-06,
+            "direction_error_deg": 5.663293681020318e-06,
+            "fruit_gap_mm": 1.99900345426101,
+            "joint_distance_rad": 3.506514252598209,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.506514252598209,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "candidate": {
+            "yaw_deg": 65,
+            "elevation_deg": 45,
+            "direction": [
+              0.29883623873011983,
+              0.6408563820557885,
+              0.7071067811865475
+            ],
+            "target_m": [
+              0.6889266140187874,
+              0.1743321028819594,
+              0.43153851970501145
+            ],
+            "q_rad": [
+              0.21107851662414792,
+              0.4115183678415509,
+              1.7765349055761013,
+              -0.0745443279892962,
+              -2.170045096775198,
+              1.426867054910268
+            ],
+            "position_error_mm": 1.5970959383205018e-05,
+            "direction_error_deg": 1.1000103948581645e-05,
+            "fruit_gap_mm": 1.9990016372648036,
+            "joint_distance_rad": 3.5065143660130578,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.5065143660130578,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 50,
+            "direction": [
+              0.21984631039295427,
+              0.6040227735550536,
+              0.766044443118978
+            ],
+            "target_m": [
+              0.6921237988944205,
+              0.17582297467400448,
+              0.4291529674542078
+            ],
+            "q_rad": [
+              0.22056330895041557,
+              0.488437646309409,
+              1.743795758903541,
+              -0.23647041249660208,
+              -2.142769053969354,
+              1.426867054910268
+            ],
+            "position_error_mm": 5.273531740586112e-06,
+            "direction_error_deg": 1.1262047877356564e-05,
+            "fruit_gap_mm": 1.999001366652299,
+            "joint_distance_rad": 3.516712349353136,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.516712349353136,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 11,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 50,
+            "direction": [
+              0.21984631039295427,
+              0.6040227735550536,
+              0.766044443118978
+            ],
+            "target_m": [
+              0.6921237988944205,
+              0.17582297467400448,
+              0.4291529674542078
+            ],
+            "q_rad": [
+              0.2205632158422478,
+              0.4884376799724875,
+              1.7437956514131667,
+              -0.236470428311275,
+              -2.142769323555943,
+              1.426867054910268
+            ],
+            "position_error_mm": 5.801326894495433e-06,
+            "direction_error_deg": 5.193302344775284e-06,
+            "fruit_gap_mm": 1.9990046392421232,
+            "joint_distance_rad": 3.5167125759521496,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.5167125759521496,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 12,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 50,
+            "direction": [
+              0.21984631039295427,
+              0.6040227735550536,
+              0.766044443118978
+            ],
+            "target_m": [
+              0.6921237988944205,
+              0.17582297467400448,
+              0.4291529674542078
+            ],
+            "q_rad": [
+              0.22056319680255004,
+              0.4884377914691049,
+              1.7437955346576008,
+              -0.23647056913592898,
+              -2.1427693676550184,
+              1.426867054910268
+            ],
+            "position_error_mm": 2.1483847898939852e-05,
+            "direction_error_deg": 1.1891690845819462e-05,
+            "fruit_gap_mm": 1.998999624844365,
+            "joint_distance_rad": 3.516712655589213,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.516712655589213,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 13,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 45,
+            "direction": [
+              0.24184476264797533,
+              0.6644630243886747,
+              0.7071067811865475
+            ],
+            "target_m": [
+              0.6912333927335632,
+              0.17337660385290568,
+              0.43153851970501145
+            ],
+            "q_rad": [
+              0.1937727346169344,
+              0.44740425228141445,
+              1.7397138832279346,
+              -0.13950720018077045,
+              -2.2211363969181077,
+              1.426867054910268
+            ],
+            "position_error_mm": 4.482517474284762e-06,
+            "direction_error_deg": 4.353408482428142e-06,
+            "fruit_gap_mm": 1.9989971194193032,
+            "joint_distance_rad": 3.560975248905601,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.560975248905601,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 14,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 45,
+            "direction": [
+              0.24184476264797533,
+              0.6644630243886747,
+              0.7071067811865475
+            ],
+            "target_m": [
+              0.6912333927335632,
+              0.17337660385290568,
+              0.43153851970501145
+            ],
+            "q_rad": [
+              0.19377273099591763,
+              0.4474042975631778,
+              1.7397138616559154,
+              -0.13950729891764432,
+              -2.2211364008389136,
+              1.426867054910268
+            ],
+            "position_error_mm": 1.053359023377208e-06,
+            "direction_error_deg": 1.2074182697257333e-06,
+            "fruit_gap_mm": 1.9989995361595556,
+            "joint_distance_rad": 3.5609752705402555,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.5609752705402555,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 15,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 45,
+            "direction": [
+              0.24184476264797533,
+              0.6644630243886747,
+              0.7071067811865475
+            ],
+            "target_m": [
+              0.6912333927335632,
+              0.17337660385290568,
+              0.43153851970501145
+            ],
+            "q_rad": [
+              0.19377271349402908,
+              0.44740436245956305,
+              1.7397138185209935,
+              -0.13950743329344184,
+              -2.221136444203583,
+              1.426867054910268
+            ],
+            "position_error_mm": 4.658149937964871e-06,
+            "direction_error_deg": 4.26886823125797e-06,
+            "fruit_gap_mm": 1.9990037465724073,
+            "joint_distance_rad": 3.560975331885973,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.560975331885973,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 16,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 40,
+            "direction": [
+              0.262002630229385,
+              0.7198463103929541,
+              0.6427876096865393
+            ],
+            "target_m": [
+              0.6904174858108325,
+              0.17113491800632624,
+              0.43414189315605844
+            ],
+            "q_rad": [
+              0.16880807174428286,
+              0.4087435304968843,
+              1.7263978004854736,
+              -0.031324297865818564,
+              -2.2984458433289365,
+              1.426867054910268
+            ],
+            "position_error_mm": 0.0203636539805806,
+            "direction_error_deg": 0.03680227099761917,
+            "fruit_gap_mm": 1.9873066961700256,
+            "joint_distance_rad": 3.60911443856313,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.60911443856313,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 17,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 40,
+            "direction": [
+              0.262002630229385,
+              0.7198463103929541,
+              0.6427876096865393
+            ],
+            "target_m": [
+              0.6904174858108325,
+              0.17113491800632624,
+              0.43414189315605844
+            ],
+            "q_rad": [
+              0.16857076824680847,
+              0.4088222290759812,
+              1.7260692402840319,
+              -0.03127351755781147,
+              -2.2992085221619094,
+              1.426867054910268
+            ],
+            "position_error_mm": 2.685772324989502e-05,
+            "direction_error_deg": 2.1900583802360337e-05,
+            "fruit_gap_mm": 1.9989757855100807,
+            "joint_distance_rad": 3.609766496223314,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.609766496223314,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 18,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 40,
+            "direction": [
+              0.262002630229385,
+              0.7198463103929541,
+              0.6427876096865393
+            ],
+            "target_m": [
+              0.6904174858108325,
+              0.17113491800632624,
+              0.43414189315605844
+            ],
+            "q_rad": [
+              0.16857069680629627,
+              0.40882255477174034,
+              1.7260690900745963,
+              -0.031274318956934284,
+              -2.2992086964741705,
+              1.426867054910268
+            ],
+            "position_error_mm": 8.015115076690324e-06,
+            "direction_error_deg": 4.90455619685548e-06,
+            "fruit_gap_mm": 1.9989995430138228,
+            "joint_distance_rad": 3.6097667500718624,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.6097667500718624,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 19,
+          "candidate": {
+            "yaw_deg": 75,
+            "elevation_deg": 45,
+            "direction": [
+              0.18301270189221933,
+              0.6830127018922194,
+              0.7071067811865475
+            ],
+            "target_m": [
+              0.6936146706864657,
+              0.17262578979837132,
+              0.43153851970501145
+            ],
+            "q_rad": [
+              0.17960595556437262,
+              0.48569177153688375,
+              1.7002878380363082,
+              -0.21144054187110045,
+              -2.2644251682003746,
+              1.426867054910268
+            ],
+            "position_error_mm": 6.895656985154239e-05,
+            "direction_error_deg": 5.6063747119807686e-05,
+            "fruit_gap_mm": 1.9989389388393939,
+            "joint_distance_rad": 3.612031979723135,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.612031979723135,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 20,
+          "candidate": {
+            "yaw_deg": 75,
+            "elevation_deg": 45,
+            "direction": [
+              0.18301270189221933,
+              0.6830127018922194,
+              0.7071067811865475
+            ],
+            "target_m": [
+              0.6936146706864657,
+              0.17262578979837132,
+              0.43153851970501145
+            ],
+            "q_rad": [
+              0.17960576444509344,
+              0.4856923779684048,
+              1.7002873892262553,
+              -0.21144183412116352,
+              -2.2644256445941746,
+              1.426867054910268
+            ],
+            "position_error_mm": 8.467203298398182e-06,
+            "direction_error_deg": 7.143182815269534e-06,
+            "fruit_gap_mm": 1.9989961017661886,
+            "joint_distance_rad": 3.6120326454253697,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.6120326454253697,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 21,
+          "candidate": {
+            "yaw_deg": 75,
+            "elevation_deg": 45,
+            "direction": [
+              0.18301270189221933,
+              0.6830127018922194,
+              0.7071067811865475
+            ],
+            "target_m": [
+              0.6936146706864657,
+              0.17262578979837132,
+              0.43153851970501145
+            ],
+            "q_rad": [
+              0.17960576520377672,
+              0.4856924083954809,
+              1.700287377226317,
+              -0.2114419035632783,
+              -2.2644256368161075,
+              1.426867054910268
+            ],
+            "position_error_mm": 6.896569687239638e-06,
+            "direction_error_deg": 4.9783130603797145e-06,
+            "fruit_gap_mm": 1.9989981306456281,
+            "joint_distance_rad": 3.6120326532379194,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.6120326532379194,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 22,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 35,
+            "direction": [
+              0.2801664995932356,
+              0.7697511313200571,
+              0.573576436351046
+            ],
+            "target_m": [
+              0.6896822876705684,
+              0.16911497771712558,
+              0.4369432745634264
+            ],
+            "q_rad": [
+              0.1460990414403662,
+              0.3737502003084556,
+              1.7029813968876941,
+              0.09010902907512496,
+              -2.373577998329157,
+              1.426867054910268
+            ],
+            "position_error_mm": 0.07711868610543265,
+            "direction_error_deg": 0.12181589281467538,
+            "fruit_gap_mm": 1.9573128533421844,
+            "joint_distance_rad": 3.661371651664636,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.661371651664636,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 23,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 35,
+            "direction": [
+              0.2801664995932356,
+              0.7697511313200571,
+              0.573576436351046
+            ],
+            "target_m": [
+              0.6896822876705684,
+              0.16911497771712558,
+              0.4369432745634264
+            ],
+            "q_rad": [
+              0.14533853092315224,
+              0.3739913456198633,
+              1.701770825478758,
+              0.09061382895821445,
+              -2.376126876142681,
+              1.426867054910268
+            ],
+            "position_error_mm": 1.3126969768691792e-06,
+            "direction_error_deg": 2.831646840510158e-06,
+            "fruit_gap_mm": 1.9990000992043468,
+            "joint_distance_rad": 3.663586040414743,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.663586040414743,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 24,
+          "candidate": {
+            "yaw_deg": 70,
+            "elevation_deg": 35,
+            "direction": [
+              0.2801664995932356,
+              0.7697511313200571,
+              0.573576436351046
+            ],
+            "target_m": [
+              0.6896822876705684,
+              0.16911497771712558,
+              0.4369432745634264
+            ],
+            "q_rad": [
+              0.14533853047348788,
+              0.3739913904015266,
+              1.701770830030261,
+              0.09061367618548248,
+              -2.3761268661948853,
+              1.426867054910268
+            ],
+            "position_error_mm": 4.218573051851684e-06,
+            "direction_error_deg": 3.7215130446689415e-06,
+            "fruit_gap_mm": 1.9990038020967007,
+            "joint_distance_rad": 3.663586042368199,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.663586042368199,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 25,
+          "candidate": {
+            "yaw_deg": 75,
+            "elevation_deg": 40,
+            "direction": [
+              0.19826689127414615,
+              0.739942111693848,
+              0.6427876096865393
+            ],
+            "target_m": [
+              0.6929972443308705,
+              0.17032152326935804,
+              0.43414189315605844
+            ],
+            "q_rad": [
+              0.15383733619307766,
+              0.4499720627142028,
+              1.6864505910310292,
+              -0.11712637717496419,
+              -2.347344213994705,
+              1.426867054910268
+            ],
+            "position_error_mm": 6.702959621600484e-05,
+            "direction_error_deg": 0.0003250153787841047,
+            "fruit_gap_mm": 1.9989478214205922,
+            "joint_distance_rad": 3.664276792783702,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.664276792783702,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 26,
+          "candidate": {
+            "yaw_deg": 75,
+            "elevation_deg": 40,
+            "direction": [
+              0.19826689127414615,
+              0.739942111693848,
+              0.6427876096865393
+            ],
+            "target_m": [
+              0.6929972443308705,
+              0.17032152326935804,
+              0.43414189315605844
+            ],
+            "q_rad": [
+              0.15383650692763703,
+              0.4499753322453148,
+              1.686448095084648,
+              -0.11713482377347892,
+              -2.3473470603244384,
+              1.426867054910268
+            ],
+            "position_error_mm": 8.898108675175269e-06,
+            "direction_error_deg": 8.099607985145754e-06,
+            "fruit_gap_mm": 1.9989918611223665,
+            "joint_distance_rad": 3.664280484923323,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.664280484923323,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        },
+        {
+          "rank": 27,
+          "candidate": {
+            "yaw_deg": 75,
+            "elevation_deg": 40,
+            "direction": [
+              0.19826689127414615,
+              0.739942111693848,
+              0.6427876096865393
+            ],
+            "target_m": [
+              0.6929972443308705,
+              0.17032152326935804,
+              0.43414189315605844
+            ],
+            "q_rad": [
+              0.15383649563117976,
+              0.4499754112203958,
+              1.6864480652660219,
+              -0.11713503565001128,
+              -2.3473470796420743,
+              1.426867054910268
+            ],
+            "position_error_mm": 2.256192505515062e-06,
+            "direction_error_deg": 2.091309789151873e-06,
+            "fruit_gap_mm": 1.9989993346215749,
+            "joint_distance_rad": 3.6642805334219886,
+            "contact_pairs": 0,
+            "max_overlap_mm": 0.0,
+            "max_force_proxy_N": 0.0,
+            "force_cost": 0,
+            "score": 3.6642805334219886,
+            "contacts": [],
+            "violations": [
+              {
+                "capsule": 7,
+                "obstacle": "L0077",
+                "category": "soft"
+              },
+              {
+                "capsule": 7,
+                "obstacle": "L0087",
+                "category": "soft"
+              }
+            ]
+          },
+          "path_valid": false,
+          "reason": "Environment clearance violation",
+          "violations": [
+            {
+              "capsule": 6,
+              "obstacle": "UC0009",
+              "category": "unclassified"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

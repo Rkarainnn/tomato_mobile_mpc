@@ -1,0 +1,24 @@
+{
+  "scene_version": "V11",
+  "requested_views": 13,
+  "successful_views": 3,
+  "all_13_views_passed": false,
+  "raw_observations": 247897,
+  "fused_points": 213991,
+  "roi_points": 150119,
+  "class_counts": {
+    "unknown": 30073,
+    "tomato": 4019,
+    "flexible": 92982,
+    "rigid": 4874,
+    "ground_planter_basket": 3264,
+    "robot": 0,
+    "semi_flexible": 12656,
+    "tension": 1812,
+    "harvest_attachment": 439,
+    "background": 0
+  },
+  "instance_ids_preserved": true,
+  "semantic_source": "Simulation object registry",
+  "physical_contact_validated": false
+}

@@ -1,0 +1,12 @@
+{
+    "executed_steps": 16,
+    "initial_error_mm": 214.38585617195278,
+    "final_error_mm": 4.326151881526407,
+    "max_velocity_rad_s": 0.3500000099989464,
+    "max_acceleration_rad_s2": 2.002213378136075,
+    "velocity_consistency_error_rad_s": 1.0824674490095276e-15,
+    "joint_path_length_rad": 0.9214474314766059,
+    "ee_path_length_m": 0.2416362826885552,
+    "interpolation": "piecewise linear",
+    "dynamic_control_validated": false
+}

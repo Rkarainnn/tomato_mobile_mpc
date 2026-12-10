@@ -1,0 +1,9161 @@
+{
+  "scene_version": "V11",
+  "label_names": {
+    "0": "unknown",
+    "1": "tomato",
+    "2": "flexible",
+    "3": "rigid",
+    "4": "ground_planter_basket",
+    "5": "robot",
+    "6": "semi_flexible",
+    "7": "tension",
+    "8": "harvest_attachment",
+    "255": "background"
+  },
+  "object_counts": {
+    "rigid": 8,
+    "tension": 14,
+    "semi_flexible": 277,
+    "flexible": 588,
+    "tomato": 4,
+    "harvest_attachment": 8,
+    "ground_planter_basket": 7,
+    "unknown": 5,
+    "robot": 1
+  },
+  "objects": {
+    "7": {
+      "id": 7,
+      "label": 3,
+      "category": "rigid",
+      "subtype": "rigid_segment",
+      "a_m": [
+        0.6,
+        -0.37,
+        0.15
+      ],
+      "b_m": [
+        0.6,
+        -0.37,
+        1.16
+      ],
+      "radius_m": 0.004
+    },
+    "8": {
+      "id": 8,
+      "label": 3,
+      "category": "rigid",
+      "subtype": "rigid_segment",
+      "a_m": [
+        0.6,
+        0.37,
+        0.15
+      ],
+      "b_m": [
+        0.6,
+        0.37,
+        1.16
+      ],
+      "radius_m": 0.004
+    },
+    "9": {
+      "id": 9,
+      "label": 3,
+      "category": "rigid",
+      "subtype": "rigid_segment",
+      "a_m": [
+        0.6,
+        -0.37,
+        1.16
+      ],
+      "b_m": [
+        0.6,
+        0.37,
+        1.16
+      ],
+      "radius_m": 0.004
+    },
+    "10": {
+      "id": 10,
+      "label": 3,
+      "category": "rigid",
+      "subtype": "rigid_segment",
+      "a_m": [
+        0.6,
+        -0.37,
+        0.46
+      ],
+      "b_m": [
+        0.6,
+        0.37,
+        0.46
+      ],
+      "radius_m": 0.0015
+    },
+    "11": {
+      "id": 11,
+      "label": 3,
+      "category": "rigid",
+      "subtype": "rigid_segment",
+      "a_m": [
+        0.6,
+        -0.37,
+        0.81
+      ],
+      "b_m": [
+        0.6,
+        0.37,
+        0.81
+      ],
+      "radius_m": 0.0015
+    },
+    "12": {
+      "id": 12,
+      "label": 3,
+      "category": "rigid",
+      "subtype": "rigid_segment",
+      "a_m": [
+        0.765,
+        -0.37,
+        1.16
+      ],
+      "b_m": [
+        0.765,
+        0.37,
+        1.16
+      ],
+      "radius_m": 0.003
+    },
+    "13": {
+      "id": 13,
+      "label": 3,
+      "category": "rigid",
+      "subtype": "rigid_segment",
+      "a_m": [
+        0.6,
+        -0.37,
+        1.16
+      ],
+      "b_m": [
+        0.765,
+        -0.37,
+        1.16
+      ],
+      "radius_m": 0.003
+    },
+    "14": {
+      "id": 14,
+      "label": 3,
+      "category": "rigid",
+      "subtype": "rigid_segment",
+      "a_m": [
+        0.6,
+        0.37,
+        1.16
+      ],
+      "b_m": [
+        0.765,
+        0.37,
+        1.16
+      ],
+      "radius_m": 0.003
+    },
+    "15": {
+      "id": 15,
+      "label": 7,
+      "category": "tension",
+      "subtype": "training_tie",
+      "a_m": [
+        0.765,
+        -0.183,
+        0.16
+      ],
+      "b_m": [
+        0.765,
+        -0.183,
+        1.16
+      ],
+      "radius_m": 0.001,
+      "length_m": 0.9999999999999999
+    },
+    "16": {
+      "id": 16,
+      "label": 7,
+      "category": "tension",
+      "subtype": "training_tie",
+      "a_m": [
+        0.765,
+        0.21700000000000003,
+        0.16
+      ],
+      "b_m": [
+        0.765,
+        0.21700000000000003,
+        1.16
+      ],
+      "radius_m": 0.001,
+      "length_m": 0.9999999999999999
+    },
+    "17": {
+      "id": 17,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7635120559950459,
+        -0.19369929690476448,
+        0.16
+      ],
+      "b_m": [
+        0.7639985495342448,
+        -0.1931125263127893,
+        0.19875
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03875749573555146
+    },
+    "18": {
+      "id": 18,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7639985495342448,
+        -0.1931125263127893,
+        0.19875
+      ],
+      "b_m": [
+        0.7634016285277614,
+        -0.1930294128517701,
+        0.2375
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03875468645899979
+    },
+    "19": {
+      "id": 19,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7634016285277614,
+        -0.1930294128517701,
+        0.2375
+      ],
+      "b_m": [
+        0.7617931615471454,
+        -0.19345603432166986,
+        0.27625
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.038785714791741456
+    },
+    "20": {
+      "id": 20,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7617931615471454,
+        -0.19345603432166986,
+        0.27625
+      ],
+      "b_m": [
+        0.7593668060831309,
+        -0.1943611933698318,
+        0.315
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03883643925156145
+    },
+    "21": {
+      "id": 21,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7593668060831309,
+        -0.1943611933698318,
+        0.315
+      ],
+      "b_m": [
+        0.7564146924165713,
+        -0.1956786988454857,
+        0.35375
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03888461515533703
+    },
+    "22": {
+      "id": 22,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7564146924165713,
+        -0.1956786988454857,
+        0.35375
+      ],
+      "b_m": [
+        0.7532922514838287,
+        -0.19731220612968672,
+        0.39249999999999996
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03890990212562864
+    },
+    "23": {
+      "id": 23,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7532922514838287,
+        -0.19731220612968672,
+        0.39249999999999996
+      ],
+      "b_m": [
+        0.7503754214193429,
+        -0.19914226248409866,
+        0.43125
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03890269275879778
+    },
+    "24": {
+      "id": 24,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7503754214193429,
+        -0.19914226248409866,
+        0.43125
+      ],
+      "b_m": [
+        0.748015385056205,
+        -0.20103504221663024,
+        0.47
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03886791590439616
+    },
+    "25": {
+      "id": 25,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.748015385056205,
+        -0.20103504221663024,
+        0.47
+      ],
+      "b_m": [
+        0.746496287935253,
+        -0.2028521328914723,
+        0.50875
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03882231284433589
+    },
+    "26": {
+      "id": 26,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.746496287935253,
+        -0.2028521328914723,
+        0.50875
+      ],
+      "b_m": [
+        0.7460010275235597,
+        -0.20446065695183982,
+        0.5475
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03878653287583421
+    },
+    "27": {
+      "id": 27,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7460010275235597,
+        -0.20446065695183982,
+        0.5475
+      ],
+      "b_m": [
+        0.7465892325792807,
+        -0.2057429885961529,
+        0.58625
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03877567355486668
+    },
+    "28": {
+      "id": 28,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7465892325792807,
+        -0.2057429885961529,
+        0.58625
+      ],
+      "b_m": [
+        0.7481900839208595,
+        -0.20660535534610674,
+        0.625
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.038792639784233
+    },
+    "29": {
+      "id": 29,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7481900839208595,
+        -0.20660535534610674,
+        0.625
+      ],
+      "b_m": [
+        0.7506108409713462,
+        -0.20698469530370528,
+        0.6637500000000001
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.038827393210218435
+    },
+    "30": {
+      "id": 30,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7506108409713462,
+        -0.20698469530370528,
+        0.6637500000000001
+      ],
+      "b_m": [
+        0.7535600474921459,
+        -0.20685326864976694,
+        0.7025
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.038862290103231036
+    },
+    "31": {
+      "id": 31,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7535600474921459,
+        -0.20685326864976694,
+        0.7025
+      ],
+      "b_m": [
+        0.7566826225637509,
+        -0.2062206861609654,
+        0.7412500000000001
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.038880755338379834
+    },
+    "32": {
+      "id": 32,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7566826225637509,
+        -0.2062206861609654,
+        0.7412500000000001
+      ],
+      "b_m": [
+        0.7596026119015635,
+        -0.2051332064069696,
+        0.78
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03887507491887683
+    },
+    "33": {
+      "id": 33,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7596026119015635,
+        -0.2051332064069696,
+        0.78
+      ],
+      "b_m": [
+        0.7619684522997823,
+        -0.2036703530212255,
+        0.81875
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.038849705800919815
+    },
+    "34": {
+      "id": 34,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7619684522997823,
+        -0.2036703530212255,
+        0.81875
+      ],
+      "b_m": [
+        0.7634952994187233,
+        -0.20193909941266835,
+        0.8575
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.038818693965430695
+    },
+    "35": {
+      "id": 35,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7634952994187233,
+        -0.20193909941266835,
+        0.8575
+      ],
+      "b_m": [
+        0.763999322700873,
+        -0.20006604617028664,
+        0.89625
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03879851631077846
+    },
+    "36": {
+      "id": 36,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.763999322700873,
+        -0.20006604617028664,
+        0.89625
+      ],
+      "b_m": [
+        0.7634198383490077,
+        -0.19818816319988738,
+        0.935
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03879980343461262
+    },
+    "37": {
+      "id": 37,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7634198383490077,
+        -0.19818816319988738,
+        0.935
+      ],
+      "b_m": [
+        0.761826615582424,
+        -0.19644277358858434,
+        0.97375
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03882199432897802
+    },
+    "38": {
+      "id": 38,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.761826615582424,
+        -0.19644277358858434,
+        0.97375
+      ],
+      "b_m": [
+        0.7594114765068135,
+        -0.19495751164235842,
+        1.0125
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03885358927825644
+    },
+    "39": {
+      "id": 39,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7594114765068135,
+        -0.19495751164235842,
+        1.0125
+      ],
+      "b_m": [
+        0.7564652009633501,
+        -0.19384098943067476,
+        1.05125
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03887788139067249
+    },
+    "40": {
+      "id": 40,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7564652009633501,
+        -0.19384098943067476,
+        1.05125
+      ],
+      "b_m": [
+        0.7533425169853939,
+        -0.19317485436146895,
+        1.09
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03888132445219189
+    },
+    "41": {
+      "id": 41,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7636001436516765,
+        -0.19300537855905028,
+        0.23
+      ],
+      "b_m": [
+        0.7926641467684871,
+        -0.21748565067408254,
+        0.23892831751426533
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03903479029834203
+    },
+    "42": {
+      "id": 42,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7926641467684871,
+        -0.21748565067408254,
+        0.23892831751426533
+      ],
+      "b_m": [
+        0.8217281498852976,
+        -0.2419659227891148,
+        0.24188456294002214
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.038114818470213245
+    },
+    "43": {
+      "id": 43,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8217281498852976,
+        -0.2419659227891148,
+        0.24188456294002214
+      ],
+      "b_m": [
+        0.8507921530021082,
+        -0.26644619490414706,
+        0.23517779274330766
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.038587313543074465
+    },
+    "44": {
+      "id": 44,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8507921530021082,
+        -0.26644619490414706,
+        0.23517779274330766
+      ],
+      "b_m": [
+        0.8798561561189188,
+        -0.29092646701917935,
+        0.2188080069241219
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04137595784711234
+    },
+    "45": {
+      "id": 45,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8798561561189188,
+        -0.29092646701917935,
+        0.2188080069241219
+      ],
+      "b_m": [
+        0.9089201592357293,
+        -0.3154067391342116,
+        0.19646614901642764
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04408127283515755
+    },
+    "46": {
+      "id": 46,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "47": {
+      "id": 47,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "48": {
+      "id": 48,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "49": {
+      "id": 49,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "50": {
+      "id": 50,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "51": {
+      "id": 51,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "52": {
+      "id": 52,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "53": {
+      "id": 53,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "54": {
+      "id": 54,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "55": {
+      "id": 55,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "56": {
+      "id": 56,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "57": {
+      "id": 57,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "58": {
+      "id": 58,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "59": {
+      "id": 59,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "60": {
+      "id": 60,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7611405307008702,
+        -0.19367932784979533,
+        0.28785714285714287
+      ],
+      "b_m": [
+        0.7889447077180753,
+        -0.16777705496890863,
+        0.29538134897949725
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03873775519789026
+    },
+    "61": {
+      "id": 61,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7889447077180753,
+        -0.16777705496890863,
+        0.29538134897949725
+      ],
+      "b_m": [
+        0.8167488847352806,
+        -0.14187478208802193,
+        0.2969334830133431
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03803168573780325
+    },
+    "62": {
+      "id": 62,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8167488847352806,
+        -0.14187478208802193,
+        0.2969334830133431
+      ],
+      "b_m": [
+        0.8445530617524858,
+        -0.11597250920713523,
+        0.2888226014247177
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03885596994214275
+    },
+    "63": {
+      "id": 63,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8445530617524858,
+        -0.11597250920713523,
+        0.2888226014247177
+      ],
+      "b_m": [
+        0.872357238769691,
+        -0.09007023632624854,
+        0.271048704213621
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04195129821674927
+    },
+    "64": {
+      "id": 64,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.872357238769691,
+        -0.09007023632624854,
+        0.271048704213621
+      ],
+      "b_m": [
+        0.9001614157868961,
+        -0.06416796344536185,
+        0.24730273491401578
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04480927424069476
+    },
+    "65": {
+      "id": 65,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "66": {
+      "id": 66,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "67": {
+      "id": 67,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "68": {
+      "id": 68,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "69": {
+      "id": 69,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "70": {
+      "id": 70,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "71": {
+      "id": 71,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "72": {
+      "id": 72,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "73": {
+      "id": 73,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "74": {
+      "id": 74,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "75": {
+      "id": 75,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "76": {
+      "id": 76,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "77": {
+      "id": 77,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "78": {
+      "id": 78,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "79": {
+      "id": 79,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7570532355357676,
+        -0.1953759315910456,
+        0.34571428571428575
+      ],
+      "b_m": [
+        0.7759609353556532,
+        -0.22833801416361826,
+        0.3654189195190035
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04280505336263496
+    },
+    "80": {
+      "id": 80,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7759609353556532,
+        -0.22833801416361826,
+        0.3654189195190035
+      ],
+      "b_m": [
+        0.7948686351755389,
+        -0.2613000967361909,
+        0.3791514812352128
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.040405237918981464
+    },
+    "81": {
+      "id": 81,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7948686351755389,
+        -0.2613000967361909,
+        0.3791514812352128
+      ],
+      "b_m": [
+        0.8137763349954246,
+        -0.2942621793087635,
+        0.3832210273289508
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03821728935192891
+    },
+    "82": {
+      "id": 82,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8137763349954246,
+        -0.2942621793087635,
+        0.3832210273289508
+      ],
+      "b_m": [
+        0.8326840348153102,
+        -0.3272242618813362,
+        0.37762755780021745
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03840946369540805
+    },
+    "83": {
+      "id": 83,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8326840348153102,
+        -0.3272242618813362,
+        0.37762755780021745
+      ],
+      "b_m": [
+        0.8515917346351958,
+        -0.36018634445390885,
+        0.3660620161829757
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.039721049242185835
+    },
+    "84": {
+      "id": 84,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "85": {
+      "id": 85,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "86": {
+      "id": 86,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "87": {
+      "id": 87,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "88": {
+      "id": 88,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "89": {
+      "id": 89,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "90": {
+      "id": 90,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "91": {
+      "id": 91,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "92": {
+      "id": 92,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "93": {
+      "id": 93,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "94": {
+      "id": 94,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "95": {
+      "id": 95,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "96": {
+      "id": 96,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "97": {
+      "id": 97,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "98": {
+      "id": 98,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7524216853011715,
+        -0.19782068743154765,
+        0.4035714285714286
+      ],
+      "b_m": [
+        0.7763050955999744,
+        -0.15618437260303483,
+        0.44352725646027247
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.062453728329723575
+    },
+    "99": {
+      "id": 99,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7763050955999744,
+        -0.15618437260303483,
+        0.44352725646027247
+      ],
+      "b_m": [
+        0.8001885058987772,
+        -0.11454805777452202,
+        0.4759394143425793
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05791845973942661
+    },
+    "100": {
+      "id": 100,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8001885058987772,
+        -0.11454805777452202,
+        0.4759394143425793
+      ],
+      "b_m": [
+        0.8240719161975801,
+        -0.0729117429460092,
+        0.4961456577543961
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05207967235704918
+    },
+    "101": {
+      "id": 101,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8240719161975801,
+        -0.0729117429460092,
+        0.4961456577543961
+      ],
+      "b_m": [
+        0.847955326496383,
+        -0.031275428117496396,
+        0.5041459866957227
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04866215432108847
+    },
+    "102": {
+      "id": 102,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.847955326496383,
+        -0.031275428117496396,
+        0.5041459866957227
+      ],
+      "b_m": [
+        0.871838736795186,
+        0.010360886711016398,
+        0.5046026456305125
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.048002172215252124
+    },
+    "103": {
+      "id": 103,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "104": {
+      "id": 104,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "105": {
+      "id": 105,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "106": {
+      "id": 106,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "107": {
+      "id": 107,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "108": {
+      "id": 108,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "109": {
+      "id": 109,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "110": {
+      "id": 110,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "111": {
+      "id": 111,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "112": {
+      "id": 112,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "113": {
+      "id": 113,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "114": {
+      "id": 114,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "115": {
+      "id": 115,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "116": {
+      "id": 116,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "117": {
+      "id": 117,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7484735738738345,
+        -0.20061804559727828,
+        0.46142857142857147
+      ],
+      "b_m": [
+        0.7935634640905087,
+        -0.21707714035513995,
+        0.5054156994379093
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.06510658515472821
+    },
+    "118": {
+      "id": 118,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7935634640905087,
+        -0.21707714035513995,
+        0.5054156994379093
+      ],
+      "b_m": [
+        0.8386533543071829,
+        -0.23353623511300162,
+        0.5418591574407101
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.06026711898873138
+    },
+    "119": {
+      "id": 119,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8386533543071829,
+        -0.23353623511300162,
+        0.5418591574407101
+      ],
+      "b_m": [
+        0.8837432445238571,
+        -0.2499953298708633,
+        0.5660967009730208
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05377228390612264
+    },
+    "120": {
+      "id": 120,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8837432445238571,
+        -0.2499953298708633,
+        0.5660967009730208
+      ],
+      "b_m": [
+        0.9288331347405312,
+        -0.26645442462872493,
+        0.5781283300348414
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04948494819519606
+    },
+    "121": {
+      "id": 121,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.9288331347405312,
+        -0.26645442462872493,
+        0.5781283300348414
+      ],
+      "b_m": [
+        0.9739230249572054,
+        -0.2829135193865866,
+        0.5826162890901251
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04820935362024577
+    },
+    "122": {
+      "id": 122,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "123": {
+      "id": 123,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "124": {
+      "id": 124,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "125": {
+      "id": 125,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "126": {
+      "id": 126,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "127": {
+      "id": 127,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "128": {
+      "id": 128,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "129": {
+      "id": 129,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "130": {
+      "id": 130,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "131": {
+      "id": 131,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "132": {
+      "id": 132,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "133": {
+      "id": 133,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "134": {
+      "id": 134,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "135": {
+      "id": 135,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "136": {
+      "id": 136,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7462554346990543,
+        -0.20331540694848477,
+        0.5192857142857144
+      ],
+      "b_m": [
+        0.7829678596887097,
+        -0.23423785593589394,
+        0.5562278629621679
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.060569978940339705
+    },
+    "137": {
+      "id": 137,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7829678596887097,
+        -0.23423785593589394,
+        0.5562278629621679
+      ],
+      "b_m": [
+        0.8196802846783652,
+        -0.2651603049233031,
+        0.5856263416320844
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.056287392443650615
+    },
+    "138": {
+      "id": 138,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8196802846783652,
+        -0.2651603049233031,
+        0.5856263416320844
+      ],
+      "b_m": [
+        0.8563927096680206,
+        -0.29608275391071226,
+        0.6028189058315108
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05098611834363737
+    },
+    "139": {
+      "id": 139,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8563927096680206,
+        -0.29608275391071226,
+        0.6028189058315108
+      ],
+      "b_m": [
+        0.8931051346576762,
+        -0.32700520289812146,
+        0.6078055555604471
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04825833270554537
+    },
+    "140": {
+      "id": 140,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8931051346576762,
+        -0.32700520289812146,
+        0.6078055555604471
+      ],
+      "b_m": [
+        0.9298175596473315,
+        -0.3579276518855306,
+        0.6052485352828465
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04806805958950341
+    },
+    "141": {
+      "id": 141,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "142": {
+      "id": 142,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "143": {
+      "id": 143,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "144": {
+      "id": 144,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "145": {
+      "id": 145,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "146": {
+      "id": 146,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "147": {
+      "id": 147,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "148": {
+      "id": 148,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "149": {
+      "id": 149,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "150": {
+      "id": 150,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "151": {
+      "id": 151,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "152": {
+      "id": 152,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "153": {
+      "id": 153,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "154": {
+      "id": 154,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "155": {
+      "id": 155,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7463552341692326,
+        -0.2054763513505866,
+        0.5771428571428572
+      ],
+      "b_m": [
+        0.781476299875176,
+        -0.17275769086946655,
+        0.6010329280365095
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.053616559823469995
+    },
+    "156": {
+      "id": 156,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.781476299875176,
+        -0.17275769086946655,
+        0.6010329280365095
+      ],
+      "b_m": [
+        0.8165973655811194,
+        -0.14003903038834653,
+        0.6173793289236248
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.050707049036226526
+    },
+    "157": {
+      "id": 157,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8165973655811194,
+        -0.14003903038834653,
+        0.6173793289236248
+      ],
+      "b_m": [
+        0.8517184312870627,
+        -0.10732036990722646,
+        0.62151981534025
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.048178248492097064
+    },
+    "158": {
+      "id": 158,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8517184312870627,
+        -0.10732036990722646,
+        0.62151981534025
+      ],
+      "b_m": [
+        0.8868394969930061,
+        -0.07460170942610644,
+        0.6134543872863852
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04867289933517489
+    },
+    "159": {
+      "id": 159,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8868394969930061,
+        -0.07460170942610644,
+        0.6134543872863852
+      ],
+      "b_m": [
+        0.9219605626989495,
+        -0.0418830489449864,
+        0.5978452892259833
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.050474190852942295
+    },
+    "160": {
+      "id": 160,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "161": {
+      "id": 161,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "162": {
+      "id": 162,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "163": {
+      "id": 163,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "164": {
+      "id": 164,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "165": {
+      "id": 165,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "166": {
+      "id": 166,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "167": {
+      "id": 167,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "168": {
+      "id": 168,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "169": {
+      "id": 169,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "170": {
+      "id": 170,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "171": {
+      "id": 171,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "172": {
+      "id": 172,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "173": {
+      "id": 173,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "174": {
+      "id": 174,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7487465182479809,
+        -0.20675124835960754,
+        0.635
+      ],
+      "b_m": [
+        0.7726299285467838,
+        -0.24838756318812036,
+        0.6590630764226247
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.053693869733155576
+    },
+    "175": {
+      "id": 175,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7726299285467838,
+        -0.24838756318812036,
+        0.6590630764226247
+      ],
+      "b_m": [
+        0.7965133388455867,
+        -0.29002387801663315,
+        0.6755824828387125
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.050763084897786505
+    },
+    "176": {
+      "id": 176,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7965133388455867,
+        -0.29002387801663315,
+        0.6755824828387125
+      ],
+      "b_m": [
+        0.8203967491443895,
+        -0.331660192845146,
+        0.6798959747843102
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04819342499516644
+    },
+    "177": {
+      "id": 177,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8203967491443895,
+        -0.331660192845146,
+        0.6798959747843102
+      ],
+      "b_m": [
+        0.8442801594431925,
+        -0.3732965076736588,
+        0.6720035522594178
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04864453035348817
+    },
+    "178": {
+      "id": 178,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8442801594431925,
+        -0.3732965076736588,
+        0.6720035522594178
+      ],
+      "b_m": [
+        0.8681635697419954,
+        -0.41493282250217156,
+        0.6565674597279884
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05042095747443565
+    },
+    "179": {
+      "id": 179,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "180": {
+      "id": 180,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "181": {
+      "id": 181,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "182": {
+      "id": 182,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "183": {
+      "id": 183,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "184": {
+      "id": 184,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "185": {
+      "id": 185,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "186": {
+      "id": 186,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "187": {
+      "id": 187,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "188": {
+      "id": 188,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "189": {
+      "id": 189,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "190": {
+      "id": 190,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "191": {
+      "id": 191,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "192": {
+      "id": 192,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "193": {
+      "id": 193,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7527954246921292,
+        -0.206933825751767,
+        0.692857142857143
+      ],
+      "b_m": [
+        0.7766788349909322,
+        -0.16529751092325418,
+        0.7377612960206821
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.06572962019770526
+    },
+    "194": {
+      "id": 194,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7766788349909322,
+        -0.16529751092325418,
+        0.7377612960206821
+      ],
+      "b_m": [
+        0.800562245289735,
+        -0.12366119609474137,
+        0.7751217791776842
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.06082602816002896
+    },
+    "195": {
+      "id": 195,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.800562245289735,
+        -0.12366119609474137,
+        0.7751217791776842
+      ],
+      "b_m": [
+        0.8244456555885379,
+        -0.08202488126622855,
+        0.8002763478641963
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05419181050495045
+    },
+    "196": {
+      "id": 196,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8244456555885379,
+        -0.08202488126622855,
+        0.8002763478641963
+      ],
+      "b_m": [
+        0.8483290658873408,
+        -0.04038856643771574,
+        0.8132250020802183
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.049715869156699906
+    },
+    "197": {
+      "id": 197,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8483290658873408,
+        -0.04038856643771574,
+        0.8132250020802183
+      ],
+      "b_m": [
+        0.8722124761861437,
+        0.0012477483907970544,
+        0.8186299862897033
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04830335241269266
+    },
+    "198": {
+      "id": 198,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "199": {
+      "id": 199,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "200": {
+      "id": 200,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "201": {
+      "id": 201,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "202": {
+      "id": 202,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "203": {
+      "id": 203,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "204": {
+      "id": 204,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "205": {
+      "id": 205,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "206": {
+      "id": 206,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "207": {
+      "id": 207,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "208": {
+      "id": 208,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "209": {
+      "id": 209,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "210": {
+      "id": 210,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "211": {
+      "id": 211,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "212": {
+      "id": 212,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.757428702128542,
+        -0.20599454338035011,
+        0.7507142857142858
+      ],
+      "b_m": [
+        0.8025185923452162,
+        -0.22245363813821178,
+        0.7864815026397315
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.059860619831337294
+    },
+    "213": {
+      "id": 213,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8025185923452162,
+        -0.22245363813821178,
+        0.7864815026397315
+      ],
+      "b_m": [
+        0.8476084825618904,
+        -0.23891273289607345,
+        0.8147050495586401
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05568274957905578
+    },
+    "214": {
+      "id": 214,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8476084825618904,
+        -0.23891273289607345,
+        0.8147050495586401
+      ],
+      "b_m": [
+        0.8926983727785646,
+        -0.2553718276539351,
+        0.8307226820070587
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05060202119730627
+    },
+    "215": {
+      "id": 215,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8926983727785646,
+        -0.2553718276539351,
+        0.8307226820070587
+      ],
+      "b_m": [
+        0.9377882629952388,
+        -0.2718309224117968,
+        0.8345343999849872
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04815110792020538
+    },
+    "216": {
+      "id": 216,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.9377882629952388,
+        -0.2718309224117968,
+        0.8345343999849872
+      ],
+      "b_m": [
+        0.9828781532119129,
+        -0.2882900171696584,
+        0.8308024479563787
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.048144859185003594
+    },
+    "217": {
+      "id": 217,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "218": {
+      "id": 218,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "219": {
+      "id": 219,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "220": {
+      "id": 220,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "221": {
+      "id": 221,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "222": {
+      "id": 222,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "223": {
+      "id": 223,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "224": {
+      "id": 224,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "225": {
+      "id": 225,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "226": {
+      "id": 226,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "227": {
+      "id": 227,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "228": {
+      "id": 228,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "229": {
+      "id": 229,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "230": {
+      "id": 230,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "231": {
+      "id": 231,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7614181988477781,
+        -0.20408537262982107,
+        0.8085714285714286
+      ],
+      "b_m": [
+        0.7981306238374335,
+        -0.23500782161723024,
+        0.8441134905445813
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05972636075723538
+    },
+    "232": {
+      "id": 232,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7981306238374335,
+        -0.23500782161723024,
+        0.8441134905445813
+      ],
+      "b_m": [
+        0.8348430488270889,
+        -0.2659302706046394,
+        0.8721118825111969
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05556896573372806
+    },
+    "233": {
+      "id": 233,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8348430488270889,
+        -0.2659302706046394,
+        0.8721118825111969
+      ],
+      "b_m": [
+        0.8715554738167444,
+        -0.2968527195920486,
+        0.8879043600073224
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05053120170217242
+    },
+    "234": {
+      "id": 234,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8715554738167444,
+        -0.2968527195920486,
+        0.8879043600073224
+      ],
+      "b_m": [
+        0.9082678988063999,
+        -0.32777516857945777,
+        0.891490923032958
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04813380760273243
+    },
+    "235": {
+      "id": 235,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.9082678988063999,
+        -0.32777516857945777,
+        0.891490923032958
+      ],
+      "b_m": [
+        0.9449803237960552,
+        -0.3586976175668669,
+        0.8875338160520565
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.048162835212000224
+    },
+    "236": {
+      "id": 236,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "237": {
+      "id": 237,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "238": {
+      "id": 238,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "239": {
+      "id": 239,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "240": {
+      "id": 240,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "241": {
+      "id": 241,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "242": {
+      "id": 242,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "243": {
+      "id": 243,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "244": {
+      "id": 244,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "245": {
+      "id": 245,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "246": {
+      "id": 246,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "247": {
+      "id": 247,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "248": {
+      "id": 248,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "249": {
+      "id": 249,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "250": {
+      "id": 250,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.763706411326083,
+        -0.20151520817441784,
+        0.8664285714285714
+      ],
+      "b_m": [
+        0.7988274770320264,
+        -0.1687965476932978,
+        0.8852191139929461
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05154691542530528
+    },
+    "251": {
+      "id": 251,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7988274770320264,
+        -0.1687965476932978,
+        0.8852191139929461
+      ],
+      "b_m": [
+        0.8339485427379698,
+        -0.13607788721217778,
+        0.8964659865507837
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.049300021727502724
+    },
+    "252": {
+      "id": 252,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8339485427379698,
+        -0.13607788721217778,
+        0.8964659865507837
+      ],
+      "b_m": [
+        0.8690696084439131,
+        -0.10335922673105771,
+        0.8955069446381312
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04800957989183221
+    },
+    "253": {
+      "id": 253,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8690696084439131,
+        -0.10335922673105771,
+        0.8955069446381312
+      ],
+      "b_m": [
+        0.9041906741498565,
+        -0.0706405662499377,
+        0.8823419882549887
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04977264385754533
+    },
+    "254": {
+      "id": 254,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.9041906741498565,
+        -0.0706405662499377,
+        0.8823419882549887
+      ],
+      "b_m": [
+        0.9393117398558,
+        -0.037921905768817654,
+        0.8616333618653091
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05227664112151174
+    },
+    "255": {
+      "id": 255,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "256": {
+      "id": 256,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "257": {
+      "id": 257,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "258": {
+      "id": 258,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "259": {
+      "id": 259,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "260": {
+      "id": 260,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "261": {
+      "id": 261,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "262": {
+      "id": 262,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "263": {
+      "id": 263,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "264": {
+      "id": 264,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "265": {
+      "id": 265,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "266": {
+      "id": 266,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "267": {
+      "id": 267,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "268": {
+      "id": 268,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "269": {
+      "id": 269,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7636867987065011,
+        -0.19869989030080415,
+        0.9242857142857144
+      ],
+      "b_m": [
+        0.7825944985263867,
+        -0.2316619728733768,
+        0.9373187281015736
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.040172869565471385
+    },
+    "270": {
+      "id": 270,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7825944985263867,
+        -0.2316619728733768,
+        0.9373187281015736
+      ],
+      "b_m": [
+        0.8015021983462723,
+        -0.26462405544594947,
+        0.9443796698289242
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03865044499196667
+    },
+    "271": {
+      "id": 271,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8015021983462723,
+        -0.26462405544594947,
+        0.9443796698289242
+      ],
+      "b_m": [
+        0.8204098981661581,
+        -0.2975861380185221,
+        0.9417775959338035
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03808898513423099
+    },
+    "272": {
+      "id": 272,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8204098981661581,
+        -0.2975861380185221,
+        0.9417775959338035
+      ],
+      "b_m": [
+        0.8393175979860437,
+        -0.33054822059109473,
+        0.9295125064162116
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.039930344612519215
+    },
+    "273": {
+      "id": 273,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8393175979860437,
+        -0.33054822059109473,
+        0.9295125064162116
+      ],
+      "b_m": [
+        0.8582252978059293,
+        -0.3635103031636674,
+        0.9112753448101112
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04214966267299212
+    },
+    "274": {
+      "id": 274,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "275": {
+      "id": 275,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "276": {
+      "id": 276,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "277": {
+      "id": 277,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "278": {
+      "id": 278,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "279": {
+      "id": 279,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "280": {
+      "id": 280,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "281": {
+      "id": 281,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "282": {
+      "id": 282,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "283": {
+      "id": 283,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "284": {
+      "id": 284,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "285": {
+      "id": 285,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "286": {
+      "id": 286,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "287": {
+      "id": 287,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "288": {
+      "id": 288,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7613645597436066,
+        -0.19609492394336342,
+        0.9821428571428572
+      ],
+      "b_m": [
+        0.7802722595634922,
+        -0.16313284137079076,
+        0.9918928379090988
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.039230882286052156
+    },
+    "289": {
+      "id": 289,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7802722595634922,
+        -0.16313284137079076,
+        0.9918928379090988
+      ],
+      "b_m": [
+        0.7991799593833778,
+        -0.13017075879821813,
+        0.9956707465868317
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03818733551817001
+    },
+    "290": {
+      "id": 290,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7991799593833778,
+        -0.13017075879821813,
+        0.9956707465868317
+      ],
+      "b_m": [
+        0.8180876592032635,
+        -0.09720867622564548,
+        0.9897856396420934
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.038453016575439314
+    },
+    "291": {
+      "id": 291,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8180876592032635,
+        -0.09720867622564548,
+        0.9897856396420934
+      ],
+      "b_m": [
+        0.8369953590231491,
+        -0.06424659365307284,
+        0.9742375170748838
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.0410578143033086
+    },
+    "292": {
+      "id": 292,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8369953590231491,
+        -0.06424659365307284,
+        0.9742375170748838
+      ],
+      "b_m": [
+        0.8559030588430347,
+        -0.031284511080500205,
+        0.9527173224191658
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.043670571075038515
+    },
+    "293": {
+      "id": 293,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "294": {
+      "id": 294,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "295": {
+      "id": 295,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "296": {
+      "id": 296,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "297": {
+      "id": 297,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "298": {
+      "id": 298,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "299": {
+      "id": 299,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "300": {
+      "id": 300,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "301": {
+      "id": 301,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "302": {
+      "id": 302,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "303": {
+      "id": 303,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "304": {
+      "id": 304,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "305": {
+      "id": 305,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "306": {
+      "id": 306,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "307": {
+      "id": 307,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.757355254759688,
+        -0.19412178016965714,
+        1.04
+      ],
+      "b_m": [
+        0.7930514178478885,
+        -0.20715189685296428,
+        1.0584959266418017
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04226226806903425
+    },
+    "308": {
+      "id": 308,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7930514178478885,
+        -0.20715189685296428,
+        1.0584959266418017
+      ],
+      "b_m": [
+        0.8287475809360888,
+        -0.22018201353627145,
+        1.0710197811950948
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04001058526030375
+    },
+    "309": {
+      "id": 309,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8287475809360888,
+        -0.22018201353627145,
+        1.0710197811950948
+      ],
+      "b_m": [
+        0.8644437440242893,
+        -0.2332121302195786,
+        1.0738806201259166
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03810753730416214
+    },
+    "310": {
+      "id": 310,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8644437440242893,
+        -0.2332121302195786,
+        1.0738806201259166
+      ],
+      "b_m": [
+        0.9001399071124896,
+        -0.24624224690288576,
+        1.067078443434267
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.038604010254692664
+    },
+    "311": {
+      "id": 311,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.9001399071124896,
+        -0.24624224690288576,
+        1.067078443434267
+      ],
+      "b_m": [
+        0.93583607020069,
+        -0.2592723635861929,
+        1.054304194654109
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.040089667395694036
+    },
+    "312": {
+      "id": 312,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "313": {
+      "id": 313,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "314": {
+      "id": 314,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "315": {
+      "id": 315,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "316": {
+      "id": 316,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "317": {
+      "id": 317,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "318": {
+      "id": 318,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "319": {
+      "id": 319,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "320": {
+      "id": 320,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "321": {
+      "id": 321,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "322": {
+      "id": 322,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "323": {
+      "id": 323,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "324": {
+      "id": 324,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "325": {
+      "id": 325,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "326": {
+      "id": 326,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "branch",
+      "a_m": [
+        0.7590083718008769,
+        -0.19450978852440906,
+        0.32
+      ],
+      "b_m": [
+        0.8040083718008769,
+        -0.2595097885244091,
+        0.365
+      ],
+      "radius_m": 0.0025,
+      "length_m": 0.0909670269933013
+    },
+    "327": {
+      "id": 327,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8040083718008769,
+        -0.2595097885244091,
+        0.365
+      ],
+      "b_m": [
+        0.8261123292005045,
+        -0.2904195777064053,
+        0.3885533810597793
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04470751345520317
+    },
+    "328": {
+      "id": 328,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8261123292005045,
+        -0.2904195777064053,
+        0.3885533810597793
+      ],
+      "b_m": [
+        0.848216286600132,
+        -0.3213293668884015,
+        0.4061346900310501
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.041870065979686344
+    },
+    "329": {
+      "id": 329,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.848216286600132,
+        -0.3213293668884015,
+        0.4061346900310501
+      ],
+      "b_m": [
+        0.8703202439997597,
+        -0.3522391560703977,
+        0.4140529833798497
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03881622559649051
+    },
+    "330": {
+      "id": 330,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8703202439997597,
+        -0.3522391560703977,
+        0.4140529833798497
+      ],
+      "b_m": [
+        0.8924242013993873,
+        -0.3831489452523939,
+        0.4123082611061779
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03804003227932709
+    },
+    "331": {
+      "id": 331,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8924242013993873,
+        -0.3831489452523939,
+        0.4123082611061779
+      ],
+      "b_m": [
+        0.9145281587990148,
+        -0.4140587344343901,
+        0.40459146674399765
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03877562269297783
+    },
+    "332": {
+      "id": 332,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "333": {
+      "id": 333,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "334": {
+      "id": 334,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "335": {
+      "id": 335,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "336": {
+      "id": 336,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "337": {
+      "id": 337,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "338": {
+      "id": 338,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "339": {
+      "id": 339,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "340": {
+      "id": 340,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "341": {
+      "id": 341,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "342": {
+      "id": 342,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "343": {
+      "id": 343,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "344": {
+      "id": 344,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "345": {
+      "id": 345,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "346": {
+      "id": 346,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "branch",
+      "a_m": [
+        0.7467545065692549,
+        -0.20245548259382734,
+        0.5
+      ],
+      "b_m": [
+        0.791754506569255,
+        -0.14745548259382735,
+        0.545
+      ],
+      "radius_m": 0.0025,
+      "length_m": 0.08411301920630365
+    },
+    "347": {
+      "id": 347,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.791754506569255,
+        -0.14745548259382735,
+        0.545
+      ],
+      "b_m": [
+        0.8138584639688825,
+        -0.11654569341183114,
+        0.5514508877418213
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.038543662937733085
+    },
+    "348": {
+      "id": 348,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8138584639688825,
+        -0.11654569341183114,
+        0.5514508877418213
+      ],
+      "b_m": [
+        0.8359624213685101,
+        -0.08563590422983494,
+        0.5519297033951339
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.0380030165175063
+    },
+    "349": {
+      "id": 349,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8359624213685101,
+        -0.08563590422983494,
+        0.5519297033951339
+      ],
+      "b_m": [
+        0.8580663787681377,
+        -0.05472611504783874,
+        0.5427455034259754
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03909411118152574
+    },
+    "350": {
+      "id": 350,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8580663787681377,
+        -0.05472611504783874,
+        0.5427455034259754
+      ],
+      "b_m": [
+        0.8801703361677653,
+        -0.023816325865842536,
+        0.5238982878343454
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04241718443693992
+    },
+    "351": {
+      "id": 351,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8801703361677653,
+        -0.023816325865842536,
+        0.5238982878343454
+      ],
+      "b_m": [
+        0.9022742935673929,
+        0.007093463316153653,
+        0.4990790001542071
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04538719027379274
+    },
+    "352": {
+      "id": 352,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "353": {
+      "id": 353,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "354": {
+      "id": 354,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "355": {
+      "id": 355,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "356": {
+      "id": 356,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "357": {
+      "id": 357,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "358": {
+      "id": 358,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "359": {
+      "id": 359,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "360": {
+      "id": 360,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "361": {
+      "id": 361,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "362": {
+      "id": 362,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "363": {
+      "id": 363,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "364": {
+      "id": 364,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "365": {
+      "id": 365,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "366": {
+      "id": 366,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "branch",
+      "a_m": [
+        0.7510595162906317,
+        -0.20699824564073596,
+        0.67
+      ],
+      "b_m": [
+        0.7960595162906318,
+        -0.27199824564073594,
+        0.7150000000000001
+      ],
+      "radius_m": 0.0025,
+      "length_m": 0.09096702699330128
+    },
+    "367": {
+      "id": 367,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7960595162906318,
+        -0.27199824564073594,
+        0.7150000000000001
+      ],
+      "b_m": [
+        0.8181634736902593,
+        -0.30290803482273215,
+        0.7460000137282383
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04904080801894438
+    },
+    "368": {
+      "id": 368,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8181634736902593,
+        -0.30290803482273215,
+        0.7460000137282383
+      ],
+      "b_m": [
+        0.8402674310898869,
+        -0.33381782400472837,
+        0.7710279553679681
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.045501624836061835
+    },
+    "369": {
+      "id": 369,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8402674310898869,
+        -0.33381782400472837,
+        0.7710279553679681
+      ],
+      "b_m": [
+        0.8623713884895146,
+        -0.36472761318672453,
+        0.7863928813852264
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.040988790559320296
+    },
+    "370": {
+      "id": 370,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8623713884895146,
+        -0.36472761318672453,
+        0.7863928813852264
+      ],
+      "b_m": [
+        0.8844753458891421,
+        -0.39563740236872075,
+        0.7920947917800136
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.038425405425970234
+    },
+    "371": {
+      "id": 371,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8844753458891421,
+        -0.39563740236872075,
+        0.7920947917800136
+      ],
+      "b_m": [
+        0.9065793032887697,
+        -0.42654719155071696,
+        0.7918246300862923
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.038000960347611676
+    },
+    "372": {
+      "id": 372,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "373": {
+      "id": 373,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "374": {
+      "id": 374,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "375": {
+      "id": 375,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "376": {
+      "id": 376,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "377": {
+      "id": 377,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "378": {
+      "id": 378,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "379": {
+      "id": 379,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "380": {
+      "id": 380,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "381": {
+      "id": 381,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "382": {
+      "id": 382,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "383": {
+      "id": 383,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "384": {
+      "id": 384,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "385": {
+      "id": 385,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "386": {
+      "id": 386,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "branch",
+      "a_m": [
+        0.7639193409160786,
+        -0.20086011796574585,
+        0.88
+      ],
+      "b_m": [
+        0.8089193409160786,
+        -0.14586011796574586,
+        0.925
+      ],
+      "radius_m": 0.0025,
+      "length_m": 0.08411301920630365
+    },
+    "387": {
+      "id": 387,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8089193409160786,
+        -0.14586011796574586,
+        0.925
+      ],
+      "b_m": [
+        0.8310232983157062,
+        -0.11495032878374965,
+        0.9318900206870768
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03861958551134832
+    },
+    "388": {
+      "id": 388,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8310232983157062,
+        -0.11495032878374965,
+        0.9318900206870768
+      ],
+      "b_m": [
+        0.8531272557153338,
+        -0.08404053960175345,
+        0.932807969285645
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03801108561498359
+    },
+    "389": {
+      "id": 389,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8531272557153338,
+        -0.08404053960175345,
+        0.932807969285645
+      ],
+      "b_m": [
+        0.8752312131149613,
+        -0.05313075041975725,
+        0.924062902261742
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.038993284001896465
+    },
+    "390": {
+      "id": 390,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8752312131149613,
+        -0.05313075041975725,
+        0.924062902261742
+      ],
+      "b_m": [
+        0.897335170514589,
+        -0.022220961237761044,
+        0.9056548196153676
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04222389734162106
+    },
+    "391": {
+      "id": 391,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.897335170514589,
+        -0.022220961237761044,
+        0.9056548196153676
+      ],
+      "b_m": [
+        0.9194391279142166,
+        0.008688827944235145,
+        0.8812746648804849
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04514855418390299
+    },
+    "392": {
+      "id": 392,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "393": {
+      "id": 393,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "394": {
+      "id": 394,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "395": {
+      "id": 395,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "396": {
+      "id": 396,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "397": {
+      "id": 397,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "398": {
+      "id": 398,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "399": {
+      "id": 399,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "400": {
+      "id": 400,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "401": {
+      "id": 401,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "402": {
+      "id": 402,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "403": {
+      "id": 403,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "404": {
+      "id": 404,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "405": {
+      "id": 405,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "406": {
+      "id": 406,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "branch",
+      "a_m": [
+        0.7581264394612776,
+        -0.19440201885221584,
+        1.03
+      ],
+      "b_m": [
+        0.8031264394612776,
+        -0.2594020188522158,
+        1.075
+      ],
+      "radius_m": 0.0025,
+      "length_m": 0.09096702699330123
+    },
+    "407": {
+      "id": 407,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8031264394612776,
+        -0.2594020188522158,
+        1.075
+      ],
+      "b_m": [
+        0.8252303968609052,
+        -0.290311808034212,
+        1.089026252219183
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04050599648590485
+    },
+    "408": {
+      "id": 408,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8252303968609052,
+        -0.290311808034212,
+        1.089026252219183
+      ],
+      "b_m": [
+        0.8473343542605327,
+        -0.32122159721620824,
+        1.0970804323498573
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03884417353448713
+    },
+    "409": {
+      "id": 409,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8473343542605327,
+        -0.32122159721620824,
+        1.0970804323498573
+      ],
+      "b_m": [
+        0.8694383116601603,
+        -0.3521313863982044,
+        1.0954715968580604
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03803404201027893
+    },
+    "410": {
+      "id": 410,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8694383116601603,
+        -0.3521313863982044,
+        1.0954715968580604
+      ],
+      "b_m": [
+        0.891542269059788,
+        -0.3830411755802006,
+        1.0841997457437922
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.039636531477189506
+    },
+    "411": {
+      "id": 411,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.891542269059788,
+        -0.3830411755802006,
+        1.0841997457437922
+      ],
+      "b_m": [
+        0.9136462264594155,
+        -0.41395096476219684,
+        1.0669558225410154
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04172952057504692
+    },
+    "412": {
+      "id": 412,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "413": {
+      "id": 413,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "414": {
+      "id": 414,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "415": {
+      "id": 415,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "416": {
+      "id": 416,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "417": {
+      "id": 417,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "418": {
+      "id": 418,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "419": {
+      "id": 419,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "420": {
+      "id": 420,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "421": {
+      "id": 421,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "422": {
+      "id": 422,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "423": {
+      "id": 423,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "424": {
+      "id": 424,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "425": {
+      "id": 425,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "426": {
+      "id": 426,
+      "label": 7,
+      "category": "tension",
+      "subtype": "training_tie",
+      "a_m": [
+        0.7597163990751855,
+        -0.19421950504826074,
+        0.31
+      ],
+      "b_m": [
+        0.765,
+        -0.183,
+        0.31
+      ],
+      "radius_m": 0.001,
+      "length_m": 0.012401360097209057
+    },
+    "427": {
+      "id": 427,
+      "label": 7,
+      "category": "tension",
+      "subtype": "training_tie",
+      "a_m": [
+        0.7460063648992216,
+        -0.2045543759594562,
+        0.55
+      ],
+      "b_m": [
+        0.765,
+        -0.183,
+        0.55
+      ],
+      "radius_m": 0.001,
+      "length_m": 0.028728893075492944
+    },
+    "428": {
+      "id": 428,
+      "label": 7,
+      "category": "tension",
+      "subtype": "training_tie",
+      "a_m": [
+        0.7602791116191987,
+        -0.2047877616631383,
+        0.79
+      ],
+      "b_m": [
+        0.765,
+        -0.183,
+        0.79
+      ],
+      "radius_m": 0.001,
+      "length_m": 0.02229334755916447
+    },
+    "429": {
+      "id": 429,
+      "label": 7,
+      "category": "tension",
+      "subtype": "training_tie",
+      "a_m": [
+        0.7608990476619328,
+        -0.1957814670210462,
+        0.99
+      ],
+      "b_m": [
+        0.765,
+        -0.183,
+        0.99
+      ],
+      "radius_m": 0.001,
+      "length_m": 0.01342325255998674
+    },
+    "430": {
+      "id": 430,
+      "label": 7,
+      "category": "tension",
+      "subtype": "training_tie",
+      "a_m": [
+        0.7460063648992216,
+        -0.2045543759594562,
+        0.55
+      ],
+      "b_m": [
+        0.6,
+        -0.2,
+        0.46
+      ],
+      "radius_m": 0.001,
+      "length_m": 0.17157680767360348
+    },
+    "431": {
+      "id": 431,
+      "label": 7,
+      "category": "tension",
+      "subtype": "training_tie",
+      "a_m": [
+        0.7614987851546334,
+        -0.20402832766136653,
+        0.81
+      ],
+      "b_m": [
+        0.6,
+        -0.2,
+        0.81
+      ],
+      "radius_m": 0.001,
+      "length_m": 0.1615490174224832
+    },
+    "432": {
+      "id": 432,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7639784574318725,
+        0.20630070309523554,
+        0.16
+      ],
+      "b_m": [
+        0.7632252929520166,
+        0.20688747368721072,
+        0.19875
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.038761760234299523
+    },
+    "433": {
+      "id": 433,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7632252929520166,
+        0.20688747368721072,
+        0.19875
+      ],
+      "b_m": [
+        0.7614818130893535,
+        0.2069705871482299,
+        0.2375
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03878929143306065
+    },
+    "434": {
+      "id": 434,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7614818130893535,
+        0.2069705871482299,
+        0.2375
+      ],
+      "b_m": [
+        0.7589579307233008,
+        0.20654396567833017,
+        0.27625
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03883444975889644
+    },
+    "435": {
+      "id": 435,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7589579307233008,
+        0.20654396567833017,
+        0.27625
+      ],
+      "b_m": [
+        0.755957518256468,
+        0.20563880663016823,
+        0.315
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03887652618063496
+    },
+    "436": {
+      "id": 436,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.755957518256468,
+        0.20563880663016823,
+        0.315
+      ],
+      "b_m": [
+        0.7528418217427044,
+        0.20432130115451433,
+        0.35375
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03889737633111335
+    },
+    "437": {
+      "id": 437,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7528418217427044,
+        0.20432130115451433,
+        0.35375
+      ],
+      "b_m": [
+        0.7499859672965132,
+        0.2026877938703133,
+        0.39249999999999996
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03888941694941394
+    },
+    "438": {
+      "id": 438,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7499859672965132,
+        0.2026877938703133,
+        0.39249999999999996
+      ],
+      "b_m": [
+        0.747733796359849,
+        0.20085773751590136,
+        0.43125
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.0388585110392599
+    },
+    "439": {
+      "id": 439,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7463564676058801,
+        0.19896495778336978,
+        0.47
+      ],
+      "b_m": [
+        0.7460198097607316,
+        0.19714786710852772,
+        0.50875
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03879404151445558
+    },
+    "440": {
+      "id": 440,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7460198097607316,
+        0.19714786710852772,
+        0.50875
+      ],
+      "b_m": [
+        0.7467643560242223,
+        0.1955393430481602,
+        0.5475
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.038790516866771124
+    },
+    "441": {
+      "id": 441,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7467643560242223,
+        0.1955393430481602,
+        0.5475
+      ],
+      "b_m": [
+        0.7485004639213368,
+        0.19425701140384713,
+        0.58625
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03881006242041405
+    },
+    "442": {
+      "id": 442,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7485004639213368,
+        0.19425701140384713,
+        0.58625
+      ],
+      "b_m": [
+        0.751019108148447,
+        0.19339464465389328,
+        0.625
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.038841340671431225
+    },
+    "443": {
+      "id": 443,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.751019108148447,
+        0.19339464465389328,
+        0.625
+      ],
+      "b_m": [
+        0.7540170469685743,
+        0.19301530469629474,
+        0.6637500000000001
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03886764767737639
+    },
+    "444": {
+      "id": 444,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7540170469685743,
+        0.19301530469629474,
+        0.6637500000000001
+      ],
+      "b_m": [
+        0.7571333321519591,
+        0.19314673135023308,
+        0.7025
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.038875326446340557
+    },
+    "445": {
+      "id": 445,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7571333321519591,
+        0.19314673135023308,
+        0.7025
+      ],
+      "b_m": [
+        0.7599927667089836,
+        0.19377931383903463,
+        0.7412500000000001
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03886050728684649
+    },
+    "446": {
+      "id": 446,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7599927667089836,
+        0.19377931383903463,
+        0.7412500000000001
+      ],
+      "b_m": [
+        0.7622510781566529,
+        0.1948667935930304,
+        0.78
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.038830980966362685
+    },
+    "447": {
+      "id": 447,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7622510781566529,
+        0.1948667935930304,
+        0.78
+      ],
+      "b_m": [
+        0.7636363685116558,
+        0.19632964697877453,
+        0.81875
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.038802338452673744
+    },
+    "448": {
+      "id": 448,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7636363685116558,
+        0.19632964697877453,
+        0.81875
+      ],
+      "b_m": [
+        0.7639818504806746,
+        0.19806090058733167,
+        0.8575
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.038790193307691366
+    },
+    "449": {
+      "id": 449,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7639818504806746,
+        0.19806090058733167,
+        0.8575
+      ],
+      "b_m": [
+        0.7632459284499847,
+        0.19993395382971338,
+        0.89625
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.038802221710670735
+    },
+    "450": {
+      "id": 450,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7632459284499847,
+        0.19993395382971338,
+        0.89625
+      ],
+      "b_m": [
+        0.7615172065473408,
+        0.20181183680011264,
+        0.935
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03883397254810794
+    },
+    "451": {
+      "id": 451,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7615172065473408,
+        0.20181183680011264,
+        0.935
+      ],
+      "b_m": [
+        0.7590038208115162,
+        0.2035572264114157,
+        0.97375
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.038870631494127894
+    },
+    "452": {
+      "id": 452,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7590038208115162,
+        0.2035572264114157,
+        0.97375
+      ],
+      "b_m": [
+        0.7560083798634605,
+        0.2050424883576416,
+        1.0125
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.038893973434482004
+    },
+    "453": {
+      "id": 453,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.7560083798634605,
+        0.2050424883576416,
+        1.0125
+      ],
+      "b_m": [
+        0.752891531192139,
+        0.20615901056932526,
+        1.05125
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.03889117981611134
+    },
+    "454": {
+      "id": 454,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "main_stem",
+      "a_m": [
+        0.752891531192139,
+        0.20615901056932526,
+        1.05125
+      ],
+      "b_m": [
+        0.7500285396304396,
+        0.20682514563853108,
+        1.09
+      ],
+      "radius_m": 0.0045,
+      "length_m": 0.038861329835876604
+    },
+    "455": {
+      "id": 455,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7618881945727632,
+        0.20699462144094974,
+        0.23
+      ],
+      "b_m": [
+        0.7909521976895738,
+        0.231474893555982,
+        0.23932759240255985
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03912804595208266
+    },
+    "456": {
+      "id": 456,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7909521976895738,
+        0.231474893555982,
+        0.23932759240255985
+      ],
+      "b_m": [
+        0.8200162008063844,
+        0.2559551656710143,
+        0.2426831127166112
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03814786385340617
+    },
+    "457": {
+      "id": 457,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8200162008063844,
+        0.2559551656710143,
+        0.2426831127166112
+      ],
+      "b_m": [
+        0.8490802039231949,
+        0.2804354377860465,
+        0.23637561740819127
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03851992337824335
+    },
+    "458": {
+      "id": 458,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8490802039231949,
+        0.2804354377860465,
+        0.23637561740819127
+      ],
+      "b_m": [
+        0.8781442070400055,
+        0.30491570990107875,
+        0.22040510647730002
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04121962177645151
+    },
+    "459": {
+      "id": 459,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8781442070400055,
+        0.30491570990107875,
+        0.22040510647730002
+      ],
+      "b_m": [
+        0.9072082101568161,
+        0.32939598201611103,
+        0.1984625234579003
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04388025694504592
+    },
+    "460": {
+      "id": 460,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "461": {
+      "id": 461,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "462": {
+      "id": 462,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "463": {
+      "id": 463,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "464": {
+      "id": 464,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "465": {
+      "id": 465,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "466": {
+      "id": 466,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "467": {
+      "id": 467,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "468": {
+      "id": 468,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "469": {
+      "id": 469,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "470": {
+      "id": 470,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "471": {
+      "id": 471,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "472": {
+      "id": 472,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "473": {
+      "id": 473,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "474": {
+      "id": 474,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7580935051089691,
+        0.2063206721502047,
+        0.28785714285714287
+      ],
+      "b_m": [
+        0.7858976821261743,
+        0.180418399269318,
+        0.29242005549037203
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03827296920410646
+    },
+    "475": {
+      "id": 475,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7858976821261743,
+        0.180418399269318,
+        0.29242005549037203
+      ],
+      "b_m": [
+        0.8137018591433796,
+        0.1545161263884313,
+        0.2910108960350927
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.038026119054807676
+    },
+    "476": {
+      "id": 476,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8137018591433796,
+        0.1545161263884313,
+        0.2910108960350927
+      ],
+      "b_m": [
+        0.8415060361605847,
+        0.1286138535075446,
+        0.2799387209573421
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03958021047129942
+    },
+    "477": {
+      "id": 477,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8415060361605847,
+        0.1286138535075446,
+        0.2799387209573421
+      ],
+      "b_m": [
+        0.8693102131777899,
+        0.1027115806266579,
+        0.2592035302571202
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04328912257570681
+    },
+    "478": {
+      "id": 478,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8693102131777899,
+        0.1027115806266579,
+        0.2592035302571202
+      ],
+      "b_m": [
+        0.8971143901949951,
+        0.07680930774577122,
+        0.2324962674683898
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04644650563461475
+    },
+    "479": {
+      "id": 479,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "480": {
+      "id": 480,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "481": {
+      "id": 481,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "482": {
+      "id": 482,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "483": {
+      "id": 483,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "484": {
+      "id": 484,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "485": {
+      "id": 485,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "486": {
+      "id": 486,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "487": {
+      "id": 487,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "488": {
+      "id": 488,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "489": {
+      "id": 489,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "490": {
+      "id": 490,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "491": {
+      "id": 491,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "492": {
+      "id": 492,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "493": {
+      "id": 493,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7534788143307951,
+        0.20462406840895442,
+        0.34571428571428575
+      ],
+      "b_m": [
+        0.7723865141506807,
+        0.23758615098152708,
+        0.3650589558584369
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.042640547170340264
+    },
+    "494": {
+      "id": 494,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7723865141506807,
+        0.23758615098152708,
+        0.3650589558584369
+      ],
+      "b_m": [
+        0.7912942139705663,
+        0.27054823355409974,
+        0.3784315539140795
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04028431926640659
+    },
+    "495": {
+      "id": 495,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7912942139705663,
+        0.27054823355409974,
+        0.3784315539140795
+      ],
+      "b_m": [
+        0.810201913790452,
+        0.30351031612667234,
+        0.38214113634725083
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03818063647751952
+    },
+    "496": {
+      "id": 496,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.810201913790452,
+        0.30351031612667234,
+        0.38214113634725083
+      ],
+      "b_m": [
+        0.8291096136103376,
+        0.336472398699245,
+        0.37618770315795086
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03846353294666857
+    },
+    "497": {
+      "id": 497,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8291096136103376,
+        0.336472398699245,
+        0.37618770315795086
+      ],
+      "b_m": [
+        0.8480173134302232,
+        0.36943448127181766,
+        0.3642621978801424
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03982734834420988
+    },
+    "498": {
+      "id": 498,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "499": {
+      "id": 499,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "500": {
+      "id": 500,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "501": {
+      "id": 501,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "502": {
+      "id": 502,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "503": {
+      "id": 503,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "504": {
+      "id": 504,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "505": {
+      "id": 505,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "506": {
+      "id": 506,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "507": {
+      "id": 507,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "508": {
+      "id": 508,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "509": {
+      "id": 509,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "510": {
+      "id": 510,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "511": {
+      "id": 511,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "512": {
+      "id": 512,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.749267347146643,
+        0.20217931256845237,
+        0.4035714285714286
+      ],
+      "b_m": [
+        0.7731507574454459,
+        0.16054299773993955,
+        0.44268311395945176
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.06191707304041195
+    },
+    "513": {
+      "id": 513,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7731507574454459,
+        0.16054299773993955,
+        0.44268311395945176
+      ],
+      "b_m": [
+        0.7970341677442487,
+        0.11890668291142674,
+        0.47425112934093794
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.057450322846140246
+    },
+    "514": {
+      "id": 514,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7970341677442487,
+        0.11890668291142674,
+        0.47425112934093794
+      ],
+      "b_m": [
+        0.8209175780430517,
+        0.07727036808291392,
+        0.493613230251934
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05175800374519477
+    },
+    "515": {
+      "id": 515,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8209175780430517,
+        0.07727036808291392,
+        0.493613230251934
+      ],
+      "b_m": [
+        0.8448009883418546,
+        0.03563405325440111,
+        0.50076941669244
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.0485305162178529
+    },
+    "516": {
+      "id": 516,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8448009883418546,
+        0.03563405325440111,
+        0.50076941669244
+      ],
+      "b_m": [
+        0.8686843986406575,
+        -0.006002261574111684,
+        0.500381933126409
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04800156396945774
+    },
+    "517": {
+      "id": 517,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "518": {
+      "id": 518,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "519": {
+      "id": 519,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "520": {
+      "id": 520,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "521": {
+      "id": 521,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "522": {
+      "id": 522,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "523": {
+      "id": 523,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "524": {
+      "id": 524,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "525": {
+      "id": 525,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "526": {
+      "id": 526,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "527": {
+      "id": 527,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "528": {
+      "id": 528,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "529": {
+      "id": 529,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "530": {
+      "id": 530,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "531": {
+      "id": 531,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7465754452158365,
+        0.19938195440272174,
+        0.46142857142857147
+      ],
+      "b_m": [
+        0.7916653354325107,
+        0.21584104916058341,
+        0.48162045260846836
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.052074101678119
+    },
+    "532": {
+      "id": 532,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7916653354325107,
+        0.21584104916058341,
+        0.48162045260846836
+      ],
+      "b_m": [
+        0.8367552256491849,
+        0.23230014391844508,
+        0.49426866378182827
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.049638465386088515
+    },
+    "533": {
+      "id": 533,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8367552256491849,
+        0.23230014391844508,
+        0.49426866378182827
+      ],
+      "b_m": [
+        0.8818451158658591,
+        0.24875923867630675,
+        0.4947109604846981
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04800203773146897
+    },
+    "534": {
+      "id": 534,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8818451158658591,
+        0.24875923867630675,
+        0.4947109604846981
+      ],
+      "b_m": [
+        0.9269350060825332,
+        0.2652183334341684,
+        0.48294734271707784
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.049420468461788804
+    },
+    "535": {
+      "id": 535,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.9269350060825332,
+        0.2652183334341684,
+        0.48294734271707784
+      ],
+      "b_m": [
+        0.9720248962992074,
+        0.28167742819203007,
+        0.4636400549429206
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05173752372499213
+    },
+    "536": {
+      "id": 536,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "537": {
+      "id": 537,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "538": {
+      "id": 538,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "539": {
+      "id": 539,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "540": {
+      "id": 540,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "541": {
+      "id": 541,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "542": {
+      "id": 542,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "543": {
+      "id": 543,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "544": {
+      "id": 544,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "545": {
+      "id": 545,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "546": {
+      "id": 546,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "547": {
+      "id": 547,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "548": {
+      "id": 548,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "549": {
+      "id": 549,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "550": {
+      "id": 550,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7461166561304072,
+        0.19668459305151526,
+        0.5192857142857144
+      ],
+      "b_m": [
+        0.7828290811200627,
+        0.22760704203892443,
+        0.5264880982130032
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04853734988888525
+    },
+    "551": {
+      "id": 551,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7828290811200627,
+        0.22760704203892443,
+        0.5264880982130032
+      ],
+      "b_m": [
+        0.8195415061097181,
+        0.2585294910263336,
+        0.5261468121337551
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.048001213278290045
+    },
+    "552": {
+      "id": 552,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8195415061097181,
+        0.2585294910263336,
+        0.5261468121337551
+      ],
+      "b_m": [
+        0.8562539310993735,
+        0.28945194001374275,
+        0.5135996115840169
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04961282335883888
+    },
+    "553": {
+      "id": 553,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8562539310993735,
+        0.28945194001374275,
+        0.5135996115840169
+      ],
+      "b_m": [
+        0.8929663560890291,
+        0.32037438900115195,
+        0.48884649656378865
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.054006635733071344
+    },
+    "554": {
+      "id": 554,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8929663560890291,
+        0.32037438900115195,
+        0.48884649656378865
+      ],
+      "b_m": [
+        0.9296787810786844,
+        0.3512968379885611,
+        0.4565497115370233
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.0578539741337195
+    },
+    "555": {
+      "id": 555,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "556": {
+      "id": 556,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "557": {
+      "id": 557,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "558": {
+      "id": 558,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "559": {
+      "id": 559,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "560": {
+      "id": 560,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "561": {
+      "id": 561,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "562": {
+      "id": 562,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "563": {
+      "id": 563,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "564": {
+      "id": 564,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "565": {
+      "id": 565,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "566": {
+      "id": 566,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "567": {
+      "id": 567,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "568": {
+      "id": 568,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "569": {
+      "id": 569,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7480125919904888,
+        0.19452364864941343,
+        0.5771428571428572
+      ],
+      "b_m": [
+        0.7831336576964322,
+        0.1618049881682934,
+        0.587549619674312
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04911517796349813
+    },
+    "570": {
+      "id": 570,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7831336576964322,
+        0.1618049881682934,
+        0.587549619674312
+      ],
+      "b_m": [
+        0.8182547234023756,
+        0.12908632768717337,
+        0.5904127121992296
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.048085312714031915
+    },
+    "571": {
+      "id": 571,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8182547234023756,
+        0.12908632768717337,
+        0.5904127121992296
+      ],
+      "b_m": [
+        0.8533757891083189,
+        0.0963676672060533,
+        0.5810698902536573
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04890080083093388
+    },
+    "572": {
+      "id": 572,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8533757891083189,
+        0.0963676672060533,
+        0.5810698902536573
+      ],
+      "b_m": [
+        0.8884968548142623,
+        0.06364900672493329,
+        0.5595211538375948
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.052615093282526226
+    },
+    "573": {
+      "id": 573,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8884968548142623,
+        0.06364900672493329,
+        0.5595211538375948
+      ],
+      "b_m": [
+        0.9236179205202057,
+        0.030930346243813245,
+        0.5304287474149953
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.056128140103318125
+    },
+    "574": {
+      "id": 574,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "575": {
+      "id": 575,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "576": {
+      "id": 576,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "577": {
+      "id": 577,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "578": {
+      "id": 578,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "579": {
+      "id": 579,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "580": {
+      "id": 580,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "581": {
+      "id": 581,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "582": {
+      "id": 582,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "583": {
+      "id": 583,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "584": {
+      "id": 584,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "585": {
+      "id": 585,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "586": {
+      "id": 586,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "587": {
+      "id": 587,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "588": {
+      "id": 588,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7517606934523969,
+        0.19324875164039249,
+        0.635
+      ],
+      "b_m": [
+        0.7756441037511999,
+        0.2348850664689053,
+        0.6624021449169818
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.055270946672291335
+    },
+    "589": {
+      "id": 589,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7756441037511999,
+        0.2348850664689053,
+        0.6624021449169818
+      ],
+      "b_m": [
+        0.7995275140500027,
+        0.2765213812974181,
+        0.6822606198274265
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05194573154522665
+    },
+    "590": {
+      "id": 590,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7995275140500027,
+        0.2765213812974181,
+        0.6822606198274265
+      ],
+      "b_m": [
+        0.8234109243488056,
+        0.3181576961259309,
+        0.6899131802673812
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04860618974253344
+    },
+    "591": {
+      "id": 591,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8234109243488056,
+        0.3181576961259309,
+        0.6899131802673812
+      ],
+      "b_m": [
+        0.8472943346476085,
+        0.35979401095444374,
+        0.6853598262368458
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04821548540590871
+    },
+    "592": {
+      "id": 592,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8472943346476085,
+        0.35979401095444374,
+        0.6853598262368458
+      ],
+      "b_m": [
+        0.8711777449464114,
+        0.40143032578295657,
+        0.6732628021997734
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.049500888785490596
+    },
+    "593": {
+      "id": 593,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "594": {
+      "id": 594,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "595": {
+      "id": 595,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "596": {
+      "id": 596,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "597": {
+      "id": 597,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "598": {
+      "id": 598,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "599": {
+      "id": 599,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "600": {
+      "id": 600,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "601": {
+      "id": 601,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "602": {
+      "id": 602,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "603": {
+      "id": 603,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "604": {
+      "id": 604,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "605": {
+      "id": 605,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "606": {
+      "id": 606,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "607": {
+      "id": 607,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7563674440948133,
+        0.19306617424823302,
+        0.692857142857143
+      ],
+      "b_m": [
+        0.7802508543936162,
+        0.1514298594197202,
+        0.7047348667326547
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.049447753482467785
+    },
+    "608": {
+      "id": 608,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7802508543936162,
+        0.1514298594197202,
+        0.7047348667326547
+      ],
+      "b_m": [
+        0.804134264692419,
+        0.1097935445912074,
+        0.7090689206016295
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.048195269715389816
+    },
+    "609": {
+      "id": 609,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.804134264692419,
+        0.1097935445912074,
+        0.7090689206016295
+      ],
+      "b_m": [
+        0.8280176749912219,
+        0.06815722976269457,
+        0.7011970600001143
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04864119847752202
+    },
+    "610": {
+      "id": 610,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8280176749912219,
+        0.06815722976269457,
+        0.7011970600001143
+      ],
+      "b_m": [
+        0.8519010852900248,
+        0.026520914934181766,
+        0.6811192849281089
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05202996301980274
+    },
+    "611": {
+      "id": 611,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8519010852900248,
+        0.026520914934181766,
+        0.6811192849281089
+      ],
+      "b_m": [
+        0.8757844955888278,
+        -0.015115399894331027,
+        0.6534978398495666
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05537999844914165
+    },
+    "612": {
+      "id": 612,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "613": {
+      "id": 613,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "614": {
+      "id": 614,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "615": {
+      "id": 615,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "616": {
+      "id": 616,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "617": {
+      "id": 617,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "618": {
+      "id": 618,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "619": {
+      "id": 619,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "620": {
+      "id": 620,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "621": {
+      "id": 621,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "622": {
+      "id": 622,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "623": {
+      "id": 623,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "624": {
+      "id": 624,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "625": {
+      "id": 625,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "626": {
+      "id": 626,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7606117237163035,
+        0.1940054566196499,
+        0.7507142857142858
+      ],
+      "b_m": [
+        0.8057016139329777,
+        0.21046455137751158,
+        0.7613215779947089
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04915805782903068
+    },
+    "627": {
+      "id": 627,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8057016139329777,
+        0.21046455137751158,
+        0.7613215779947089
+      ],
+      "b_m": [
+        0.8507915041496519,
+        0.22692364613537325,
+        0.7643852002685949
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04809766918923465
+    },
+    "628": {
+      "id": 628,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8507915041496519,
+        0.22692364613537325,
+        0.7643852002685949
+      ],
+      "b_m": [
+        0.8958813943663261,
+        0.24338274089323492,
+        0.7552429080719909
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.048862884755283206
+    },
+    "629": {
+      "id": 629,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8958813943663261,
+        0.24338274089323492,
+        0.7552429080719909
+      ],
+      "b_m": [
+        0.9409712845830003,
+        0.2598418356510966,
+        0.7338947014048969
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05253328400072624
+    },
+    "630": {
+      "id": 630,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.9409712845830003,
+        0.2598418356510966,
+        0.7338947014048969
+      ],
+      "b_m": [
+        0.9860611747996744,
+        0.2763009304089582,
+        0.7050028247312657
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.056024463743299675
+    },
+    "631": {
+      "id": 631,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "632": {
+      "id": 632,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "633": {
+      "id": 633,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "634": {
+      "id": 634,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "635": {
+      "id": 635,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "636": {
+      "id": 636,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "637": {
+      "id": 637,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "638": {
+      "id": 638,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "639": {
+      "id": 639,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "640": {
+      "id": 640,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "641": {
+      "id": 641,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "642": {
+      "id": 642,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "643": {
+      "id": 643,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "644": {
+      "id": 644,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "645": {
+      "id": 645,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7633684930020377,
+        0.19591462737017895,
+        0.8085714285714286
+      ],
+      "b_m": [
+        0.8000809179916931,
+        0.22683707635758812,
+        0.8404850580526612
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05764095546280782
+    },
+    "646": {
+      "id": 646,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8000809179916931,
+        0.22683707635758812,
+        0.8404850580526612
+      ],
+      "b_m": [
+        0.8367933429813486,
+        0.2577595253449973,
+        0.8648550175273566
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05383209939058942
+    },
+    "647": {
+      "id": 647,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8367933429813486,
+        0.2577595253449973,
+        0.8648550175273566
+      ],
+      "b_m": [
+        0.8735057679710041,
+        0.2886819743324065,
+        0.877019062531562
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04951731001240217
+    },
+    "648": {
+      "id": 648,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8735057679710041,
+        0.2886819743324065,
+        0.877019062531562
+      ],
+      "b_m": [
+        0.9102181929606594,
+        0.31960442331981564,
+        0.8769771930652773
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04800001826095691
+    },
+    "649": {
+      "id": 649,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.9102181929606594,
+        0.31960442331981564,
+        0.8769771930652773
+      ],
+      "b_m": [
+        0.946930617950315,
+        0.3505268723072248,
+        0.8693916535924556
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04859568302939822
+    },
+    "650": {
+      "id": 650,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "651": {
+      "id": 651,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "652": {
+      "id": 652,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "653": {
+      "id": 653,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "654": {
+      "id": 654,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "655": {
+      "id": 655,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "656": {
+      "id": 656,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "657": {
+      "id": 657,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "658": {
+      "id": 658,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "659": {
+      "id": 659,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "660": {
+      "id": 660,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "661": {
+      "id": 661,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "662": {
+      "id": 662,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "663": {
+      "id": 663,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "664": {
+      "id": 664,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7639070098461794,
+        0.19848479182558218,
+        0.8664285714285714
+      ],
+      "b_m": [
+        0.7990280755521229,
+        0.16576613134446214,
+        0.8851766084619241
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05153143596489395
+    },
+    "665": {
+      "id": 665,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7990280755521229,
+        0.16576613134446214,
+        0.8851766084619241
+      ],
+      "b_m": [
+        0.8341491412580663,
+        0.13304747086334212,
+        0.8963809754887397
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04929034226368886
+    },
+    "666": {
+      "id": 666,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8341491412580663,
+        0.13304747086334212,
+        0.8963809754887397
+      ],
+      "b_m": [
+        0.8692702069640097,
+        0.10032881038222205,
+        0.8953794280450653
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04801044779297454
+    },
+    "667": {
+      "id": 667,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8692702069640097,
+        0.10032881038222205,
+        0.8953794280450653
+      ],
+      "b_m": [
+        0.904391272669953,
+        0.06761014990110203,
+        0.8821719661309008
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04978390352527711
+    },
+    "668": {
+      "id": 668,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.904391272669953,
+        0.06761014990110203,
+        0.8821719661309008
+      ],
+      "b_m": [
+        0.9395123383758964,
+        0.03489148941998199,
+        0.8614208342101992
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05229349362961286
+    },
+    "669": {
+      "id": 669,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "670": {
+      "id": 670,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "671": {
+      "id": 671,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "672": {
+      "id": 672,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "673": {
+      "id": 673,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "674": {
+      "id": 674,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "675": {
+      "id": 675,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "676": {
+      "id": 676,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "677": {
+      "id": 677,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "678": {
+      "id": 678,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "679": {
+      "id": 679,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "680": {
+      "id": 680,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "681": {
+      "id": 681,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "682": {
+      "id": 682,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "683": {
+      "id": 683,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7620845285591444,
+        0.20130010969919587,
+        0.9242857142857144
+      ],
+      "b_m": [
+        0.78099222837903,
+        0.23426219227176853,
+        0.9601860855151664
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05227654019168125
+    },
+    "684": {
+      "id": 684,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.78099222837903,
+        0.23426219227176853,
+        0.9601860855151664
+      ],
+      "b_m": [
+        0.7998999281989156,
+        0.2672242748443412,
+        0.9901143846561098
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.048370477457533895
+    },
+    "685": {
+      "id": 685,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7998999281989156,
+        0.2672242748443412,
+        0.9901143846561098
+      ],
+      "b_m": [
+        0.8188076280188014,
+        0.3001863574169138,
+        1.010379668174582
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04306601579069119
+    },
+    "686": {
+      "id": 686,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8188076280188014,
+        0.3001863574169138,
+        1.010379668174582
+      ],
+      "b_m": [
+        0.837715327838687,
+        0.33314843998948646,
+        1.020981936070583
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.039451338184383206
+    },
+    "687": {
+      "id": 687,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.837715327838687,
+        0.33314843998948646,
+        1.020981936070583
+      ],
+      "b_m": [
+        0.8566230276585726,
+        0.3661105225620591,
+        1.0256121318780753
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03828104900882054
+    },
+    "688": {
+      "id": 688,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "689": {
+      "id": 689,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "690": {
+      "id": 690,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "691": {
+      "id": 691,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "692": {
+      "id": 692,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "693": {
+      "id": 693,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "694": {
+      "id": 694,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "695": {
+      "id": 695,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "696": {
+      "id": 696,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "697": {
+      "id": 697,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "698": {
+      "id": 698,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "699": {
+      "id": 699,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "700": {
+      "id": 700,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "701": {
+      "id": 701,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "702": {
+      "id": 702,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7583841377404856,
+        0.2039050760566366,
+        0.9821428571428572
+      ],
+      "b_m": [
+        0.7772918375603712,
+        0.17094299348406394,
+        1.01108892093401
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.0477689711947147
+    },
+    "703": {
+      "id": 703,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7772918375603712,
+        0.17094299348406394,
+        1.01108892093401
+      ],
+      "b_m": [
+        0.7961995373802568,
+        0.1379809109114913,
+        1.034062912636654
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04440500303741866
+    },
+    "704": {
+      "id": 704,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7961995373802568,
+        0.1379809109114913,
+        1.034062912636654
+      ],
+      "b_m": [
+        0.8151072372001426,
+        0.10501882833891867,
+        1.047373888716827
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04026390547633125
+    },
+    "705": {
+      "id": 705,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8151072372001426,
+        0.10501882833891867,
+        1.047373888716827
+      ],
+      "b_m": [
+        0.8340149370200282,
+        0.07205674576634602,
+        1.0510218491745285
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03817469863012613
+    },
+    "706": {
+      "id": 706,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8340149370200282,
+        0.07205674576634602,
+        1.0510218491745285
+      ],
+      "b_m": [
+        0.8529226368399138,
+        0.03909466319377339,
+        1.0486977375437216
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03807100596086804
+    },
+    "707": {
+      "id": 707,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "708": {
+      "id": 708,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "709": {
+      "id": 709,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "710": {
+      "id": 710,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "711": {
+      "id": 711,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "712": {
+      "id": 712,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "713": {
+      "id": 713,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "714": {
+      "id": 714,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "715": {
+      "id": 715,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "716": {
+      "id": 716,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "717": {
+      "id": 717,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "718": {
+      "id": 718,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "719": {
+      "id": 719,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "720": {
+      "id": 720,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "721": {
+      "id": 721,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7537867070600871,
+        0.20587821983034288,
+        1.04
+      ],
+      "b_m": [
+        0.7894828701482876,
+        0.21890833651365002,
+        1.055822512646458
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04116250607588568
+    },
+    "722": {
+      "id": 722,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7894828701482876,
+        0.21890833651365002,
+        1.055822512646458
+      ],
+      "b_m": [
+        0.8251790332364879,
+        0.2319384531969572,
+        1.0656729532044074
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03925596998146511
+    },
+    "723": {
+      "id": 723,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8251790332364879,
+        0.2319384531969572,
+        1.0656729532044074
+      ],
+      "b_m": [
+        0.8608751963246883,
+        0.24496856988026433,
+        1.0658603781398854
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.038000462209115855
+    },
+    "724": {
+      "id": 724,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8608751963246883,
+        0.24496856988026433,
+        1.0658603781398854
+      ],
+      "b_m": [
+        0.8965713594128887,
+        0.2579986865635715,
+        1.0563847874528922
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03916359047466701
+    },
+    "725": {
+      "id": 725,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8965713594128887,
+        0.2579986865635715,
+        1.0563847874528922
+      ],
+      "b_m": [
+        0.9322675225010891,
+        0.2710288032468786,
+        1.0409371246773904
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04101987670904956
+    },
+    "726": {
+      "id": 726,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "727": {
+      "id": 727,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "728": {
+      "id": 728,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "729": {
+      "id": 729,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "730": {
+      "id": 730,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "731": {
+      "id": 731,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "732": {
+      "id": 732,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "733": {
+      "id": 733,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "734": {
+      "id": 734,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "735": {
+      "id": 735,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "736": {
+      "id": 736,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "737": {
+      "id": 737,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "738": {
+      "id": 738,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "739": {
+      "id": 739,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "740": {
+      "id": 740,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "branch",
+      "a_m": [
+        0.7555539834568692,
+        0.20549021147559096,
+        0.32
+      ],
+      "b_m": [
+        0.8005539834568692,
+        0.27049021147559094,
+        0.365
+      ],
+      "radius_m": 0.0025,
+      "length_m": 0.09096702699330125
+    },
+    "741": {
+      "id": 741,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8005539834568692,
+        0.27049021147559094,
+        0.365
+      ],
+      "b_m": [
+        0.8226579408564968,
+        0.30140000065758715,
+        0.37805131569817385
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.040178810851659114
+    },
+    "742": {
+      "id": 742,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8226579408564968,
+        0.30140000065758715,
+        0.37805131569817385
+      ],
+      "b_m": [
+        0.8447618982561244,
+        0.33230978983958337,
+        0.3851305593078392
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03865379269987601
+    },
+    "743": {
+      "id": 743,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8447618982561244,
+        0.33230978983958337,
+        0.3851305593078392
+      ],
+      "b_m": [
+        0.866865855655752,
+        0.36321957902157953,
+        0.3825467872950333
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.0380877392058673
+    },
+    "744": {
+      "id": 744,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.866865855655752,
+        0.36321957902157953,
+        0.3825467872950333
+      ],
+      "b_m": [
+        0.8889698130553796,
+        0.39412936820357575,
+        0.370299999659756
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.039924726766548825
+    },
+    "745": {
+      "id": 745,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8889698130553796,
+        0.39412936820357575,
+        0.370299999659756
+      ],
+      "b_m": [
+        0.9110737704550071,
+        0.42503915738557196,
+        0.3520811399359703
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04214174711180094
+    },
+    "746": {
+      "id": 746,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "747": {
+      "id": 747,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "748": {
+      "id": 748,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "749": {
+      "id": 749,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "750": {
+      "id": 750,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "751": {
+      "id": 751,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "752": {
+      "id": 752,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "753": {
+      "id": 753,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "754": {
+      "id": 754,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "755": {
+      "id": 755,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "756": {
+      "id": 756,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "757": {
+      "id": 757,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "758": {
+      "id": 758,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "759": {
+      "id": 759,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "760": {
+      "id": 760,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "branch",
+      "a_m": [
+        0.7460006906819231,
+        0.19754451740617268,
+        0.5
+      ],
+      "b_m": [
+        0.7910006906819231,
+        0.1425445174061727,
+        0.545
+      ],
+      "radius_m": 0.0025,
+      "length_m": 0.08411301920630365
+    },
+    "761": {
+      "id": 761,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7910006906819231,
+        0.1425445174061727,
+        0.545
+      ],
+      "b_m": [
+        0.8131046480815507,
+        0.11163472822417649,
+        0.553771280083865
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.038999171200290984
+    },
+    "762": {
+      "id": 762,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8131046480815507,
+        0.11163472822417649,
+        0.553771280083865
+      ],
+      "b_m": [
+        0.8352086054811783,
+        0.08072493904218028,
+        0.5565704880792215
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03810296006088329
+    },
+    "763": {
+      "id": 763,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8352086054811783,
+        0.08072493904218028,
+        0.5565704880792215
+      ],
+      "b_m": [
+        0.8573125628808058,
+        0.04981514986018408,
+        0.5497066804521067
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.038614917520849876
+    },
+    "764": {
+      "id": 764,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8573125628808058,
+        0.04981514986018408,
+        0.5497066804521067
+      ],
+      "b_m": [
+        0.8794165202804335,
+        0.018905360678187877,
+        0.5331798572025206
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04143833836826791
+    },
+    "765": {
+      "id": 765,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8794165202804335,
+        0.018905360678187877,
+        0.5331798572025206
+      ],
+      "b_m": [
+        0.901520477680061,
+        -0.012004428503808312,
+        0.510680961864426
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04416107212732196
+    },
+    "766": {
+      "id": 766,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "767": {
+      "id": 767,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "768": {
+      "id": 768,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "769": {
+      "id": 769,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "770": {
+      "id": 770,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "771": {
+      "id": 771,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "772": {
+      "id": 772,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "773": {
+      "id": 773,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "774": {
+      "id": 774,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "775": {
+      "id": 775,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "776": {
+      "id": 776,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "777": {
+      "id": 777,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "778": {
+      "id": 778,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "779": {
+      "id": 779,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "780": {
+      "id": 780,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "branch",
+      "a_m": [
+        0.7545215578695438,
+        0.19300175435926406,
+        0.67
+      ],
+      "b_m": [
+        0.7995215578695438,
+        0.2580017543592641,
+        0.7150000000000001
+      ],
+      "radius_m": 0.0025,
+      "length_m": 0.09096702699330132
+    },
+    "781": {
+      "id": 781,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7995215578695438,
+        0.2580017543592641,
+        0.7150000000000001
+      ],
+      "b_m": [
+        0.8216255152691714,
+        0.2889115435412603,
+        0.7502478084742928
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05183057015160479
+    },
+    "782": {
+      "id": 782,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8216255152691714,
+        0.2889115435412603,
+        0.7502478084742928
+      ],
+      "b_m": [
+        0.8437294726687989,
+        0.3198213327232565,
+        0.779523544860077
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04796945633348296
+    },
+    "783": {
+      "id": 783,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8437294726687989,
+        0.3198213327232565,
+        0.779523544860077
+      ],
+      "b_m": [
+        0.8658334300684265,
+        0.3507311219052527,
+        0.7991362656233899
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04276282048391665
+    },
+    "784": {
+      "id": 784,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8658334300684265,
+        0.3507311219052527,
+        0.7991362656233899
+      ],
+      "b_m": [
+        0.8879373874680542,
+        0.3816409110872489,
+        0.8090859707642316
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.039280995817184895
+    },
+    "785": {
+      "id": 785,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8879373874680542,
+        0.3816409110872489,
+        0.8090859707642316
+      ],
+      "b_m": [
+        0.9100413448676817,
+        0.4125507002692451,
+        0.8130636038165647
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03820761134511046
+    },
+    "786": {
+      "id": 786,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "787": {
+      "id": 787,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "788": {
+      "id": 788,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "789": {
+      "id": 789,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "790": {
+      "id": 790,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "791": {
+      "id": 791,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "792": {
+      "id": 792,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "793": {
+      "id": 793,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "794": {
+      "id": 794,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "795": {
+      "id": 795,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "796": {
+      "id": 796,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "797": {
+      "id": 797,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "798": {
+      "id": 798,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "799": {
+      "id": 799,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "800": {
+      "id": 800,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "branch",
+      "a_m": [
+        0.7636834275289378,
+        0.19913988203425417,
+        0.88
+      ],
+      "b_m": [
+        0.8086834275289378,
+        0.14413988203425418,
+        0.925
+      ],
+      "radius_m": 0.0025,
+      "length_m": 0.08411301920630365
+    },
+    "801": {
+      "id": 801,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8086834275289378,
+        0.14413988203425418,
+        0.925
+      ],
+      "b_m": [
+        0.8307873849285654,
+        0.11323009285225798,
+        0.9373573982200619
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03995879491137324
+    },
+    "802": {
+      "id": 802,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8307873849285654,
+        0.11323009285225798,
+        0.9373573982200619
+      ],
+      "b_m": [
+        0.852891342328193,
+        0.08232030367026177,
+        0.9437427243516152
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03853274438456593
+    },
+    "803": {
+      "id": 803,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.852891342328193,
+        0.08232030367026177,
+        0.9437427243516152
+      ],
+      "b_m": [
+        0.8749952997278205,
+        0.05141051448826557,
+        0.9404650348606972
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.0381410965809699
+    },
+    "804": {
+      "id": 804,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8749952997278205,
+        0.05141051448826557,
+        0.9404650348606972
+      ],
+      "b_m": [
+        0.8970992571274482,
+        0.02050072530626937,
+        0.927524329747308
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04014301743556034
+    },
+    "805": {
+      "id": 805,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8970992571274482,
+        0.02050072530626937,
+        0.927524329747308
+      ],
+      "b_m": [
+        0.9192032145270758,
+        -0.01040906387572682,
+        0.9086115525454103
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04244635604487884
+    },
+    "806": {
+      "id": 806,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "807": {
+      "id": 807,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "808": {
+      "id": 808,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "809": {
+      "id": 809,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "810": {
+      "id": 810,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "811": {
+      "id": 811,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "812": {
+      "id": 812,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "813": {
+      "id": 813,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "814": {
+      "id": 814,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "815": {
+      "id": 815,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "816": {
+      "id": 816,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "817": {
+      "id": 817,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "818": {
+      "id": 818,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "819": {
+      "id": 819,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "820": {
+      "id": 820,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "branch",
+      "a_m": [
+        0.7545931403535732,
+        0.2055979811477842,
+        1.03
+      ],
+      "b_m": [
+        0.7995931403535732,
+        0.2705979811477842,
+        1.075
+      ],
+      "radius_m": 0.0025,
+      "length_m": 0.09096702699330127
+    },
+    "821": {
+      "id": 821,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.7995931403535732,
+        0.2705979811477842,
+        1.075
+      ],
+      "b_m": [
+        0.8216970977532008,
+        0.30150777032978043,
+        1.1069173562713142
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04962577587655432
+    },
+    "822": {
+      "id": 822,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8216970977532008,
+        0.30150777032978043,
+        1.1069173562713142
+      ],
+      "b_m": [
+        0.8438010551528283,
+        0.33241755951177665,
+        1.1328626404541198
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04601258275001028
+    },
+    "823": {
+      "id": 823,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8438010551528283,
+        0.33241755951177665,
+        1.1328626404541198
+      ],
+      "b_m": [
+        0.8659050125524559,
+        0.3633273486937728,
+        1.149144909014454
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.04134141107256559
+    },
+    "824": {
+      "id": 824,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8659050125524559,
+        0.3633273486937728,
+        1.149144909014454
+      ],
+      "b_m": [
+        0.8880089699520836,
+        0.39423713787576903,
+        1.1557641619523171
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.03857219865985621
+    },
+    "825": {
+      "id": 825,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "rachis",
+      "a_m": [
+        0.8880089699520836,
+        0.39423713787576903,
+        1.1557641619523171
+      ],
+      "b_m": [
+        0.9101129273517111,
+        0.42514692705776524,
+        1.1564113428016716
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.038005510693210946
+    },
+    "826": {
+      "id": 826,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "827": {
+      "id": 827,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "828": {
+      "id": 828,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "829": {
+      "id": 829,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "830": {
+      "id": 830,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "831": {
+      "id": 831,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "832": {
+      "id": 832,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "833": {
+      "id": 833,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "834": {
+      "id": 834,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "835": {
+      "id": 835,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "836": {
+      "id": 836,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "837": {
+      "id": 837,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "838": {
+      "id": 838,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "839": {
+      "id": 839,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "840": {
+      "id": 840,
+      "label": 7,
+      "category": "tension",
+      "subtype": "training_tie",
+      "a_m": [
+        0.7563591144087771,
+        0.20578049495173928,
+        0.31
+      ],
+      "b_m": [
+        0.765,
+        0.21700000000000003,
+        0.31
+      ],
+      "radius_m": 0.001,
+      "length_m": 0.014161292219587581
+    },
+    "841": {
+      "id": 841,
+      "label": 7,
+      "category": "tension",
+      "subtype": "training_tie",
+      "a_m": [
+        0.7468481002267817,
+        0.19544562404054383,
+        0.55
+      ],
+      "b_m": [
+        0.765,
+        0.21700000000000003,
+        0.55
+      ],
+      "radius_m": 0.001,
+      "length_m": 0.028179471045045285
+    },
+    "842": {
+      "id": 842,
+      "label": 7,
+      "category": "tension",
+      "subtype": "training_tie",
+      "a_m": [
+        0.7627008930798189,
+        0.19521223833686172,
+        0.79
+      ],
+      "b_m": [
+        0.765,
+        0.21700000000000003,
+        0.79
+      ],
+      "radius_m": 0.001,
+      "length_m": 0.02190873001614069
+    },
+    "843": {
+      "id": 843,
+      "label": 7,
+      "category": "tension",
+      "subtype": "training_tie",
+      "a_m": [
+        0.7577864481454613,
+        0.20421853297895382,
+        0.99
+      ],
+      "b_m": [
+        0.765,
+        0.21700000000000003,
+        0.99
+      ],
+      "radius_m": 0.001,
+      "length_m": 0.014676553736085712
+    },
+    "844": {
+      "id": 844,
+      "label": 7,
+      "category": "tension",
+      "subtype": "training_tie",
+      "a_m": [
+        0.7468481002267817,
+        0.19544562404054383,
+        0.55
+      ],
+      "b_m": [
+        0.6,
+        0.2,
+        0.46
+      ],
+      "radius_m": 0.001,
+      "length_m": 0.1722936646560024
+    },
+    "845": {
+      "id": 845,
+      "label": 7,
+      "category": "tension",
+      "subtype": "training_tie",
+      "a_m": [
+        0.7634103810358458,
+        0.1959716723386335,
+        0.81
+      ],
+      "b_m": [
+        0.6,
+        0.2,
+        0.81
+      ],
+      "radius_m": 0.001,
+      "length_m": 0.16346002585962002
+    },
+    "846": {
+      "id": 846,
+      "label": 1,
+      "category": "tomato",
+      "target_name": "A",
+      "center_m": [
+        0.51,
+        -0.2,
+        0.72
+      ],
+      "radius_m": 0.037
+    },
+    "847": {
+      "id": 847,
+      "label": 8,
+      "category": "harvest_attachment",
+      "subtype": "mesh"
+    },
+    "848": {
+      "id": 848,
+      "label": 8,
+      "category": "harvest_attachment",
+      "subtype": "fruit_stem",
+      "a_m": [
+        0.51,
+        -0.2,
+        0.75145
+      ],
+      "b_m": [
+        0.51,
+        -0.2,
+        0.76945
+      ],
+      "radius_m": 0.0022,
+      "length_m": 0.018000000000000016
+    },
+    "849": {
+      "id": 849,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "fruit_branch",
+      "a_m": [
+        0.7622776434880142,
+        -0.20340614876524724,
+        0.825
+      ],
+      "b_m": [
+        0.6361388217440072,
+        -0.2,
+        0.8099999999999999
+      ],
+      "radius_m": 0.0025,
+      "length_m": 0.12707322377423727
+    },
+    "850": {
+      "id": 850,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "fruit_branch",
+      "a_m": [
+        0.6361388217440072,
+        -0.2,
+        0.8099999999999999
+      ],
+      "b_m": [
+        0.51,
+        -0.2,
+        0.76945
+      ],
+      "radius_m": 0.0018,
+      "length_m": 0.13249643335186953
+    },
+    "851": {
+      "id": 851,
+      "label": 1,
+      "category": "tomato",
+      "target_name": "B",
+      "center_m": [
+        0.51,
+        0.2,
+        0.72
+      ],
+      "radius_m": 0.037
+    },
+    "852": {
+      "id": 852,
+      "label": 8,
+      "category": "harvest_attachment",
+      "subtype": "mesh"
+    },
+    "853": {
+      "id": 853,
+      "label": 8,
+      "category": "harvest_attachment",
+      "subtype": "fruit_stem",
+      "a_m": [
+        0.51,
+        0.2,
+        0.75145
+      ],
+      "b_m": [
+        0.51,
+        0.2,
+        0.76945
+      ],
+      "radius_m": 0.0022,
+      "length_m": 0.018000000000000016
+    },
+    "854": {
+      "id": 854,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "fruit_branch",
+      "a_m": [
+        0.7637650824918504,
+        0.1965938512347528,
+        0.825
+      ],
+      "b_m": [
+        0.6368825412459251,
+        0.2,
+        0.8099999999999999
+      ],
+      "radius_m": 0.0025,
+      "length_m": 0.12781150622082083
+    },
+    "855": {
+      "id": 855,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "fruit_branch",
+      "a_m": [
+        0.6368825412459251,
+        0.2,
+        0.8099999999999999
+      ],
+      "b_m": [
+        0.51,
+        0.2,
+        0.76945
+      ],
+      "radius_m": 0.0018,
+      "length_m": 0.13320466122859173
+    },
+    "856": {
+      "id": 856,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "branch",
+      "a_m": [
+        0.7639999286597533,
+        0.19771061629591183,
+        0.85
+      ],
+      "b_m": [
+        0.425,
+        0.08300000000000002,
+        0.8
+      ],
+      "radius_m": 0.002,
+      "length_m": 0.36135782421625484
+    },
+    "857": {
+      "id": 857,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "branch",
+      "a_m": [
+        0.425,
+        0.08300000000000002,
+        0.8
+      ],
+      "b_m": [
+        0.425,
+        0.10500000000000001,
+        0.755
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.05008991914547281
+    },
+    "858": {
+      "id": 858,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "branch",
+      "a_m": [
+        0.425,
+        0.10500000000000001,
+        0.755
+      ],
+      "b_m": [
+        0.425,
+        0.13125,
+        0.7535000000000001
+      ],
+      "radius_m": 0.0016,
+      "length_m": 0.02629282221443715
+    },
+    "859": {
+      "id": 859,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "branch",
+      "a_m": [
+        0.425,
+        0.13125,
+        0.7535000000000001
+      ],
+      "b_m": [
+        0.425,
+        0.1575,
+        0.752
+      ],
+      "radius_m": 0.0016,
+      "length_m": 0.026292822214437156
+    },
+    "860": {
+      "id": 860,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "branch",
+      "a_m": [
+        0.425,
+        0.1575,
+        0.752
+      ],
+      "b_m": [
+        0.425,
+        0.18375000000000002,
+        0.7505000000000001
+      ],
+      "radius_m": 0.0016,
+      "length_m": 0.026292822214437177
+    },
+    "861": {
+      "id": 861,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "branch",
+      "a_m": [
+        0.425,
+        0.18375000000000002,
+        0.7505000000000001
+      ],
+      "b_m": [
+        0.425,
+        0.21000000000000002,
+        0.749
+      ],
+      "radius_m": 0.0016,
+      "length_m": 0.026292822214437156
+    },
+    "862": {
+      "id": 862,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "863": {
+      "id": 863,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "864": {
+      "id": 864,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "865": {
+      "id": 865,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "866": {
+      "id": 866,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "867": {
+      "id": 867,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "868": {
+      "id": 868,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "869": {
+      "id": 869,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "870": {
+      "id": 870,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "871": {
+      "id": 871,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "872": {
+      "id": 872,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "873": {
+      "id": 873,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "874": {
+      "id": 874,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "875": {
+      "id": 875,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "876": {
+      "id": 876,
+      "label": 1,
+      "category": "tomato",
+      "target_name": "C",
+      "center_m": [
+        0.7,
+        -0.2,
+        0.46
+      ],
+      "radius_m": 0.038
+    },
+    "877": {
+      "id": 877,
+      "label": 8,
+      "category": "harvest_attachment",
+      "subtype": "mesh"
+    },
+    "878": {
+      "id": 878,
+      "label": 8,
+      "category": "harvest_attachment",
+      "subtype": "fruit_stem",
+      "a_m": [
+        0.7,
+        -0.2,
+        0.4923
+      ],
+      "b_m": [
+        0.7,
+        -0.2,
+        0.5103
+      ],
+      "radius_m": 0.0022,
+      "length_m": 0.01799999999999996
+    },
+    "879": {
+      "id": 879,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "fruit_branch",
+      "a_m": [
+        0.7461337429753364,
+        -0.20508642627743637,
+        0.5650000000000001
+      ],
+      "b_m": [
+        0.7230668714876682,
+        -0.2,
+        0.55
+      ],
+      "radius_m": 0.0025,
+      "length_m": 0.027981284682880345
+    },
+    "880": {
+      "id": 880,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "fruit_branch",
+      "a_m": [
+        0.7230668714876682,
+        -0.2,
+        0.55
+      ],
+      "b_m": [
+        0.7,
+        -0.2,
+        0.5103
+      ],
+      "radius_m": 0.0018,
+      "length_m": 0.04591481852548924
+    },
+    "881": {
+      "id": 881,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "branch",
+      "a_m": [
+        0.7467021019020661,
+        -0.20584605732049566,
+        0.5900000000000001
+      ],
+      "b_m": [
+        0.54,
+        -0.31700000000000006,
+        0.54
+      ],
+      "radius_m": 0.002,
+      "length_m": 0.2399603256872491
+    },
+    "882": {
+      "id": 882,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "branch",
+      "a_m": [
+        0.54,
+        -0.31700000000000006,
+        0.54
+      ],
+      "b_m": [
+        0.54,
+        -0.29500000000000004,
+        0.495
+      ],
+      "radius_m": 0.0017,
+      "length_m": 0.050089919145472825
+    },
+    "883": {
+      "id": 883,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "branch",
+      "a_m": [
+        0.54,
+        -0.29500000000000004,
+        0.495
+      ],
+      "b_m": [
+        0.54,
+        -0.26875000000000004,
+        0.4935
+      ],
+      "radius_m": 0.0016,
+      "length_m": 0.026292822214437152
+    },
+    "884": {
+      "id": 884,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "branch",
+      "a_m": [
+        0.54,
+        -0.26875000000000004,
+        0.4935
+      ],
+      "b_m": [
+        0.54,
+        -0.24250000000000005,
+        0.492
+      ],
+      "radius_m": 0.0016,
+      "length_m": 0.026292822214437152
+    },
+    "885": {
+      "id": 885,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "branch",
+      "a_m": [
+        0.54,
+        -0.24250000000000005,
+        0.492
+      ],
+      "b_m": [
+        0.54,
+        -0.21625000000000005,
+        0.4905
+      ],
+      "radius_m": 0.0016,
+      "length_m": 0.026292822214437152
+    },
+    "886": {
+      "id": 886,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "branch",
+      "a_m": [
+        0.54,
+        -0.21625000000000005,
+        0.4905
+      ],
+      "b_m": [
+        0.54,
+        -0.19000000000000006,
+        0.489
+      ],
+      "radius_m": 0.0016,
+      "length_m": 0.026292822214437152
+    },
+    "887": {
+      "id": 887,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "888": {
+      "id": 888,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "889": {
+      "id": 889,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "890": {
+      "id": 890,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "891": {
+      "id": 891,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "892": {
+      "id": 892,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "893": {
+      "id": 893,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "894": {
+      "id": 894,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "895": {
+      "id": 895,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "896": {
+      "id": 896,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "897": {
+      "id": 897,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "898": {
+      "id": 898,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "899": {
+      "id": 899,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "leaflet"
+    },
+    "900": {
+      "id": 900,
+      "label": 2,
+      "category": "flexible",
+      "subtype": "mesh"
+    },
+    "901": {
+      "id": 901,
+      "label": 1,
+      "category": "tomato",
+      "target_name": "D",
+      "center_m": [
+        0.7,
+        0.2,
+        0.46
+      ],
+      "radius_m": 0.038
+    },
+    "902": {
+      "id": 902,
+      "label": 8,
+      "category": "harvest_attachment",
+      "subtype": "mesh"
+    },
+    "903": {
+      "id": 903,
+      "label": 8,
+      "category": "harvest_attachment",
+      "subtype": "fruit_stem",
+      "a_m": [
+        0.7,
+        0.2,
+        0.4923
+      ],
+      "b_m": [
+        0.7,
+        0.2,
+        0.5103
+      ],
+      "radius_m": 0.0022,
+      "length_m": 0.01799999999999996
+    },
+    "904": {
+      "id": 904,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "fruit_branch",
+      "a_m": [
+        0.7474355979460745,
+        0.19491357372256365,
+        0.5650000000000001
+      ],
+      "b_m": [
+        0.7237177989730372,
+        0.2,
+        0.55
+      ],
+      "radius_m": 0.0025,
+      "length_m": 0.0285202685892192
+    },
+    "905": {
+      "id": 905,
+      "label": 6,
+      "category": "semi_flexible",
+      "subtype": "fruit_branch",
+      "a_m": [
+        0.7237177989730372,
+        0.2,
+        0.55
+      ],
+      "b_m": [
+        0.7,
+        0.2,
+        0.5103
+      ],
+      "radius_m": 0.0018,
+      "length_m": 0.04624525908809911
+    },
+    "0": {
+      "id": 0,
+      "label": 4,
+      "category": "ground_planter_basket",
+      "subtype": "ground_or_planter"
+    },
+    "1": {
+      "id": 1,
+      "label": 4,
+      "category": "ground_planter_basket",
+      "subtype": "ground_or_planter"
+    },
+    "906": {
+      "id": 906,
+      "label": 4,
+      "category": "ground_planter_basket",
+      "subtype": "harvest_basket"
+    },
+    "907": {
+      "id": 907,
+      "label": 4,
+      "category": "ground_planter_basket",
+      "subtype": "harvest_basket"
+    },
+    "908": {
+      "id": 908,
+      "label": 4,
+      "category": "ground_planter_basket",
+      "subtype": "harvest_basket"
+    },
+    "909": {
+      "id": 909,
+      "label": 4,
+      "category": "ground_planter_basket",
+      "subtype": "harvest_basket"
+    },
+    "910": {
+      "id": 910,
+      "label": 4,
+      "category": "ground_planter_basket",
+      "subtype": "harvest_basket"
+    },
+    "2": {
+      "id": 2,
+      "label": 0,
+      "category": "unknown"
+    },
+    "3": {
+      "id": 3,
+      "label": 0,
+      "category": "unknown"
+    },
+    "4": {
+      "id": 4,
+      "label": 0,
+      "category": "unknown"
+    },
+    "5": {
+      "id": 5,
+      "label": 0,
+      "category": "unknown"
+    },
+    "6": {
+      "id": 6,
+      "label": 0,
+      "category": "unknown"
+    },
+    "911": {
+      "id": 911,
+      "label": 5,
+      "category": "robot",
+      "subtype": "robot"
+    }
+  },
+  "generation_stats": {
+    "ties_created": 4,
+    "ties_adjusted": 2,
+    "ties_skipped": 0,
+    "rods_checked": 292,
+    "rods_rejected": 1,
+    "leaves_checked": 294,
+    "leaves_rejected": 0
+  },
+  "fruit_geometry_check": {
+    "checked_pairs": 1196,
+    "overlap_candidates": 0,
+    "violations": []
+  }
+}
