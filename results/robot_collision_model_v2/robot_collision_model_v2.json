@@ -1,0 +1,233 @@
+{
+    "robot": "TM5-900",
+    "model_version": "V2",
+    "source_urdf": "/home/hikaru/tm5_slam/models/tm5-900_fixed.urdf",
+    "coordinate_frame": "link_local",
+    "geometry_margin_m": 0.002,
+    "reference_self_margin_m": 0.003,
+    "v1_capsule_count": 7,
+    "capsule_count": 7,
+    "capsules": [
+        {
+            "id": "link_0_00_00",
+            "link_name": "link_0",
+            "coordinate_frame": "link_local",
+            "endpoint_a_m": [
+                0.0,
+                0.0,
+                0.03046721290247362
+            ],
+            "endpoint_b_m": [
+                0.0,
+                0.0,
+                0.03046721290247362
+            ],
+            "radius_m": 0.09559792633621292,
+            "axis_length_m": 0.0,
+            "triangle_count": 484,
+            "volume_m3": 0.0036596034211734425,
+            "margin_m": 0.002
+        },
+        {
+            "id": "link_1_00_00",
+            "link_name": "link_1",
+            "coordinate_frame": "link_local",
+            "endpoint_a_m": [
+                0.0,
+                -0.030725625442224628,
+                -0.04318760892637001
+            ],
+            "endpoint_b_m": [
+                0.0,
+                -0.02780314935581596,
+                0.043515763172083076
+            ],
+            "radius_m": 0.10154163345351742,
+            "axis_length_m": 0.08675261148644715,
+            "triangle_count": 124,
+            "volume_m3": 0.007195612669363787,
+            "margin_m": 0.002
+        },
+        {
+            "id": "link_2_00_00",
+            "link_name": "link_2",
+            "coordinate_frame": "link_local",
+            "endpoint_a_m": [
+                0.42337500024782293,
+                9.103353736283676e-21,
+                -0.14760000108914711
+            ],
+            "endpoint_b_m": [
+                0.005624997427421813,
+                -9.1033539514163e-21,
+                -0.14760000110430382
+            ],
+            "radius_m": 0.1068831005369596,
+            "axis_length_m": 0.4177500028204011,
+            "triangle_count": 316,
+            "volume_m3": 0.02010750566568589,
+            "margin_m": 0.002
+        },
+        {
+            "id": "link_3_00_00",
+            "link_name": "link_3",
+            "coordinate_frame": "link_local",
+            "endpoint_a_m": [
+                0.42991388641457545,
+                0.00045422003754034645,
+                -0.01101548798690477
+            ],
+            "endpoint_b_m": [
+                2.782774509034469e-05,
+                -0.0013459349897478688,
+                -0.0394772591469264
+            ],
+            "radius_m": 0.07759620796909548,
+            "axis_length_m": 0.43083098358181215,
+            "triangle_count": 826,
+            "volume_m3": 0.010106715109481648,
+            "margin_m": 0.002
+        },
+        {
+            "id": "link_4_00_00",
+            "link_name": "link_4",
+            "coordinate_frame": "link_local",
+            "endpoint_a_m": [
+                0.0,
+                0.03256832999850574,
+                0.020034230853176183
+            ],
+            "endpoint_b_m": [
+                0.0,
+                -0.03255249296483801,
+                0.02198386575587251
+            ],
+            "radius_m": 0.07579113703208806,
+            "axis_length_m": 0.0651500012254564,
+            "triangle_count": 124,
+            "volume_m3": 0.0029993725459317366,
+            "margin_m": 0.002
+        },
+        {
+            "id": "link_5_00_00",
+            "link_name": "link_5",
+            "coordinate_frame": "link_local",
+            "endpoint_a_m": [
+                -0.000561559424818209,
+                0.002738756051774746,
+                0.016288594494037453
+            ],
+            "endpoint_b_m": [
+                -0.0005359008993865451,
+                -0.005229296221651098,
+                0.017709754696989637
+            ],
+            "radius_m": 0.08182195494827839,
+            "axis_length_m": 0.008093837885356314,
+            "triangle_count": 7094,
+            "volume_m3": 0.0024647865025986195,
+            "margin_m": 0.002
+        },
+        {
+            "id": "link_6_00_00",
+            "link_name": "link_6",
+            "coordinate_frame": "link_local",
+            "endpoint_a_m": [
+                -0.001157075967859327,
+                0.013486581182939689,
+                -0.023883612476263222
+            ],
+            "endpoint_b_m": [
+                -0.000315766330909278,
+                0.07409577102228862,
+                -0.002920555704431366
+            ],
+            "radius_m": 0.06744525599487398,
+            "axis_length_m": 0.06413759774193689,
+            "triangle_count": 6898,
+            "volume_m3": 0.0022016869305204133,
+            "margin_m": 0.002
+        }
+    ],
+    "link_summaries": [
+        {
+            "link_name": "link_0",
+            "collision_index": 0,
+            "capsule_count": 1,
+            "coverage_percent": 100.0,
+            "outside_triangles": 0,
+            "sum_capsule_volume_m3": 0.0036596034211734425
+        },
+        {
+            "link_name": "link_1",
+            "collision_index": 0,
+            "capsule_count": 1,
+            "coverage_percent": 100.0,
+            "outside_triangles": 0,
+            "sum_capsule_volume_m3": 0.007195612669363787
+        },
+        {
+            "link_name": "link_2",
+            "collision_index": 0,
+            "capsule_count": 1,
+            "coverage_percent": 100.0,
+            "outside_triangles": 0,
+            "sum_capsule_volume_m3": 0.02010750566568589
+        },
+        {
+            "link_name": "link_3",
+            "collision_index": 0,
+            "capsule_count": 1,
+            "coverage_percent": 100.0,
+            "outside_triangles": 0,
+            "sum_capsule_volume_m3": 0.010106715109481648
+        },
+        {
+            "link_name": "link_4",
+            "collision_index": 0,
+            "capsule_count": 1,
+            "coverage_percent": 100.0,
+            "outside_triangles": 0,
+            "sum_capsule_volume_m3": 0.0029993725459317366
+        },
+        {
+            "link_name": "link_5",
+            "collision_index": 0,
+            "capsule_count": 1,
+            "coverage_percent": 100.0,
+            "outside_triangles": 0,
+            "sum_capsule_volume_m3": 0.0024647865025986195
+        },
+        {
+            "link_name": "link_6",
+            "collision_index": 0,
+            "capsule_count": 1,
+            "coverage_percent": 100.0,
+            "outside_triangles": 0,
+            "sum_capsule_volume_m3": 0.0022016869305204133
+        }
+    ],
+    "home_statistics": {
+        "tested_pairs": 15,
+        "reference_clear_pairs": 15,
+        "v1_false_positives": 3,
+        "v2_false_positives": 3,
+        "v1_false_negatives": 0,
+        "v2_false_negatives": 0,
+        "v1_false_positive_rate": 20.0,
+        "v2_false_positive_rate": 20.0
+    },
+    "all_pose_statistics": {
+        "tested_pairs": 345,
+        "reference_clear_pairs": 345,
+        "v1_false_positives": 71,
+        "v2_false_positives": 69,
+        "v1_false_negatives": 0,
+        "v2_false_negatives": 0,
+        "v1_false_positive_rate": 20.579710144927535,
+        "v2_false_positive_rate": 20.0
+    },
+    "adjacent_pairs_validated": false,
+    "camera_attachment_validated": false,
+    "motion_safety_validated": false
+}

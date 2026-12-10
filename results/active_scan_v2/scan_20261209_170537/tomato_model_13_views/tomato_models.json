@@ -1,0 +1,184 @@
+{
+    "coordinate_frame": "robot_base",
+    "source_scan": "/home/hikaru/tomato_mobile_mpc/results/active_scan_v2/scan_20261209_170537",
+    "num_scans": 13,
+    "semantic_source": "PyBullet ideal object ID masks",
+    "voxel_size_m": 0.003,
+    "model_assumptions": {
+        "axis_aligned": true,
+        "min_radius_m": 0.015,
+        "max_radius_m": 0.075,
+        "shape_prior_weight": 0.05
+    },
+    "fruit_count": 4,
+    "tomatoes": [
+        {
+            "id": "T1",
+            "type": "ellipsoid",
+            "center_m": [
+                0.510212347830345,
+                -0.20033215282221073,
+                0.7203268987624304
+            ],
+            "semi_axes_m": [
+                0.036716028968743944,
+                0.03675620387468719,
+                0.03220075626700163
+            ],
+            "diameters_m": [
+                0.07343205793748789,
+                0.07351240774937438,
+                0.06440151253400327
+            ],
+            "orientation_rpy_rad": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "approach_point_m": [
+                0.428496318861601,
+                -0.20033215282221073,
+                0.7203268987624304
+            ],
+            "approach_validated": false,
+            "num_points": 1790,
+            "fit_rmse_m": 0.0005748162165367575,
+            "fit_mae_m": 0.0004567124451410546,
+            "condition_number": 4.86971581579148,
+            "observed_extent_ratio": [
+                0.8264459332225297,
+                1.015923625353775,
+                1.000281062524038
+            ],
+            "at_size_bound": false,
+            "optimizer_success": true,
+            "quality": "PASS"
+        },
+        {
+            "id": "T2",
+            "type": "ellipsoid",
+            "center_m": [
+                0.5107902835700274,
+                0.20010834501685926,
+                0.7202816597614766
+            ],
+            "semi_axes_m": [
+                0.03713611144640682,
+                0.03731835856802258,
+                0.032413673204015156
+            ],
+            "diameters_m": [
+                0.07427222289281364,
+                0.07463671713604517,
+                0.06482734640803031
+            ],
+            "orientation_rpy_rad": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "approach_point_m": [
+                0.4286541721236206,
+                0.20010834501685926,
+                0.7202816597614766
+            ],
+            "approach_validated": false,
+            "num_points": 1699,
+            "fit_rmse_m": 0.0006356324431361965,
+            "fit_mae_m": 0.0004916043357620945,
+            "condition_number": 4.400937528951882,
+            "observed_extent_ratio": [
+                0.8458175193083342,
+                1.027344020235374,
+                1.0134437542349715
+            ],
+            "at_size_bound": false,
+            "optimizer_success": true,
+            "quality": "PASS"
+        },
+        {
+            "id": "T3",
+            "type": "ellipsoid",
+            "center_m": [
+                0.700751529274252,
+                -0.19999573582169175,
+                0.46025566393078987
+            ],
+            "semi_axes_m": [
+                0.03822781131087422,
+                0.03839073378409983,
+                0.03301938644752361
+            ],
+            "diameters_m": [
+                0.07645562262174845,
+                0.07678146756819966,
+                0.06603877289504723
+            ],
+            "orientation_rpy_rad": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "approach_point_m": [
+                0.6175237179633778,
+                -0.19999573582169175,
+                0.46025566393078987
+            ],
+            "approach_validated": false,
+            "num_points": 1481,
+            "fit_rmse_m": 0.0006555325090973788,
+            "fit_mae_m": 0.0005146252727336872,
+            "condition_number": 6.154325315747477,
+            "observed_extent_ratio": [
+                0.8099763575398512,
+                1.0234427280951086,
+                0.9845782851697694
+            ],
+            "at_size_bound": false,
+            "optimizer_success": true,
+            "quality": "PASS"
+        },
+        {
+            "id": "T4",
+            "type": "ellipsoid",
+            "center_m": [
+                0.7010222662477754,
+                0.20027131279510105,
+                0.4601592711585049
+            ],
+            "semi_axes_m": [
+                0.0384451437929393,
+                0.038475854870839925,
+                0.033313816486416875
+            ],
+            "diameters_m": [
+                0.0768902875858786,
+                0.07695170974167985,
+                0.06662763297283375
+            ],
+            "orientation_rpy_rad": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "approach_point_m": [
+                0.6175771224548361,
+                0.20027131279510105,
+                0.4601592711585049
+            ],
+            "approach_validated": false,
+            "num_points": 1619,
+            "fit_rmse_m": 0.0007376421823644569,
+            "fit_mae_m": 0.0005891915900272877,
+            "condition_number": 5.950188108780549,
+            "observed_extent_ratio": [
+                0.8448088637420684,
+                1.022036323631297,
+                1.0135386715203742
+            ],
+            "at_size_bound": false,
+            "optimizer_success": true,
+            "quality": "PASS"
+        }
+    ]
+}

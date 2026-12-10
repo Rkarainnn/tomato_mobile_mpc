@@ -1,0 +1,17 @@
+{
+    "region_count": 731,
+    "represented_leaf_voxels": 177605,
+    "valid_normal_count": 325,
+    "uncertain_normal_count": 406,
+    "sparse_region_count": 137,
+    "mean_observed_occupancy": 0.03037021203830369,
+    "max_observed_occupancy": 0.183,
+    "mean_planarity": 0.2930652984875443,
+    "mean_stiffness_N_per_m": 15.412440150478796,
+    "min_stiffness_N_per_m": 5.04375,
+    "max_stiffness_N_per_m": 40.0,
+    "mean_reference_force_N": 0.4623732045143638,
+    "max_reference_force_N": 1.2,
+    "below_reference_threshold_count": 674,
+    "above_reference_threshold_count": 57
+}

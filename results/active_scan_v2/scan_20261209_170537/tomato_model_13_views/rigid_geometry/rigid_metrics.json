@@ -1,0 +1,8 @@
+{
+    "rigid_points": 11455,
+    "segment_count": 8,
+    "covered_points": 11455,
+    "uncovered_points": 0,
+    "observed_coverage": 1.0,
+    "outside_rmse_m": 0.0
+}

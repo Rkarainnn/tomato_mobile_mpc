@@ -1,0 +1,122 @@
+{
+    "robot": "TM5-900",
+    "coordinate_frame": "robot_base",
+    "source": "/home/hikaru/tomato_mobile_mpc/results/active_scan_v2/scan_20261209_170537/tomato_model_13_views",
+    "robot_model": "/home/hikaru/tomato_mobile_mpc/results/robot_collision_model_v2/robot_collision_model_v2.json",
+    "robot_capsules": 7,
+    "segment_samples": 33,
+    "tested_configurations": 6,
+    "tested_distance_pairs": 80430,
+    "distance_bound_violations": 0,
+    "maximum_conservatism_mm": 6.73273411808184,
+    "maximum_gradient_error": 2.03087602290708e-10,
+    "finite_gradients": true,
+    "distance_validation_passed": true,
+    "external_safety_margin_m": 0.02,
+    "self_reference_margin_m": 0.003,
+    "ground_reference_margin_m": 0.02,
+    "local_distance_m": 0.15,
+    "soft_contact_test": {
+        "synthetic_test": true,
+        "maximum_force_proxy_N": 1.3689481191942712,
+        "cost": 2.093637909662547,
+        "gradient_finite": true,
+        "gradient_norm": 10.494680825138019
+    },
+    "home_summary": {
+        "nearest": {
+            "Rigid": {
+                "pose": "home",
+                "category": "Rigid",
+                "link": "link_6",
+                "obstacle": "R05",
+                "symbolic_mm": 349.12287701848345,
+                "exact_mm": 350.12602698215926,
+                "conservatism_mm": 1.0031499636758423,
+                "upper_bound_violation": false
+            },
+            "Tomato": {
+                "pose": "home",
+                "category": "Tomato",
+                "link": "link_6",
+                "obstacle": "T1",
+                "symbolic_mm": 248.18993401584694,
+                "exact_mm": 248.190934014428,
+                "conservatism_mm": 0.0009999985810527079,
+                "upper_bound_violation": false
+            },
+            "Soft": {
+                "pose": "home",
+                "category": "Soft",
+                "link": "link_6",
+                "obstacle": "L0002",
+                "symbolic_mm": 332.1154900255074,
+                "exact_mm": 333.11863998909877,
+                "conservatism_mm": 1.0031499635912988,
+                "upper_bound_violation": false
+            },
+            "Unclassified": {
+                "pose": "home",
+                "category": "Unclassified",
+                "link": "link_6",
+                "obstacle": "UC0009",
+                "symbolic_mm": 197.27558612041312,
+                "exact_mm": 198.278736083371,
+                "conservatism_mm": 1.003149962957861,
+                "upper_bound_violation": false
+            }
+        },
+        "local_pairs": 0,
+        "total_pairs": 13405,
+        "maximum_force_proxy_N": 0.0,
+        "ground_results": [
+            {
+                "link": "link_0",
+                "distance_mm": -65.1307134337393,
+                "mounting_review_required": true
+            },
+            {
+                "link": "link_1",
+                "distance_mm": 0.4707576201125607,
+                "mounting_review_required": false
+            },
+            {
+                "link": "link_2",
+                "distance_mm": 42.294374587929426,
+                "mounting_review_required": false
+            },
+            {
+                "link": "link_3",
+                "distance_mm": 371.92409754288786,
+                "mounting_review_required": false
+            },
+            {
+                "link": "link_4",
+                "distance_mm": 640.7028296051783,
+                "mounting_review_required": false
+            },
+            {
+                "link": "link_5",
+                "distance_mm": 742.8306084089014,
+                "mounting_review_required": false
+            },
+            {
+                "link": "link_6",
+                "distance_mm": 712.5131251331982,
+                "mounting_review_required": false
+            }
+        ]
+    },
+    "evaluation_time_ms": {
+        "Rigid clearance (7 links)": 0.04047841400006291,
+        "Tomato clearance (7 links)": 0.015207954999823414,
+        "Soft clearance (7 links)": 0.027391099999931612,
+        "Soft contact + cost": 0.029669751000028555,
+        "Soft cost gradient": 0.0436860299998898
+    },
+    "self_collision_checked": false,
+    "occupancy_checked": false,
+    "camera_attachment_validated": false,
+    "physical_contact_calibrated": false,
+    "motion_safety_validated": false
+}

@@ -1,0 +1,125 @@
+{
+    "coordinate_frame": "robot_base",
+    "source_map": "/home/hikaru/tomato_mobile_mpc/results/active_scan_v2/scan_20261209_170537/occupancy_13_views_10mm/occupancy_map.npz",
+    "num_scans": 13,
+    "resolution_m": 0.01,
+    "shape": [
+        200,
+        140,
+        125
+    ],
+    "prior_min_m": [
+        -0.85,
+        -0.7,
+        0.0
+    ],
+    "prior_max_m": [
+        0.4,
+        0.7,
+        1.2
+    ],
+    "boundary_margin_m": 0.01,
+    "ground_margin_m": 0.02,
+    "obstacle_margin_m": 0.02,
+    "prior_workspace_verified": false,
+    "prior_is_confirmed_free": false,
+    "motion_safety_validated": false,
+    "observed_conflicts": 0,
+    "prior_candidate_voxels": 1896890,
+    "occupied_preserved": true,
+    "outside_map_state": "Unknown",
+    "state_codes": {
+        "0": "Unknown",
+        "1": "Observed Free",
+        "2": "Soft",
+        "3": "Tomato",
+        "4": "Unclassified",
+        "5": "Rigid",
+        "6": "Ground / Planter",
+        "7": "Prior Candidate"
+    },
+    "before": {
+        "Unknown": {
+            "voxels": 3272212,
+            "percentage": 93.49177142857143,
+            "volume_m3": 3.2722120000000006
+        },
+        "Observed Free": {
+            "voxels": 185702,
+            "percentage": 5.305771428571428,
+            "volume_m3": 0.18570200000000003
+        },
+        "Soft": {
+            "voxels": 17081,
+            "percentage": 0.4880285714285715,
+            "volume_m3": 0.017081000000000002
+        },
+        "Tomato": {
+            "voxels": 535,
+            "percentage": 0.015285714285714286,
+            "volume_m3": 0.0005350000000000001
+        },
+        "Unclassified": {
+            "voxels": 14214,
+            "percentage": 0.4061142857142857,
+            "volume_m3": 0.014214000000000003
+        },
+        "Rigid": {
+            "voxels": 1646,
+            "percentage": 0.047028571428571427,
+            "volume_m3": 0.0016460000000000003
+        },
+        "Ground / Planter": {
+            "voxels": 8610,
+            "percentage": 0.246,
+            "volume_m3": 0.008610000000000001
+        },
+        "Prior Candidate": {
+            "voxels": 0,
+            "percentage": 0.0,
+            "volume_m3": 0.0
+        }
+    },
+    "after": {
+        "Unknown": {
+            "voxels": 1375322,
+            "percentage": 39.294914285714285,
+            "volume_m3": 1.3753220000000002
+        },
+        "Observed Free": {
+            "voxels": 185702,
+            "percentage": 5.305771428571428,
+            "volume_m3": 0.18570200000000003
+        },
+        "Soft": {
+            "voxels": 17081,
+            "percentage": 0.4880285714285715,
+            "volume_m3": 0.017081000000000002
+        },
+        "Tomato": {
+            "voxels": 535,
+            "percentage": 0.015285714285714286,
+            "volume_m3": 0.0005350000000000001
+        },
+        "Unclassified": {
+            "voxels": 14214,
+            "percentage": 0.4061142857142857,
+            "volume_m3": 0.014214000000000003
+        },
+        "Rigid": {
+            "voxels": 1646,
+            "percentage": 0.047028571428571427,
+            "volume_m3": 0.0016460000000000003
+        },
+        "Ground / Planter": {
+            "voxels": 8610,
+            "percentage": 0.246,
+            "volume_m3": 0.008610000000000001
+        },
+        "Prior Candidate": {
+            "voxels": 1896890,
+            "percentage": 54.19685714285715,
+            "volume_m3": 1.8968900000000004
+        }
+    }
+}

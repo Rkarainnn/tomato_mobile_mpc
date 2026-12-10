@@ -1,0 +1,43 @@
+{
+    "width": 640,
+    "height": 480,
+    "vertical_fov_deg": 60.0,
+    "near_m": 0.05,
+    "far_m": 3.0,
+    "T_flange_camera": [
+        [
+            -0.3921967962797452,
+            0.40251984248901945,
+            0.8271393167964627,
+            0.0
+        ],
+        [
+            0.3298682173235455,
+            -0.777836091141971,
+            0.5349373556938843,
+            0.0
+        ],
+        [
+            0.858701713162196,
+            0.4826476890233645,
+            0.17228632009743383,
+            0.08
+        ],
+        [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+        ]
+    ],
+    "coordinate_frame": "robot_base",
+    "semantic_source": "PyBullet object ID mask",
+    "classes": {
+        "0": "Unclassified",
+        "1": "Tomato",
+        "2": "Leaf",
+        "3": "Rigid Structure",
+        "4": "Ground and Planter",
+        "5": "Robot"
+    }
+}

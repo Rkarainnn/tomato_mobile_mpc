@@ -1,0 +1,241 @@
+{
+    "coordinate_frame": "robot_base",
+    "source_map": "/home/hikaru/tomato_mobile_mpc/results/active_scan_v2/scan_20261209_170537/tomato_model_13_views/semantic_map.npz",
+    "model_margin_m": 0.005,
+    "model_validated_for_motion": false,
+    "metrics": {
+        "rigid_points": 11455,
+        "segment_count": 8,
+        "covered_points": 11455,
+        "uncovered_points": 0,
+        "observed_coverage": 1.0,
+        "outside_rmse_m": 0.0
+    },
+    "capsules": [
+        {
+            "id": "R01",
+            "type": "capsule",
+            "endpoint_a_m": [
+                0.5983098401086032,
+                0.36891352605606237,
+                0.22005558007318
+            ],
+            "endpoint_b_m": [
+                0.5978001047516559,
+                0.36822618806154817,
+                1.1648417336036792
+            ],
+            "direction": [
+                -0.0005395243632237236,
+                -0.0007275061240220593,
+                0.9999995898240664
+            ],
+            "length_m": 0.9447865410592007,
+            "collision_radius_m": 0.0145343665716628,
+            "observed_radial_p95_m": 0.005986975498458573,
+            "observed_radial_max_m": 0.006936290360309483,
+            "axis_rmse_m": 0.0038273409635748595,
+            "linearity": 0.9998339414383374,
+            "orientation": "Z-direction",
+            "num_points": 2569,
+            "quality": "PASS"
+        },
+        {
+            "id": "R02",
+            "type": "capsule",
+            "endpoint_a_m": [
+                0.5977920263685084,
+                -0.37033179157300533,
+                0.22124725108323268
+            ],
+            "endpoint_b_m": [
+                0.5975543248315451,
+                -0.3709765110603763,
+                1.163239753563625
+            ],
+            "direction": [
+                -0.0002523390293405,
+                -0.0006844208570062625,
+                0.999999733946517
+            ],
+            "length_m": 0.9419927531008453,
+            "collision_radius_m": 0.01455849354909745,
+            "observed_radial_p95_m": 0.00556424856726344,
+            "observed_radial_max_m": 0.006960417337744135,
+            "axis_rmse_m": 0.0038259426658831105,
+            "linearity": 0.9998277199227347,
+            "orientation": "Z-direction",
+            "num_points": 2245,
+            "quality": "PASS"
+        },
+        {
+            "id": "R03",
+            "type": "capsule",
+            "endpoint_a_m": [
+                0.5983522159813648,
+                -0.36489593176822976,
+                1.1571820350478714
+            ],
+            "endpoint_b_m": [
+                0.5982104768435142,
+                0.3621875879464403,
+                1.1584435851114203
+            ],
+            "direction": [
+                -0.0001949417335985541,
+                0.999998475746235,
+                0.0017350800924789125
+            ],
+            "length_m": 0.7270846279761519,
+            "collision_radius_m": 0.014578859358828588,
+            "observed_radial_p95_m": 0.00619536364942016,
+            "observed_radial_max_m": 0.006980783147475271,
+            "axis_rmse_m": 0.003942800506626304,
+            "linearity": 0.9996946909823262,
+            "orientation": "Y-direction",
+            "num_points": 1886,
+            "quality": "PASS"
+        },
+        {
+            "id": "R04",
+            "type": "capsule",
+            "endpoint_a_m": [
+                0.7630005552318412,
+                -0.3748764249875472,
+                1.1598174441889952
+            ],
+            "endpoint_b_m": [
+                0.7634942095341706,
+                0.37473467422950585,
+                1.1588077908298293
+            ],
+            "direction": [
+                0.0006585464756592398,
+                0.9999988760859736,
+                -0.0013469013805383204
+            ],
+            "length_m": 0.7496119417164286,
+            "collision_radius_m": 0.014535924419807958,
+            "observed_radial_p95_m": 0.005351300448910145,
+            "observed_radial_max_m": 0.006937848208454643,
+            "axis_rmse_m": 0.003285721053708065,
+            "linearity": 0.9998017123810479,
+            "orientation": "Y-direction",
+            "num_points": 1772,
+            "quality": "PASS"
+        },
+        {
+            "id": "R05",
+            "type": "capsule",
+            "endpoint_a_m": [
+                0.5995507250241253,
+                -0.3637772712299885,
+                0.8094486249517623
+            ],
+            "endpoint_b_m": [
+                0.5997474188169305,
+                0.36275802576697613,
+                0.8101083234123292
+            ],
+            "direction": [
+                0.0002707283532203841,
+                0.9999995511158362,
+                0.0009080056635450837
+            ],
+            "length_m": 0.7265356231273002,
+            "collision_radius_m": 0.012100207689777705,
+            "observed_radial_p95_m": 0.0036552988204141016,
+            "observed_radial_max_m": 0.004502131478424391,
+            "axis_rmse_m": 0.002589783941465091,
+            "linearity": 0.9998593764950987,
+            "orientation": "Y-direction",
+            "num_points": 1192,
+            "quality": "PASS"
+        },
+        {
+            "id": "R06",
+            "type": "capsule",
+            "endpoint_a_m": [
+                0.5991447665701659,
+                -0.3638688248292923,
+                0.46128587903052887
+            ],
+            "endpoint_b_m": [
+                0.5997569963717977,
+                0.36097268350293993,
+                0.4606552546146369
+            ],
+            "direction": [
+                0.0008446389238197929,
+                0.9999992648280628,
+                -0.0008700163346406133
+            ],
+            "length_m": 0.7248420412157598,
+            "collision_radius_m": 0.012293512891936136,
+            "observed_radial_p95_m": 0.003622947132560364,
+            "observed_radial_max_m": 0.004695436680582821,
+            "axis_rmse_m": 0.0021791271018136455,
+            "linearity": 0.9999082266094002,
+            "orientation": "Y-direction",
+            "num_points": 1146,
+            "quality": "PASS"
+        },
+        {
+            "id": "R07",
+            "type": "capsule",
+            "endpoint_a_m": [
+                0.6065463070673109,
+                0.3678457028749391,
+                1.158198851098045
+            ],
+            "endpoint_b_m": [
+                0.7573922716492597,
+                0.36810711683298225,
+                1.1586981468567412
+            ],
+            "direction": [
+                0.9999930204988793,
+                0.0017329739925665178,
+                0.003309947834831392
+            ],
+            "length_m": 0.15084701741887593,
+            "collision_radius_m": 0.014289016129881985,
+            "observed_radial_p95_m": 0.00603506725209756,
+            "observed_radial_max_m": 0.006690939918528671,
+            "axis_rmse_m": 0.003904522661660357,
+            "linearity": 0.9930404480248081,
+            "orientation": "X-direction",
+            "num_points": 425,
+            "quality": "PASS"
+        },
+        {
+            "id": "R08",
+            "type": "capsule",
+            "endpoint_a_m": [
+                0.6065132355992265,
+                -0.36921977650648563,
+                1.1574386484875665
+            ],
+            "endpoint_b_m": [
+                0.7566085390927235,
+                -0.37100537493067154,
+                1.1577810725241324
+            ],
+            "direction": [
+                0.9999266431956626,
+                -0.01189555833416881,
+                0.0022812100676268127
+            ],
+            "length_m": 0.15010631481306255,
+            "collision_radius_m": 0.013403654434797387,
+            "observed_radial_p95_m": 0.004429121798840405,
+            "observed_radial_max_m": 0.005805578223444072,
+            "axis_rmse_m": 0.002747704473282054,
+            "linearity": 0.9968412344535311,
+            "orientation": "X-direction",
+            "num_points": 217,
+            "quality": "PASS"
+        }
+    ],
+    "unresolved_rigid_boxes": []
+}

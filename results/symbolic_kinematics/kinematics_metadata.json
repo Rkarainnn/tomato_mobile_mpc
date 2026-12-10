@@ -1,0 +1,63 @@
+{
+    "robot": "TM5-900",
+    "coordinate_frame": "robot_base",
+    "source_urdf": "/home/hikaru/tm5_slam/models/tm5-900_fixed.urdf",
+    "collision_model": "/home/hikaru/tomato_mobile_mpc/results/robot_collision_model_v2/robot_collision_model_v2.json",
+    "joint_names": [
+        "joint_1",
+        "joint_2",
+        "joint_3",
+        "joint_4",
+        "joint_5",
+        "joint_6"
+    ],
+    "link_names": [
+        "link_0",
+        "link_1",
+        "link_2",
+        "link_3",
+        "link_4",
+        "link_5",
+        "link_6",
+        "base",
+        "flange"
+    ],
+    "flange_name": "flange",
+    "capsule_ids": [
+        "link_0_00_00",
+        "link_1_00_00",
+        "link_2_00_00",
+        "link_3_00_00",
+        "link_4_00_00",
+        "link_5_00_00",
+        "link_6_00_00"
+    ],
+    "capsule_radii_m": [
+        0.09559792633621292,
+        0.10154163345351742,
+        0.1068831005369596,
+        0.07759620796909548,
+        0.07579113703208806,
+        0.08182195494827839,
+        0.06744525599487398
+    ],
+    "tested_poses": 53,
+    "maximum_errors": {
+        "ee_error_m": 4.008240997468363e-08,
+        "max_link_error_m": 4.216423891310209e-08,
+        "max_rotation_error_rad": 5.247056942633881e-07,
+        "capsule_endpoint_error_m": 1.4127278982073353e-07,
+        "jacobian_max_error": 0.0003351438092192528,
+        "translation_jacobian_error": 2.764420291282571e-05,
+        "angular_jacobian_error": 0.0003351438092192528,
+        "capsule_jacobian_error": 1.955433592826239e-10
+    },
+    "mean_evaluation_time_ms": {
+        "End-effector FK": 0.010614969811363067,
+        "Geometric Jacobian": 0.011002964150812436,
+        "Capsule FK": 0.009813177358487251,
+        "Capsule Jacobian": 0.016668434905585734
+    },
+    "sampled_validation_passed": true,
+    "motion_safety_validated": false
+}
