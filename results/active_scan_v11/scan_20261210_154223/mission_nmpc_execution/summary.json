@@ -1,0 +1,171 @@
+{
+  "status": "NMPC_KINEMATIC_MISSION_PASS",
+  "controller": "path_constrained_nmpc",
+  "completed_targets": 4,
+  "optimized_steps": 901,
+  "duration_s": 90.10000000000001,
+  "mean_solver_ms": 6.668040081017802,
+  "max_solver_ms": 24.49798399993597,
+  "mean_validation_ms": 197.59369783352062,
+  "max_velocity_rad_s": 0.27999999999945635,
+  "max_acceleration_rad_s2": 0.7,
+  "physical_execution": false,
+  "physical_grasp_validated": false,
+  "physical_release_validated": false,
+  "events": [
+    {
+      "target": "T1",
+      "event": "VIRTUAL_GRASP",
+      "sample": 55,
+      "gap_mm": 1.999986797772492
+    },
+    {
+      "target": "T1",
+      "event": "VIRTUAL_RELEASE",
+      "sample": 177,
+      "drop_m": 0.16399978635464205
+    },
+    {
+      "target": "T2",
+      "event": "VIRTUAL_GRASP",
+      "sample": 273,
+      "gap_mm": 1.985119630092963
+    },
+    {
+      "target": "T2",
+      "event": "VIRTUAL_RELEASE",
+      "sample": 389,
+      "drop_m": 0.16399992774747132
+    },
+    {
+      "target": "T3",
+      "event": "VIRTUAL_GRASP",
+      "sample": 550,
+      "gap_mm": 1.9817308494437702
+    },
+    {
+      "target": "T3",
+      "event": "VIRTUAL_RELEASE",
+      "sample": 655,
+      "drop_m": 0.26899999744816516
+    },
+    {
+      "target": "T4",
+      "event": "VIRTUAL_GRASP",
+      "sample": 721,
+      "gap_mm": 1.9881687081628627
+    },
+    {
+      "target": "T4",
+      "event": "VIRTUAL_RELEASE",
+      "sample": 794,
+      "drop_m": 0.26900000174228755
+    }
+  ],
+  "phases": [
+    {
+      "target": "T1",
+      "phase": "APPROACH",
+      "start_sample": 0,
+      "end_sample": 55,
+      "duration_s": 5.5,
+      "status": "NMPC_PASS"
+    },
+    {
+      "target": "T1",
+      "phase": "EXTRACTION",
+      "start_sample": 55,
+      "end_sample": 67,
+      "duration_s": 1.2000000000000002,
+      "status": "NMPC_PASS"
+    },
+    {
+      "target": "T1",
+      "phase": "TRANSPORT",
+      "start_sample": 67,
+      "end_sample": 177,
+      "duration_s": 11.0,
+      "status": "NMPC_PASS"
+    },
+    {
+      "target": "T2",
+      "phase": "APPROACH",
+      "start_sample": 177,
+      "end_sample": 273,
+      "duration_s": 9.600000000000001,
+      "status": "NMPC_PASS"
+    },
+    {
+      "target": "T2",
+      "phase": "EXTRACTION",
+      "start_sample": 273,
+      "end_sample": 285,
+      "duration_s": 1.2000000000000002,
+      "status": "NMPC_PASS"
+    },
+    {
+      "target": "T2",
+      "phase": "TRANSPORT",
+      "start_sample": 285,
+      "end_sample": 389,
+      "duration_s": 10.4,
+      "status": "NMPC_PASS"
+    },
+    {
+      "target": "T3",
+      "phase": "APPROACH",
+      "start_sample": 389,
+      "end_sample": 550,
+      "duration_s": 16.1,
+      "status": "NMPC_PASS"
+    },
+    {
+      "target": "T3",
+      "phase": "EXTRACTION",
+      "start_sample": 550,
+      "end_sample": 574,
+      "duration_s": 2.4000000000000004,
+      "status": "NMPC_PASS"
+    },
+    {
+      "target": "T3",
+      "phase": "TRANSPORT",
+      "start_sample": 574,
+      "end_sample": 655,
+      "duration_s": 8.1,
+      "status": "NMPC_PASS"
+    },
+    {
+      "target": "T4",
+      "phase": "APPROACH",
+      "start_sample": 655,
+      "end_sample": 721,
+      "duration_s": 6.6000000000000005,
+      "status": "NMPC_PASS"
+    },
+    {
+      "target": "T4",
+      "phase": "EXTRACTION",
+      "start_sample": 721,
+      "end_sample": 745,
+      "duration_s": 2.4000000000000004,
+      "status": "NMPC_PASS"
+    },
+    {
+      "target": "T4",
+      "phase": "TRANSPORT",
+      "start_sample": 745,
+      "end_sample": 794,
+      "duration_s": 4.9,
+      "status": "NMPC_PASS"
+    },
+    {
+      "target": "MISSION",
+      "phase": "RETURN_HOME",
+      "start_sample": 794,
+      "end_sample": 901,
+      "duration_s": 10.700000000000001,
+      "status": "NMPC_PASS"
+    }
+  ]
+}

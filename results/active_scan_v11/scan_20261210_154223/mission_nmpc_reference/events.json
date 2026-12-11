@@ -1,0 +1,50 @@
+[
+  {
+    "sample": 76,
+    "target": "T1",
+    "event": "GRASP_REQUEST",
+    "cut_alpha": 1.0
+  },
+  {
+    "sample": 227,
+    "target": "T1",
+    "event": "RELEASE_REQUEST",
+    "planned_drop_m": 0.16399978635592435
+  },
+  {
+    "sample": 359,
+    "target": "T2",
+    "event": "GRASP_REQUEST",
+    "cut_alpha": 1.0
+  },
+  {
+    "sample": 507,
+    "target": "T2",
+    "event": "RELEASE_REQUEST",
+    "planned_drop_m": 0.16399992774698816
+  },
+  {
+    "sample": 712,
+    "target": "T3",
+    "event": "GRASP_REQUEST",
+    "cut_alpha": 0.6
+  },
+  {
+    "sample": 831,
+    "target": "T3",
+    "event": "RELEASE_REQUEST",
+    "planned_drop_m": 0.26899999745234604
+  },
+  {
+    "sample": 915,
+    "target": "T4",
+    "event": "GRASP_REQUEST",
+    "cut_alpha": 0.6
+  },
+  {
+    "sample": 994,
+    "target": "T4",
+    "event": "RELEASE_REQUEST",
+    "planned_drop_m": 0.2690000017431642
+  }
+]

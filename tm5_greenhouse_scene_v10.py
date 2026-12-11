@@ -37,9 +37,9 @@ TRAINING_LINE = [0.58, 0.60, 0.44, 1]
 
 ROBOT_COLOR = [0.82, 0.84, 0.86, 1]
 
-LOGO_TEXT = "NTU LCL"
+LOGO_TEXT = "NTU LCL | Hikaru"
 LOGO_COLOR = [0.025, 0.075, 0.21, 1]
-LOGO_OFFSET = 0.0006
+LOGO_OFFSET = 0.0012
 
 LEAF_COLORS = [
     [0.17, 0.46, 0.085, 1],
@@ -1980,8 +1980,8 @@ def project_logo(
         ) @ v
 
         logo_width = min(
-            0.15,
-            0.62*np.ptp(horizontal)
+            0.21,
+            0.80*np.ptp(horizontal)
         )
 
         logo_height = (
@@ -2129,7 +2129,7 @@ def project_logo(
             covered/max(total, 1)
         )
 
-        if coverage < 0.95:
+        if coverage < 0.90:
 
             continue
 

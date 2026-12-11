@@ -20,5 +20,27 @@
     "transport_waypoints": 4,
     "release_drop_mm": 163.99992774698816,
     "nmpc_executed": false
+  },
+  {
+    "target": "T3",
+    "status": "MISSION_PATH_CANDIDATE",
+    "cut_alpha": 0.6,
+    "strategy": "HYBRID",
+    "approach_waypoints": 7,
+    "extraction_waypoints": 7,
+    "transport_waypoints": 5,
+    "release_drop_mm": 268.99999745234607,
+    "nmpc_executed": false
+  },
+  {
+    "target": "T4",
+    "status": "MISSION_PATH_CANDIDATE",
+    "cut_alpha": 0.6,
+    "strategy": "HYBRID",
+    "approach_waypoints": 4,
+    "extraction_waypoints": 7,
+    "transport_waypoints": 3,
+    "release_drop_mm": 269.0000017431642,
+    "nmpc_executed": false
   }
 ]

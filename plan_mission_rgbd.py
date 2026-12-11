@@ -127,6 +127,64 @@ def database(items):
     )
 
 
+
+def preserve_refined_geometry(previous_db,next_db):
+
+    # Preserve observed geometric refinements
+    # across extraction-to-transport transitions.
+
+    refined = {}
+
+    for item in previous_db.items:
+
+        if not item["id"].startswith("TENSION_V16_"):
+            continue
+
+        oid = item.get("object_id")
+
+        if oid is None:
+            continue
+
+        key = (item["category"],int(oid))
+
+        refined.setdefault(key,[]).append(item)
+
+    if not refined:
+        return next_db
+
+    items = []
+    replaced = set()
+
+    for item in next_db.items:
+
+        oid = item.get("object_id")
+
+        key = (
+            item["category"],
+            int(oid) if oid is not None else None
+        )
+
+        if key in refined:
+
+            if key not in replaced:
+
+                items.extend(refined[key])
+                replaced.add(key)
+
+            continue
+
+        items.append(item)
+
+    print(
+        "Geometry continuity:",
+        len(replaced),
+        "refined obstacle instances retained",
+        flush=True
+    )
+
+    return database(items)
+
+
 def basket_geometry():
 
     x,y = BASKET_CENTER
@@ -682,6 +740,7 @@ def finalize_path(path,valid):
 # ==========================================
 
 
+
 def placement_candidates(payload,builder,q_start):
 
     fruit = next(
@@ -690,125 +749,121 @@ def placement_candidates(payload,builder,q_start):
     )
 
     local = np.asarray(fruit.a_local)
-
-
-
-    # Simple drop-off positions.
-    # No fruit packing optimization.
+    radius = float(fruit.radius)
 
     available = (
         BASKET_SIZE/2
         - BASKET_WALL
-        - fruit.radius
+        - radius
         - 0.005
     )
 
-    if available <= 0:
+    if available<=0:
+        print("DROP REGION TOO SMALL")
         return
 
-    offsets = [
-        np.array([0.0, 0.0]),
-        np.array([-available/2, 0.0]),
-        np.array([available/2, 0.0]),
-        np.array([0.0, -available/2]),
-        np.array([0.0, available/2])
+    lo = np.r_[
+        BASKET_CENTER-available,
+        BASKET_TOP+radius+0.025
     ]
 
-    print("Simple basket drop mode", flush=True)
-
-    directions = [
-        np.array([0,0,-1.0]),
-        np.array([0.25,0,-1.0]),
-        np.array([-0.25,0,-1.0]),
-        np.array([0,0.25,-1.0]),
-        np.array([0,-0.25,-1.0])
+    hi = np.r_[
+        BASKET_CENTER+available,
+        BASKET_TOP+radius+0.150
     ]
+
+    print("FREE ORIENTATION DROP REGION")
+    print("Lower:",lo)
+    print("Upper:",hi)
+
+    def fruit_position(q):
+
+        position = np.asarray(
+            builder.fp(q)
+        ).reshape(3)
+
+        rotation = np.asarray(
+            builder.fr(q)
+        ).reshape(3,3)
+
+        return position+rotation@local
+
+    # No orientation constraint.
+    # Search directly within the goal region.
+
+    def residual(q):
+
+        center = fruit_position(q)
+
+        return np.r_[
+            center-np.clip(center,lo,hi),
+            0.0001*(q-q_start)
+        ]
+
+    seeds = [
+        q_start.copy(),
+        current.copy(),
+        HOME.copy()
+    ]
+
+    for j in range(6):
+
+        for sign in [-1,1]:
+
+            seed = q_start.copy()
+            seed[j] += sign*np.pi/2
+            seeds.append(seed)
+
+    seeds.extend(
+        rng.uniform(lower,upper)
+        for _ in range(30)
+    )
 
     seen = []
 
-    for offset in offsets:
+    for seed in seeds:
 
-        for height in [0.075,0.105,0.045]:
+        sol = least_squares(
+            residual,
+            np.clip(
+                seed,
+                lower+1e-6,
+                upper-1e-6
+            ),
+            bounds=(lower,upper),
+            max_nfev=120
+        )
 
-            desired = np.r_[
-                BASKET_CENTER+offset,
-                BASKET_TOP+fruit.radius+height
-            ]
+        q = sol.x
 
-            for axis in directions:
+        center = fruit_position(q)
 
-                axis = axis/np.linalg.norm(axis)
+        if np.any(center<lo-1e-5):
+            continue
 
-                def residual(q):
+        if np.any(center>hi+1e-5):
+            continue
 
-                    pos = np.asarray(
-                        builder.fp(q)
-                    ).reshape(3)
+        if not self_valid(q):
+            continue
 
-                    rot = np.asarray(
-                        builder.fr(q)
-                    ).reshape(3,3)
+        if any(
+            np.max(np.abs(q-old))
+            <np.deg2rad(2)
+            for old in seen
+        ):
+            continue
 
-                    center = pos+rot@local
+        seen.append(q.copy())
 
-                    d = np.asarray(
-                        direction(q)
-                    ).reshape(3)
+        print(
+            "Drop IK candidate:",len(seen),
+            "| Fruit position:",
+            np.round(center,4),
+            flush=True
+        )
 
-                    return np.r_[
-                        center-desired,
-                        0.12*(d-axis),
-                        0.0002*(q-q_start)
-                    ]
-
-                seeds = [
-                    q_start,HOME,current
-                ]
-
-                seeds.extend([
-                    np.clip(
-                        HOME+rng.uniform(
-                            -1.5,1.5,size=6
-                        ),
-                        lower+1e-6,
-                        upper-1e-6
-                    )
-                    for _ in range(2)
-                ])
-
-                for seed in seeds:
-
-                    result = least_squares(
-                        residual,
-                        np.clip(
-                            seed,
-                            lower+1e-6,
-                            upper-1e-6
-                        ),
-                        bounds=(lower,upper),
-                        max_nfev=120
-                    )
-
-                    q = result.x
-
-                    error = residual(q)
-
-                    if np.linalg.norm(error[:3])>0.003:
-                        continue
-
-                    if np.linalg.norm(error[3:6])>0.010:
-                        continue
-
-                    if any(
-                        np.max(np.abs(q-old))
-                        <np.deg2rad(1)
-                        for old in seen
-                    ):
-                        continue
-
-                    seen.append(q.copy())
-
-                    yield q
+        yield q
 
 
 def release_payload(
@@ -883,7 +938,7 @@ def release_payload(
         )
 
     steps = int(
-        np.ceil(drop/0.001)
+        np.ceil(drop/0.005)
     )
 
     for dz in np.linspace(
@@ -1679,6 +1734,12 @@ for tid in saved:
         env.build(
             picked=picked+[tid]
         )
+    )
+
+
+    transport_db = preserve_refined_geometry(
+        post_db,
+        transport_db
     )
 
     transport_collision = (

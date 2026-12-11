@@ -1,0 +1,28 @@
+{
+  "status": "STOPPED",
+  "source": "optimized_nmpc_trajectory",
+  "nmpc_steps": 901,
+  "nmpc_motion_time_s": 90.10000000000001,
+  "released_fruits": 4,
+  "final_fruits_inside_basket": 3,
+  "physical_arm_feedback": false,
+  "gravity_release": true,
+  "targets": [
+    {
+      "target": "T1",
+      "entered_basket": true
+    },
+    {
+      "target": "T2",
+      "entered_basket": true
+    },
+    {
+      "target": "T3",
+      "entered_basket": true
+    },
+    {
+      "target": "T4",
+      "entered_basket": false
+    }
+  ]
+}

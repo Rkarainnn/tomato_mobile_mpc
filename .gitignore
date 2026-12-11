@@ -11,3 +11,17 @@ __pycache__/
 __pycache__/
 *.pyc
 .cache/
+
+# Local environments and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Local backups and videos
+backups/
+*.mp4
+*.avi
+
+# Temporary diagnostics
+demo_debug.txt
+physics_interface.txt

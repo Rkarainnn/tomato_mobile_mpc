@@ -1,0 +1,167 @@
+{
+  "targets": 4,
+  "control_period_s": 0.1,
+  "samples": 1142,
+  "duration_s": 114.10000000000001,
+  "maximum_velocity_rad_s": 0.34938783511525506,
+  "maximum_acceleration_rad_s2": 0.672711859499682,
+  "continuous_reference": true,
+  "nmpc_executed": false,
+  "physical_grasp_validated": false,
+  "physical_release_validated": false,
+  "phases": [
+    {
+      "target": "T1",
+      "phase": "APPROACH",
+      "start_sample": 0,
+      "end_sample": 76,
+      "duration_s": 7.6000000000000005,
+      "max_velocity_rad_s": 0.34751020208903466,
+      "max_acceleration_rad_s2": 0.14079494993363337
+    },
+    {
+      "target": "T1",
+      "phase": "EXTRACTION",
+      "start_sample": 76,
+      "end_sample": 85,
+      "duration_s": 0.9,
+      "max_velocity_rad_s": 0.04309454943195882,
+      "max_acceleration_rad_s2": 0.43094549431958856
+    },
+    {
+      "target": "T1",
+      "phase": "TRANSPORT",
+      "start_sample": 85,
+      "end_sample": 227,
+      "duration_s": 14.200000000000001,
+      "max_velocity_rad_s": 0.3477849691960392,
+      "max_acceleration_rad_s2": 0.44987988120290084
+    },
+    {
+      "target": "T1",
+      "phase": "RELEASE_HOLD",
+      "start_sample": 227,
+      "end_sample": 227,
+      "duration_s": 0.0,
+      "max_velocity_rad_s": 0.0,
+      "max_acceleration_rad_s2": 0.0
+    },
+    {
+      "target": "T2",
+      "phase": "APPROACH",
+      "start_sample": 227,
+      "end_sample": 359,
+      "duration_s": 13.200000000000001,
+      "max_velocity_rad_s": 0.3490474672510161,
+      "max_acceleration_rad_s2": 0.49270541519015143
+    },
+    {
+      "target": "T2",
+      "phase": "EXTRACTION",
+      "start_sample": 359,
+      "end_sample": 368,
+      "duration_s": 0.9,
+      "max_velocity_rad_s": 0.04309454943195882,
+      "max_acceleration_rad_s2": 0.43094549431958856
+    },
+    {
+      "target": "T2",
+      "phase": "TRANSPORT",
+      "start_sample": 368,
+      "end_sample": 507,
+      "duration_s": 13.9,
+      "max_velocity_rad_s": 0.34938783511525506,
+      "max_acceleration_rad_s2": 0.672711859499682
+    },
+    {
+      "target": "T2",
+      "phase": "RELEASE_HOLD",
+      "start_sample": 507,
+      "end_sample": 507,
+      "duration_s": 0.0,
+      "max_velocity_rad_s": 0.0,
+      "max_acceleration_rad_s2": 0.0
+    },
+    {
+      "target": "T3",
+      "phase": "APPROACH",
+      "start_sample": 507,
+      "end_sample": 712,
+      "duration_s": 20.5,
+      "max_velocity_rad_s": 0.3490222965837806,
+      "max_acceleration_rad_s2": 0.6501286909711452
+    },
+    {
+      "target": "T3",
+      "phase": "EXTRACTION",
+      "start_sample": 712,
+      "end_sample": 729,
+      "duration_s": 1.7000000000000002,
+      "max_velocity_rad_s": 0.04309454943195882,
+      "max_acceleration_rad_s2": 0.43094549431958856
+    },
+    {
+      "target": "T3",
+      "phase": "TRANSPORT",
+      "start_sample": 729,
+      "end_sample": 831,
+      "duration_s": 10.200000000000001,
+      "max_velocity_rad_s": 0.3459587817313272,
+      "max_acceleration_rad_s2": 0.6508454490949099
+    },
+    {
+      "target": "T3",
+      "phase": "RELEASE_HOLD",
+      "start_sample": 831,
+      "end_sample": 831,
+      "duration_s": 0.0,
+      "max_velocity_rad_s": 0.0,
+      "max_acceleration_rad_s2": 0.0
+    },
+    {
+      "target": "T4",
+      "phase": "APPROACH",
+      "start_sample": 831,
+      "end_sample": 915,
+      "duration_s": 8.4,
+      "max_velocity_rad_s": 0.34935014002684106,
+      "max_acceleration_rad_s2": 0.5752016577354223
+    },
+    {
+      "target": "T4",
+      "phase": "EXTRACTION",
+      "start_sample": 915,
+      "end_sample": 932,
+      "duration_s": 1.7000000000000002,
+      "max_velocity_rad_s": 0.04309454943195882,
+      "max_acceleration_rad_s2": 0.43094549431958856
+    },
+    {
+      "target": "T4",
+      "phase": "TRANSPORT",
+      "start_sample": 932,
+      "end_sample": 994,
+      "duration_s": 6.2,
+      "max_velocity_rad_s": 0.3481630886101447,
+      "max_acceleration_rad_s2": 0.5194501896025152
+    },
+    {
+      "target": "T4",
+      "phase": "RELEASE_HOLD",
+      "start_sample": 994,
+      "end_sample": 994,
+      "duration_s": 0.0,
+      "max_velocity_rad_s": 0.0,
+      "max_acceleration_rad_s2": 0.0
+    },
+    {
+      "target": "MISSION",
+      "phase": "RETURN_HOME",
+      "start_sample": 994,
+      "end_sample": 1141,
+      "duration_s": 14.700000000000001,
+      "max_velocity_rad_s": 0.3490867227072352,
+      "max_acceleration_rad_s2": 0.40416522151757434
+    }
+  ]
+}
